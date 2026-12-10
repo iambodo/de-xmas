@@ -1,0 +1,89 @@
+# Open-Meteo 14-day daily forecast (de-xmas). Re-run with overwrite=true to replace the previous run.
+- id: openmeteo_snowfall_forecast_daily
+  name: Snowfall forecast (Open-Meteo, daily, 14 days)
+  short_name: Snowfall forecast
+  description: Daily snowfall sum from the Open-Meteo forecast API (best-match model blend), sampled on a 0.25° grid.
+  variable: snowfall_sum
+  units: cm
+  period_type: daily
+  temporal_direction: future
+  sync: {kind: temporal, execution: rematerialize}
+  ingestion:
+    plugin: rasters.openmeteo_forecast.OpenMeteoForecastPlugin
+    params: {variable: snowfall_sum, max_lead_days: 14, grid_step: 0.25}
+  resolution: 0.25° x 0.25°
+  source: Open-Meteo
+  source_url: https://open-meteo.com/en/docs
+  license: CC-BY-4.0
+  extents: &ext
+    spatial: {bbox: [-25, 34, 45, 72], crs: http://www.opengis.net/def/crs/OGC/1.3/CRS84}
+    temporal: {trs: http://www.opengis.net/def/uom/ISO-8601/0/Gregorian, resolution: P1D}
+
+- id: openmeteo_snow_depth_forecast_daily
+  name: Snow depth forecast, daily max (Open-Meteo, 14 days)
+  short_name: Snow depth forecast
+  description: Daily maximum snow depth from the Open-Meteo forecast API, converted from m to cm, sampled on a 0.25° grid.
+  variable: snow_depth_max
+  units: cm
+  period_type: daily
+  temporal_direction: future
+  sync: {kind: temporal, execution: rematerialize}
+  ingestion:
+    plugin: rasters.openmeteo_forecast.OpenMeteoForecastPlugin
+    params: {variable: snow_depth_max, scale: 100, max_lead_days: 14, grid_step: 0.25}
+  resolution: 0.25° x 0.25°
+  source: Open-Meteo
+  source_url: https://open-meteo.com/en/docs
+  license: CC-BY-4.0
+  extents: *ext
+
+- id: openmeteo_tmax_forecast_daily
+  name: Max temperature forecast (Open-Meteo, daily, 14 days)
+  short_name: Tmax forecast
+  variable: temperature_2m_max
+  units: °C
+  period_type: daily
+  temporal_direction: future
+  sync: {kind: temporal, execution: rematerialize}
+  ingestion:
+    plugin: rasters.openmeteo_forecast.OpenMeteoForecastPlugin
+    params: {variable: temperature_2m_max, max_lead_days: 14, grid_step: 0.25}
+  resolution: 0.25° x 0.25°
+  source: Open-Meteo
+  source_url: https://open-meteo.com/en/docs
+  license: CC-BY-4.0
+  extents: *ext
+
+- id: openmeteo_tmin_forecast_daily
+  name: Min temperature forecast (Open-Meteo, daily, 14 days)
+  short_name: Tmin forecast
+  variable: temperature_2m_min
+  units: °C
+  period_type: daily
+  temporal_direction: future
+  sync: {kind: temporal, execution: rematerialize}
+  ingestion:
+    plugin: rasters.openmeteo_forecast.OpenMeteoForecastPlugin
+    params: {variable: temperature_2m_min, max_lead_days: 14, grid_step: 0.25}
+  resolution: 0.25° x 0.25°
+  source: Open-Meteo
+  source_url: https://open-meteo.com/en/docs
+  license: CC-BY-4.0
+  extents: *ext
+
+- id: openmeteo_precipitation_forecast_daily
+  name: Precipitation forecast (Open-Meteo, daily, 14 days)
+  short_name: Precipitation forecast
+  variable: precipitation_sum
+  units: mm
+  period_type: daily
+  temporal_direction: future
+  sync: {kind: temporal, execution: rematerialize}
+  ingestion:
+    plugin: rasters.openmeteo_forecast.OpenMeteoForecastPlugin
+    params: {variable: precipitation_sum, max_lead_days: 14, grid_step: 0.25}
+  resolution: 0.25° x 0.25°
+  source: Open-Meteo
+  source_url: https://open-meteo.com/en/docs
+  license: CC-BY-4.0
+  extents: *ext

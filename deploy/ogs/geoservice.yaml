@@ -1,0 +1,19 @@
+# Open Geo Service instance for de-xmas (German Christmas markets × weather × walkability).
+id: germany-geoservice
+name: Germany Geo Service
+
+extent:
+  name: Germany
+  bbox: [5.87, 47.27, 15.04, 55.06]
+  country_code: DEU
+
+data_dir: ./data
+utc_offset_hours: 1   # not applied yet by built-in datasets (all UTC+0)
+plugins_dir: ./plugins/   # = $DEXMAS_DIR/ogs-plugins, mounted by compose.local.yml
+
+# Local DHIS2 2.43 from docker-deployment, reached over the shared Docker network
+# (compose.local.yml) because OGS always verifies TLS and Traefik serves a self-signed cert.
+dhis2_connections:
+  - id: local-dhis2
+    url: http://app:8080
+    token_env: DHIS2_IMPORT_TOKEN

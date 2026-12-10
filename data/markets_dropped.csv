@@ -1,0 +1,35 @@
+reason,name,city,source_type,lat,lon,source_url
+gap-fill in municipally covered Kreis,Frankfurter Weihnachtsmarkt,Frankfurt am Main,wikidata,50.11388,8.68027,http://www.wikidata.org/entity/Q1445063
+gap-fill in municipally covered Kreis,Leipziger Weihnachtsmarkt,Leipzig,wikidata,51.340401,12.374736,http://www.wikidata.org/entity/Q1524612
+gap-fill in municipally covered Kreis,Schwabinger Weihnachtsmarkt,München,wikidata,48.161389,11.586389,http://www.wikidata.org/entity/Q1725944
+gap-fill in municipally covered Kreis,Pasinger Christkindl-Markt,München,wikidata,48.144306,11.461433,http://www.wikidata.org/entity/Q2055590
+gap-fill in municipally covered Kreis,Christkindlmarkt am Marienplatz,München,wikidata,48.137222,11.575278,http://www.wikidata.org/entity/Q21064705
+gap-fill in municipally covered Kreis,Hamburger Weihnachtsmarkt,Hamburg,wikidata,53.550804,9.999395,http://www.wikidata.org/entity/Q23041392
+gap-fill in municipally covered Kreis,Lucia-Weihnachtsmarkt,Bezirk Pankow,wikidata,52.539389,13.413833,http://www.wikidata.org/entity/Q59220590
+gap-fill in municipally covered Kreis,Dortmunder Weihnachtsmarkt,Dortmund,wikidata,51.512987,7.46436,http://www.wikidata.org/entity/Q59300342
+gap-fill in municipally covered Kreis,Santa Pauli,Hamburg,wikidata,53.54952,9.9643,http://www.wikidata.org/entity/Q60230421
+gap-fill in municipally covered Kreis,Phantastischer Lichter Weihnachtsmarkt,Dortmund,wikidata,51.513771,7.465909,http://www.wikidata.org/entity/Q111025990
+gap-fill in municipally covered Kreis,Weihnachtsmarkt am Bahnhof Friedrichstraße,Bezirk Mitte,wikidata,52.51991,13.38574,http://www.wikidata.org/entity/Q124001852
+gap-fill in municipally covered Kreis,Essener Weihnachtsmarkt,Essen,wikidata,51.457126,7.012265,http://www.wikidata.org/entity/Q127469027
+gap-fill in municipally covered Kreis,Weihnachtsmarkt Santa Pauli-12-23,Hamburg,wikidata,53.54953,9.964916,http://www.wikidata.org/entity/Q131581891
+gap-fill in municipally covered Kreis,Santa Pauli,Hamburg,wikidata,53.550329,9.992566,http://www.wikidata.org/entity/Q131584461
+gap-fill in municipally covered Kreis,Weihnachtsdorf in der Residenz,,osm,48.141596,11.578413,https://www.openstreetmap.org/node/3876064203
+gap-fill in municipally covered Kreis,Max & Moritz Weihnachtsmarkt am Lenauplatz,,osm,50.957116,6.9191,https://www.openstreetmap.org/node/13397496063
+duplicate of 'Potsdamer Schokoladenmarkt' (municipal_open_data),Schokoladenmarkt,Potsdam,municipal_open_data,52.395729,13.061251,https://opendata.potsdam.de/explore/dataset/weihnachtsmarkte-potsdam/
+duplicate of 'Potsdamer Weihnachtszauber' (municipal_open_data),"Potsdamer Weihnachtszauber, Bassinplatz Süd",Potsdam,municipal_open_data,52.400454,13.06004,https://opendata.potsdam.de/explore/dataset/weihnachtsmarkte-potsdam/
+duplicate of 'Potsdamer Weihnachtszauber' (municipal_open_data),"Potsdamer Weihnachtszauber, Bassinplatz",Potsdam,municipal_open_data,52.401627,13.059714,https://opendata.potsdam.de/explore/dataset/weihnachtsmarkte-potsdam/
+duplicate of 'Adventsmarkt Hermannswerder' (municipal_open_data),Adventsmarkt Hermannswerder,Potsdam,municipal_open_data,52.382248,13.033334,https://opendata.potsdam.de/explore/dataset/weihnachtsmarkte-potsdam/
+duplicate of 'Mittelalter-Weihnachtsmarkt' (municipal_open_data),Mittelalter-Weihnachtsmarkt,Essen,municipal_open_data,51.448346,7.074383,https://opendata.essen.de/dataset/winter-und-weihnachtsm%C3%A4rkte-essen-2026
+duplicate of 'Weihnachtsduft und Lichterglanz' (municipal_web),Weihnachtsduft und Lichterglanz,Leipzig,municipal_open_data,51.35673,12.364273,https://opendata.leipzig.de/dataset/weihnachtsmarkte-im-stadtgebiet-leipzig-und-umland
+duplicate of 'Weihnachtsmarkt auf der Feinkost' (municipal_web),Weihnachtsmarkt auf der Feinkost,Leipzig,municipal_open_data,51.32638,12.37292,https://opendata.leipzig.de/dataset/weihnachtsmarkte-im-stadtgebiet-leipzig-und-umland
+duplicate of 'Felsenkeller Weihnachtsmarkt' (municipal_web),Felsenkeller Weihnachtsmarkt,Leipzig,municipal_open_data,51.332822,12.338524,https://opendata.leipzig.de/dataset/weihnachtsmarkte-im-stadtgebiet-leipzig-und-umland
+duplicate of 'Leipziger Weihnachtsmarkt' (municipal_web),Leipziger Weihnachtsmarkt,Leipzig,municipal_open_data,51.340579,12.374693,https://opendata.leipzig.de/dataset/weihnachtsmarkte-im-stadtgebiet-leipzig-und-umland
+duplicate of 'Altstadt-Markt' (municipal_web),Altstadt-Markt,Düsseldorf,municipal_open_data,51.225136,6.772605,https://opendata.duesseldorf.de/dataset/weihnachtsm%C3%A4rkte-d%C3%BCsseldorf-2021
+duplicate of 'Kö-Bogen-Markt' (municipal_web),Kö-Bogen-Markt,Düsseldorf,municipal_open_data,51.227669,6.783264,https://opendata.duesseldorf.de/dataset/weihnachtsm%C3%A4rkte-d%C3%BCsseldorf-2021
+duplicate of 'Schadow-Markt' (municipal_web),Schadow-Markt,Düsseldorf,municipal_open_data,51.226735,6.783907,https://opendata.duesseldorf.de/dataset/weihnachtsm%C3%A4rkte-d%C3%BCsseldorf-2021
+duplicate of 'Hobbyund Handwerkermarkt' (municipal_open_data),Weihnachtlicher Hobbyund Handwerkermarkt,Alpen,municipal_open_data,51.570366,6.523629,https://www.offenesdatenportal.de/dataset/weihnachts-und-adventsmarkte-im-kreis-wesel-2019
+duplicate of 'Stuttgarter Weihnachtsmarkt' (municipal_web),Stuttgarter Weihnachtsmarkt,,wikidata,48.775278,9.178333,http://www.wikidata.org/entity/Q1254215
+duplicate of 'Weihnachtsmarkt in Hannover' (wikidata),Weihnachtsmarkt Hannover,Hannover,wikidata,52.372,9.73513,http://www.wikidata.org/entity/Q2555497
+duplicate of 'Hofer Weihnachtsmarkt' (wikidata),Hofer Weihnachtsmarkt,Hof,wikidata,50.321834,11.918402,http://www.wikidata.org/entity/Q115770558
+duplicate of 'Hofer Weihnachtsmarkt' (wikidata),Hofer Weihnachtsmarkt,Hof,wikidata,50.318086,11.9156,http://www.wikidata.org/entity/Q131382297
+duplicate of 'Nürnberger Christkindlesmarkt' (wikidata),Nürnberger Christkindlesmarkt,Nürnberg,osm,49.453945,11.07731,https://www.openstreetmap.org/node/999972327

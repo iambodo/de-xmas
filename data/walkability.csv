@@ -1,0 +1,392 @@
+market_id,name,city,bundesland,geocode_method,lat,lon,match,dist_m,s,r,q,est,min_groceries,min_food_drink,min_shops,min_health,min_school,min_parks,min_culture,min_transit
+esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,Esslingen am Neckar,Baden-Württemberg,source,48.74267,9.306546,contains,0,85.3,91,76,,3.4,1.3,2.3,1.5,2.2,1.7,0.8,2.1
+weihnachtsmarkt-freiburg-colombi-park-freiburg-im-breisgau,Weihnachtsmarkt Freiburg - Colombi Park,Freiburg im Breisgau,Baden-Württemberg,source,47.99744,7.84652,contains,0,87.2,94,77,,3,1.3,2.3,3.1,2.6,1.1,1.4,2.1
+karlsruher-christkindlesmarkt-friedrichsplatz-karlsruhe,Karlsruher Christkindlesmarkt - Friedrichsplatz,Karlsruhe,Baden-Württemberg,source,49.00845,8.40112,contains,0,89.2,94,81,,2.3,1.5,1.4,3.2,5.2,1,1.7,2.9
+ludwigsburger-barock-weihnachtsmarkt-ludwigsburg,Ludwigsburger Barock-Weihnachtsmarkt,Ludwigsburg,Baden-Württemberg,source,48.897431,9.191597,contains,0,84.4,88,78,,0.1,0.5,0.2,1.1,6.1,4.5,3.7,3
+bad-mergentheimer-weihnachtsmarkt-bad-mergentheim,Bad Mergentheimer Weihnachtsmarkt,Bad Mergentheim,Baden-Württemberg,source,49.490737,9.773162,contains,0,86.5,93,77,,1.7,0.5,0.4,0.4,4,3,1.5,1.2
+tauberbischofsheimer-weihnachtsmarkt-tauberbischofsheim,Tauberbischofsheimer Weihnachtsmarkt,Tauberbischofsheim,Baden-Württemberg,source,49.621269,9.661431,contains,0,84.6,90,76,,3.1,1.7,2,2.9,1.3,0.7,1.5,2.3
+wertheimer-weihnachtsmarkt-wertheim,Wertheimer Weihnachtsmarkt,Wertheim,Baden-Württemberg,source,49.759752,9.516894,contains,0,79.8,89,66,,0.9,0.3,0.1,3.2,6.7,2,1.9,1.8
+mannheimer-weihnachtsmarkt-am-wasserturm-mannheim,Mannheimer Weihnachtsmarkt am Wasserturm,Mannheim,Baden-Württemberg,source,49.48402,8.47563,contains,0,83.1,93,68,,3.1,1,1,0.5,2.1,1,4,1.7
+weihnachtsmarkt-am-stromwerk-mannheim-mannheim,Weihnachtsmarkt am Stromwerk Mannheim,Mannheim,Baden-Württemberg,source,49.503538,8.458547,contains,0,69.6,78,58,,5.6,2.9,2.5,6.8,3,3.1,7,0
+weihnachtsmarkt-auf-den-kapuzinerplanken-mannheim,Weihnachtsmarkt auf den Kapuzinerplanken,Mannheim,Baden-Württemberg,source,49.48544,8.46979,contains,0,92.4,95,89,,1.7,0.3,0.4,1.4,3.1,0.9,2.6,1.4
+weihnachtsmarkt-im-schlosshof-schloss-mannheim-mannheim,Weihnachtsmarkt im Schlosshof (Schloss Mannheim),Mannheim,Baden-Württemberg,source,49.4834,8.46173,contains,0,73.9,85,58,,6.9,1.1,3.2,3.3,4.5,1,2.2,2.4
+buchener-weihnachtsmarkt-buchen,Buchener Weihnachtsmarkt,Buchen,Baden-Württemberg,source,49.521889,9.324835,contains,0,81.4,91,67,,1.9,1.1,0.8,1.7,3.4,1.7,0.4,2.3
+fahrenbacher-weihnachtsmarkt-fahrenbach,Fahrenbacher Weihnachtsmarkt,Fahrenbach,Baden-Württemberg,nominatim_rathaus,49.430606,9.148543,contains,0,48.9,45,55,,2.1,1.9,2.6,7.1,5.7,7.2,-1,1.6
+hardheimer-weihnachtsmarkt-hardheim,Hardheimer Weihnachtsmarkt,Hardheim,Baden-Württemberg,source,49.609464,9.474877,contains,0,70,74,63,,0.7,0.7,1.1,4.9,0.9,2.1,3.7,2.3
+mosbacher-weihnachtsmarkt-mosbach,Mosbacher Weihnachtsmarkt,Mosbach,Baden-Württemberg,source,49.35213,9.146131,contains,0,84.4,93,72,,1.4,1,0.4,1.3,10,2.7,1.7,2.9
+mudauer-weihnachtsmarkt-mudau,Mudauer Weihnachtsmarkt,Mudau,Baden-Württemberg,source,49.533968,9.204885,contains,0,65.5,70,59,,2,0.8,0.5,0.1,5.2,3.4,-1,2.2
+neckargeracher-weihnachtsmarkt-neckargerach,Neckargeracher Weihnachtsmarkt,Neckargerach,Baden-Württemberg,nominatim_marktplatz,49.401147,9.069926,contains,0,62.2,66,57,,2.5,2.7,2.1,0.8,11.2,2.3,4.4,0.5
+neckarzimmerner-weihnachtsmarkt-neckarzimmern,Neckarzimmerner Weihnachtsmarkt,Neckarzimmern,Baden-Württemberg,nominatim_rathaus,49.317667,9.13525,contains,0,55.9,57,54,,4.9,1.1,3,-1,8.9,2.2,17.8,1.1
+obrigheimer-weihnachtsmarkt-obrigheim,Obrigheimer Weihnachtsmarkt,Obrigheim,Baden-Württemberg,source,49.352435,9.093307,contains,0,61.3,57,67,,0.6,2.7,1,16,5.4,5.4,21.3,3.4
+rosenberger-weihnachtsmarkt-rosenberg,Rosenberger Weihnachtsmarkt,Rosenberg,Baden-Württemberg,nominatim_rathaus,49.020407,10.03314,contains,0,48,46,51,,8.9,4,4.2,-1,4.4,4.8,0.5,2.9
+reutlinger-weihnachtsmarkt-reutlingen,Reutlinger Weihnachtsmarkt,,Baden-Württemberg,source,48.490971,9.213031,contains,0,88.3,92,83,,1.1,0.7,0.1,1.9,3,2.1,0.8,4
+stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,Stuttgart,Baden-Württemberg,nominatim_address,48.777161,9.178487,contains,0,85.3,93,74,,2.6,0.5,0.6,1.2,7.9,4,1.3,1.5
+ulmer-weihnachtsmarkt-ulm,Ulmer Weihnachtsmarkt,Ulm,Baden-Württemberg,source,48.398461,9.991267,contains,0,89.1,93,84,,0.7,0.5,0.3,1.5,5.3,3.4,1.5,4
+rothenburger-reiterlesmarkt-rothenburg-ob-der-tauber,Rothenburger Reiterlesmarkt,Rothenburg ob der Tauber,Bayern,nominatim_marktplatz,49.37721,10.179012,contains,0,85.6,89,81,,0.6,0.7,0.7,0.6,3.9,2.2,1.8,3.7
+aschaffenburger-weihnachtsmarkt-aschaffenburg,Aschaffenburger Weihnachtsmarkt,Aschaffenburg,Bayern,nominatim_marktplatz,49.975974,9.143589,contains,0,83.6,89,75,,1.9,0.6,0.5,2.9,1.8,1.2,0.7,0.4
+augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,,Bayern,source,48.3688,10.8982,contains,0,89.7,94,82,,0.5,0.8,0.2,0.7,5.8,3.2,1.8,0.8
+coburger-weihnachtsmarkt-coburg,Coburger Weihnachtsmarkt,Coburg,Bayern,nominatim_marktplatz,50.258254,10.964626,contains,0,90,92,87,,0.4,0.2,0.3,0.4,2.1,3.2,1.2,1.1
+weihnachts-und-wintermarkt-am-flughafen-munchen-munchen,Weihnachts- und Wintermarkt am Flughafen München,München,Bayern,source,48.353921,11.788196,contains,0,72.1,74,69,,0.9,1.1,0.8,1.2,-1,4.2,-1,1.2
+weihnachtsmarkt-erlangen-hochstadt,Weihnachtsmarkt,,Bayern,source,49.568959,10.88195,contains,0,80.7,89,69,,1.5,0.6,0.9,0.2,4.3,0.7,1.4,0.8
+weihnachtsmarkt-forchheim,Weihnachtsmarkt,,Bayern,source,49.76794,11.260496,contains,0,39.9,31,54,,0.3,5.8,0.4,-1,-1,3.5,-1,0.8
+further-weihnachtsmarkt-furth,Fürther Weihnachtsmarkt,Fürth,Bayern,source,49.47175,10.99218,contains,0,84.6,96,67,,0.9,0.8,0.7,1.9,5.3,1.5,2.1,0.4
+hofer-weihnachtsmarkt-hof,Hofer Weihnachtsmarkt,Hof,Bayern,source,50.318271,11.915827,contains,0,82,91,69,,1,0.3,0.2,0.4,4.4,2.6,0.4,1.7
+mittelalterlicher-adventsmarkt-am-lernhof-hof,Mittelalterlicher Adventsmarkt am Lernhof,Hof,Bayern,source,50.292667,11.912075,contains,0,53.6,47,64,,0.3,1,12.4,13.3,0.4,0.2,0.8,2.9
+blutenburger-weihnacht-munchen,Blutenburger Weihnacht,München,Bayern,source,48.163119,11.456797,contains,0,69,70,67,,6.3,0.9,8.2,8.3,6.7,2.6,0.6,2.5
+christkindlmarkt-am-sendlinger-tor-munchen,Christkindlmarkt am Sendlinger Tor,München,Bayern,source,48.13396,11.567289,contains,0,85.5,97,68,,0.6,0.3,0.5,1.7,1.6,1.7,2.8,0.3
+christkindlmarkt-unterm-maibaum-munchen,Christkindlmarkt unterm Maibaum,München,Bayern,source,48.112601,11.518654,contains,0,69.5,78,57,,2.3,1.3,1.5,2.6,3.5,0.5,16.2,1.9
+der-mondscheinexpress-munchen,Der Mondscheinexpress,München,Bayern,source,48.122237,11.554838,contains,0,78,89,61,,4,2,2.2,3.3,0.3,2.1,1,0.9
+die-weihnachtsmacherei-in-berg-am-laim-munchen,Die Weihnachtsmacherei in Berg am Laim,München,Bayern,source,48.13025,11.6239,contains,0,76.6,87,61,,1.3,0.6,1.6,3.1,5,1,3.6,2.5
+eiszauber-am-karlsplatz-stachus-munchen,Eiszauber am Karlsplatz-Stachus,München,Bayern,source,48.139079,11.5662,contains,0,82.9,95,65,,0.7,0.4,0.5,0.8,6,3.3,2,0.3
+gluhwein-festival-im-bogenhausener-weihnachtszauberwald-munc,Glühwein-Festival im Bogenhausener Weihnachtszauberwald,München,Bayern,source,48.154008,11.629066,contains,0,70,75,63,,2.8,0.6,2.6,2.5,3.7,2.5,12.9,1.9
+haidhauser-weihnachtsmarkt-munchen,Haidhauser Weihnachtsmarkt,München,Bayern,source,48.128557,11.596115,contains,0,86.6,95,75,,1.7,0.9,0.8,0.9,4.9,0.2,3.4,2.6
+marchenbazar-im-olympiapark-munchen,Märchenbazar im Olympiapark,München,Bayern,source,48.167645,11.548905,contains,0,57.8,48,72,,10.7,7.8,10.5,10.9,6.4,1.8,0.4,4.2
+munchner-adventsspektakel-und-mittelalterlicher-weihnachtsma,Münchner Adventsspektakel und Mittelalterlicher Weihnachtsmarkt,München,Bayern,source,48.143336,11.576106,contains,0,80.8,89,69,,2.4,0.1,0.4,1.2,11.3,2.2,2.8,1
+munchner-christkindlmarkt-am-marienplatz-munchen,Münchner Christkindlmarkt am Marienplatz,München,Bayern,source,48.137254,11.575513,contains,0,88.8,93,82,,0.9,0.9,0.6,0.7,5.5,6.1,1.8,0.7
+munchner-feuerzangenbowle-munchen,Münchner Feuerzangenbowle,München,Bayern,source,48.133853,11.573686,contains,0,87,95,75,,1.8,0.7,0.3,2.4,1.2,1.5,1.4,0.4
+neuhauser-weihnachtsmarkt-munchen,Neuhauser Weihnachtsmarkt,München,Bayern,source,48.152634,11.533209,contains,0,87.2,97,72,,0.4,0.8,0.7,0.9,1.6,3.9,3.2,0.2
+pasinger-christkindlmarkt-munchen,Pasinger Christkindlmarkt,München,Bayern,source,48.144341,11.46161,contains,0,84.3,91,75,,4.6,2.1,0.6,0.9,0.5,0.1,2.2,3.8
+pink-christmas-munchen,Pink Christmas,München,Bayern,source,48.130988,11.566672,contains,0,87.3,94,77,,1.4,0.2,1.2,0.8,3,3,2.8,1.4
+schwabinger-weihnachtsmarkt-munchen,Schwabinger Weihnachtsmarkt,München,Bayern,source,48.162665,11.586725,contains,0,87.3,97,73,,0.8,1.2,1.3,1.2,4.1,0.8,2.5,1.3
+sternenflotte-auf-der-alten-utting-munchen,Sternenflotte auf der Alten Utting,München,Bayern,source,48.11953,11.556544,contains,0,72,81,58,,2,0.3,4.1,6,5.3,2.1,3.3,1.1
+tollwood-das-winterfestival-munchen,Tollwood – das Winterfestival,München,Bayern,source,48.134479,11.549667,contains,0,74.4,85,58,,4.7,3.3,4.4,6.5,4.3,1.5,6.9,1
+weihnachtsdorf-im-kaiserhof-der-residenz-munchen,Weihnachtsdorf im Kaiserhof der Residenz,München,Bayern,source,48.141567,11.578399,contains,0,82.9,89,74,,4.1,1.6,2.3,2.2,8.3,2.9,0.1,2.6
+weihnachtsmarkt-am-chinesischen-turm-munchen,Weihnachtsmarkt am Chinesischen Turm,München,Bayern,source,48.152403,11.592118,contains,0,74.6,68,85,,10.3,0.6,7.3,4,4.6,0.8,2.8,1.4
+winterrausch-im-hexenhaus-munchen,Winterrausch im Hexenhaus,München,Bayern,source,48.118286,11.574788,contains,0,82.6,91,70,,2.4,0.9,1,2.1,8,3.2,6.1,0.9
+winterworld-motorworld-munchen,Winterworld Motorworld,München,Bayern,source,48.196447,11.606792,contains,0,66.3,67,66,,0.8,6.1,0.1,8.5,3.6,0.9,9.4,4.1
+winterzauber-auf-dem-viktualienmarkt-munchen,Winterzauber auf dem Viktualienmarkt,München,Bayern,source,48.135163,11.576328,contains,0,88.6,97,76,,0.4,0.2,0.1,1.4,2,2.7,3,2.3
+zauberhafter-weihnachtsmarkt-im-werksviertel-munchen,Zauberhafter Weihnachtsmarkt im Werksviertel,München,Bayern,source,48.124328,11.605546,contains,0,77.4,83,69,,1.5,1,1.1,8.3,1.1,0.5,1.2,5.2
+nurnberger-christkindlesmarkt-nurnberg,Nürnberger Christkindlesmarkt,Nürnberg,Bayern,source,49.453937,11.077266,contains,0,88.3,93,81,,0.2,0.2,1.1,1.6,7.5,3.1,3.1,3
+winterdorf-nurnberg,WinterDorf,Nürnberg,Bayern,source,49.44945,11.069287,contains,0,86.2,93,77,,0.9,0.8,0.4,2.7,11,1.4,2.7,1.2
+regensburger-christkindlmarkt-regensburg,Regensburger Christkindlmarkt,Regensburg,Bayern,nominatim_rathaus,49.020367,12.094855,contains,0,87.8,87,88,,1.9,0.6,0.9,3.1,3.9,1.9,0.8,0.8
+weihnachtsmarkt-auf-schloss-thurn-und-taxis-regensburg,Weihnachtsmarkt auf Schloss Thurn und Taxis,Regensburg,Bayern,source,49.014722,12.092778,contains,0,73,74,72,,5.5,2.8,4.1,3.8,7.4,1,4.8,7.3
+weihnachtsmarkt-schwarzacher-hof-schwarzach,Weihnachtsmarkt Schwarzacher Hof,Schwarzach,Bayern,nominatim_city,48.928545,12.827464,nearest,10,21.4,11,53,,-1,-1,-1,-1,-1,1.7,-1,19.6
+48-lichtenrader-lichtermarkt-berlin,48. Lichtenrader Lichtermarkt,Berlin,Berlin,source,52.398,13.405,contains,0,67.8,66,71,,8.1,0.7,4.8,8.3,1.2,1.8,21.3,1.3
+gluhweingarten-berlin,://glühweingarten,Berlin,Berlin,source,52.502,13.466,contains,0,75.1,79,69,,4.9,1,3.6,6.9,5.6,4.1,6.2,3.7
+a-very-british-christmas-berlin,A Very British Christmas,Berlin,Berlin,source,52.512,13.258,contains,0,75.5,75,76,,4.8,6.2,6.4,6.2,1.6,2.2,3.1,1.9
+adventsmarkt-2026-berlin,Adventsmarkt 2026,Berlin,Berlin,source,52.568,13.193,contains,0,54.6,45,79,,8.5,3.3,1.4,2.4,4.3,2.5,-1,1.9
+adventsmarkt-alt-marzahn-berlin,Adventsmarkt Alt-Marzahn,Berlin,Berlin,source,52.555,13.557,contains,0,81.6,83,80,,2.3,2.6,1.5,3.6,1.9,1.4,13,4.7
+adventsmarkt-auf-der-domane-dahlem-berlin,Adventsmarkt auf der Domäne Dahlem,Berlin,Berlin,source,52.458,13.289,contains,0,82.7,92,69,,0.2,0.3,1.2,2.5,3.7,1.3,2.5,0.2
+adventsmarkt-im-bergmannkiez-berlin,Adventsmarkt im Bergmannkiez,Berlin,Berlin,source,52.487,13.387,contains,0,84.3,91,74,,0.9,0.5,1.4,4.4,5.7,2.5,2.1,1
+adventsmarkt-im-rathaus-charlottenburg-aus-den-werkstatten-d,"Adventsmarkt im Rathaus Charlottenburg, aus den Werkstätten der Beschäftigungsträger",Berlin,Berlin,source,52.518,13.308,contains,0,84.4,95,69,,1.3,0.8,1.1,4.3,4.2,3,1.7,1.3
+adventsokomarkt-am-kollwitzplatz-berlin,Adventsökomarkt am Kollwitzplatz,Berlin,Berlin,source,52.536,13.417,contains,0,91.1,95,86,,1.2,1,1.2,1,3.2,1,1.8,4.8
+alt-rixdorfer-weihnachtsmarkt-berlin,Alt-Rixdorfer Weihnachtsmarkt,Berlin,Berlin,source,52.47476,13.44691,contains,0,88.7,91,86,,3,0.1,2.7,0.5,3,2.5,1.6,4.3
+berliner-weihnachtsrummel-2026-am-alice-salomon-platz-berlin,Berliner Weihnachtsrummel 2026 am Alice-Salomon-Platz,Berlin,Berlin,source,52.537,13.603,contains,0,81.5,92,66,,0.3,1.2,0.4,0.8,4.7,2.6,4.7,3.2
+berliner-weihnachtszeit-vor-dem-roten-rathaus-in-berlin-mitt,Berliner Weihnachtszeit vor dem Roten Rathaus in Berlin Mitte,Berlin,Berlin,source,52.52,13.406,contains,0,81.1,90,68,,3.1,1.9,2.1,4.8,5,1.4,2.4,1.7
+christmas-garden-berlin-berlin,Christmas Garden Berlin,Berlin,Berlin,source,52.458532,13.304659,contains,0,69.2,68,71,,12.2,1.4,5.2,1.6,1.9,0.1,1.9,0.6
+heissa-holzmarkt-winterfestival-berlin,HEISSA HOLZMARKT WINTERFESTIVAL,Berlin,Berlin,source,52.511,13.427,contains,0,75.8,79,72,,0.6,0.2,0.4,7.3,7.1,1.6,2.9,4.6
+historische-weihnacht-friedrichshain-berlin,Historische Weihnacht - Friedrichshain,Berlin,Berlin,source,52.508,13.451,contains,0,82,93,66,,1.4,1.3,1.6,1.3,5.4,0.8,0.9,1.3
+historischer-weihnachtsmarkt-auf-dem-raw-gelande-berlin,Historischer Weihnachtsmarkt auf dem RAW-Gelände,Berlin,Berlin,source,52.50744,13.45576,contains,0,83.2,89,75,,2.2,0.6,1,4.4,4,1.8,1.9,3.2
+kunsthandwerklicher-advent-am-karl-august-platz-berlin,Kunsthandwerklicher Advent am Karl-August-Platz,Berlin,Berlin,source,52.508,13.31,contains,0,89,96,79,,1,0.3,0.4,3.8,3.4,0.1,1.8,4
+kunsthandwerklicher-advent-in-der-leonhardtstrasse-berlin,Kunsthandwerklicher Advent in der Leonhardtstrasse,Berlin,Berlin,source,52.505,13.297,contains,0,86.1,91,79,,0.6,0.4,0.3,3,5.4,2.7,1.5,3.9
+kunsthandwerklicher-weihnachtsmarkt-frohnau-berlin,Kunsthandwerklicher Weihnachtsmarkt Frohnau,Berlin,Berlin,source,52.635,13.29,contains,0,83.1,88,76,,2,1.1,0.5,0.4,6.1,0.7,5.7,0.9
+kunsthandwerklicher-weihnachtsmarkt-am-mexikoplatz-berlin,Kunsthandwerklicher Weihnachtsmarkt am Mexikoplatz,Berlin,Berlin,source,52.439,13.233,contains,0,81.1,83,78,,2.4,1.2,1.5,1.4,6.1,2.8,7.5,2.2
+lichterfest-rudow-berlin,Lichterfest Rudow,Berlin,Berlin,source,52.417,13.495,contains,0,83,93,68,,2.4,2.5,2.3,2.8,8.2,0.8,1.3,0.7
+lucia-weihnachtsmarkt-in-der-kulturbrauerei-berlin,Lucia Weihnachtsmarkt in der Kulturbrauerei,Berlin,Berlin,source,52.538305,13.412757,contains,0,85.8,93,75,,2,0.5,1.7,2.9,0.5,4.5,0.9,1.1
+nordische-marchenweihnacht-auf-schloss-britz-berlin,Nordische Märchenweihnacht auf Schloss Britz,Berlin,Berlin,source,52.445929,13.437826,contains,0,73.6,66,86,,9.3,2.9,6.5,10.3,4.3,2.4,2.7,4.9
+oh-du-schoneweide-berlin,Oh du Schöneweide,Berlin,Berlin,source,52.461,13.511,contains,0,77.5,82,70,,3.2,2.2,3.8,5,7.7,2.6,2.7,3.8
+romantischer-weihnachtsmarkt-berlin,Romantischer Weihnachtsmarkt,Berlin,Berlin,source,52.544,13.334,contains,0,52.9,43,80,,12.5,7.9,8,7.3,16.2,0.7,8.3,5.1
+rudower-weihnachtsmeile-berlin,Rudower Weihnachtsmeile,Berlin,Berlin,source,52.42,13.492,contains,0,80.8,89,69,,0.9,0.6,0.3,0.6,6.1,2.8,2.7,0.7
+skrynya-ukrainischer-design-und-weihnachtsmarkt-im-colosseum,SKRYNYA: Ukrainischer Design- und Weihnachtsmarkt im Colosseum,Berlin,Berlin,source,52.55,13.411,contains,0,86.4,95,74,,1.4,1,1.2,1.7,5.1,3.2,2.4,3.3
+spandauer-weihnachtsmarkt-berlin,Spandauer Weihnachtsmarkt,Berlin,Berlin,source,52.536802,13.203577,contains,0,89.3,97,78,,1.3,1,0.2,0.6,5.2,1,1.9,2.2
+umwelt-und-weihnachtsmarkt-in-der-sophienstrasse-berlin,Umwelt- und Weihnachtsmarkt in der Sophienstraße,Berlin,Berlin,source,52.525,13.4,contains,0,86.4,92,77,,2,0.5,0.4,1.3,0.3,2.4,0.3,2.5
+weinachten-am-ludwig-beck-platz-berlin,WEINachten am Ludwig-Beck-Platz,Berlin,Berlin,source,52.443,13.312,contains,0,80.9,77,87,,1.6,0.2,4.3,5,2.1,2.7,7.1,4.5
+weihnacht-to-go-im-kranoldkiez-berlin,Weihnacht to go im Kranoldkiez,Berlin,Berlin,source,52.428,13.327,contains,0,79.7,87,68,,1.2,0.3,0.4,0.9,2.6,3.9,4.4,0.6
+weihnachten-im-tierpark-berlin,Weihnachten im Tierpark,Berlin,Berlin,source,52.501554,13.531267,contains,0,58.7,49,85,,13.3,2.5,2.3,13,14.1,1.6,3,5.9
+weihnachten-in-westend-berlin,Weihnachten in Westend,Berlin,Berlin,source,52.512,13.259,contains,0,78.4,82,73,,4.2,4.6,4.5,3.5,2.8,3.4,3.6,2.2
+weihnachtszauber-gendarmenmarkt-berlin,WeihnachtsZauber Gendarmenmarkt,Berlin,Berlin,source,52.51357,13.392297,contains,0,82.4,89,73,,3.9,1.6,1.7,3.8,9.7,5.4,1,2.3
+weihnachtsbasar-der-schwedischen-gemeinde-lichterkonigin-luc,"Weihnachtsbasar der schwedischen Gemeinde ""Lichterkönigin Lucia""",Berlin,Berlin,source,52.487,13.328,contains,0,86.6,95,75,,1,0.6,0.5,0.6,3.7,2.8,3.3,0.3
+weihnachtsmarkt-lichterglanz-im-tannenwald-in-den-spath-sche,"Weihnachtsmarkt ""Lichterglanz im Tannenwald"" in den Späth'schen Baumschulen",Berlin,Berlin,source,52.453,13.471,contains,0,52,43,66,,4.3,4.3,2.7,19.9,19.7,0.9,6.1,2.8
+weihnachtsmarkt-alt-buckow-berlin,Weihnachtsmarkt Alt-Buckow,Berlin,Berlin,source,52.423,13.433,contains,0,80.6,82,78,,3,1.4,3.2,3,3.7,0.1,5.8,0.1
+weihnachtsmarkt-berlin-by-der-weinlobbyist-berlin,Weihnachtsmarkt Berlin by der Weinlobbyist,Berlin,Berlin,source,52.486,13.359,contains,0,86.4,95,74,,1.8,0.7,1.2,2.3,2.9,0.2,1.7,2
+weihnachtsmarkt-bolschestrasse-berlin,Weihnachtsmarkt Bölschestraße,Berlin,Berlin,source,52.452,13.624,contains,0,86.5,90,82,,1.2,1.2,1.3,2,3.3,1.2,6,2.6
+weihnachtsmarkt-hallen-am-borsigturm-berlin,Weihnachtsmarkt Hallen am Borsigturm,Berlin,Berlin,source,52.584,13.285,contains,0,84.5,88,80,,0.1,1,0,1.8,8.4,3.1,0.8,4.2
+weihnachtsmarkt-tempelhofer-hafen-berlin,Weihnachtsmarkt Tempelhofer Hafen,Berlin,Berlin,source,52.455,13.385,contains,0,82.1,93,65,,2.4,0.3,0.9,3,5.7,3.9,4.7,1.4
+weihnachtsmarkt-weddingmarkt-berlin,Weihnachtsmarkt Weddingmarkt,Berlin,Berlin,source,52.548,13.361,contains,0,86.8,94,76,,1.6,0.9,2.3,3.4,2.4,0.5,3.3,1.8
+weihnachtsmarkt-winterquartier-berlin,Weihnachtsmarkt Winterquartier,Berlin,Berlin,source,52.504,13.458,contains,0,78.4,83,72,,3.6,4.2,3.5,3.5,2.7,2.6,3.2,3.6
+weihnachtsmarkt-wintershopping-berlin,Weihnachtsmarkt Wintershopping,Berlin,Berlin,source,52.509,13.306,contains,0,89.7,96,80,,1.1,0.5,0.3,0.6,4.1,3.9,3.2,2.7
+weihnachtsmarkt-am-alexanderplatz-berlin,Weihnachtsmarkt am Alexanderplatz,Berlin,Berlin,source,52.521981,13.413636,contains,0,78.2,92,58,,1.5,0.7,0.5,4.4,8.5,5,3.2,0.1
+weihnachtsmarkt-am-kadewe-berlin,Weihnachtsmarkt am KaDeWe,Berlin,Berlin,source,52.501798,13.343001,contains,0,83.6,93,70,,0.6,0.1,0.3,1.3,5,3.8,6.1,0.2
+weihnachtsmarkt-am-schloss-charlottenburg-berlin,Weihnachtsmarkt am Schloss Charlottenburg,Berlin,Berlin,source,52.52,13.293,contains,0,80.1,84,74,,4.4,1.8,3.6,4.5,7.1,0.6,1.2,2.5
+weihnachtsmarkt-an-der-kaiser-wilhelm-gedachtniskirche-2026-,Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtniskirche 2026,Berlin,Berlin,source,52.504,13.334,contains,0,79.7,91,62,,0.4,1,0.3,0.9,6.9,6,2.9,0.3
+weihnachtsmarkt-auf-der-dicken-linda-berlin,Weihnachtsmarkt auf der Dicken Linda,Berlin,Berlin,source,52.466,13.438,contains,0,85.1,88,81,,2.9,0.9,3.8,4,4.1,3.4,4.4,2.5
+weihnachtsmarkt-im-paul-gerhardt-stift-berlin,Weihnachtsmarkt im Paul Gerhardt Stift,Berlin,Berlin,source,52.554,13.346,contains,0,82.9,93,68,,2.4,0.4,0.5,0.2,3.1,4,5.9,0.7
+weihnachtsmarkt-in-der-abenteueroase-berlin,Weihnachtsmarkt in der Abenteueroase,Berlin,Berlin,source,52.458,13.347,contains,0,66.4,61,75,,11.3,5.3,5.6,6.6,7.9,1.3,4.6,1.8
+weihnachtsmarkt-in-der-fundgrube-am-oberhafen-berlin,Weihnachtsmarkt in der Fundgrube am Oberhafen,Berlin,Berlin,source,52.529,13.205,contains,0,68.3,63,76,,9.8,2.7,3.7,7.7,3.8,2.8,13.8,2.4
+weihnachtsmarkt-in-der-linde-berlin,Weihnachtsmarkt in der Linde,Berlin,Berlin,source,52.474,13.31,contains,0,83.5,83,84,,3.3,4.4,4.3,4.7,5.1,3.9,6.8,4.3
+winter-am-thf-berlin,Winter am THF,Berlin,Berlin,source,52.477,13.387,contains,0,61.1,58,65,,7.2,6.6,11.2,4.7,8.3,6.2,5.3,2.2
+wintermarkt-schlossplatz-berlin-mitte-berlin,Wintermarkt Schlossplatz Berlin Mitte,Berlin,Berlin,source,52.516,13.401,contains,0,75,81,66,,6.7,2.3,1,3.7,10.7,2.3,2.3,0.6
+winterwelt-am-potsdamer-platz-berlin,Winterwelt am Potsdamer Platz,Berlin,Berlin,source,52.509801,13.37559,contains,0,80.7,89,69,,2.4,0.2,2.1,3.7,9.2,3.1,4.1,1.3
+freiheit-funfzehn-weihnachtsmarkt-fur-gross-klein-berlin,freiheit fünfzehn Weihnachtsmarkt für Groß & Klein,Berlin,Berlin,source,52.448,13.576,contains,0,82,86,77,,2.9,0.4,1.9,2,6.7,2.2,4.1,2.8
+weihnachtsmarkt-pankow-berlin,weihnachtsmarkt pankow,Berlin,Berlin,source,52.563,13.402,contains,0,79.8,77,83,,5.1,3.7,4.6,6.6,4.5,5.3,4.4,3.5
+okumenischer-adventsbasar-berlin,Ökumenischer Adventsbasar,Berlin,Berlin,source,52.62,13.356,contains,0,46.2,38,58,,2.9,0.6,5,-1,17.9,2.7,-1,0.7
+weihnachtsmarkt-bernau-brandenburg,Weihnachtsmarkt Bernau,Brandenburg,Brandenburg,source,52.678,13.589,contains,0,85.5,91,78,,0.6,0.4,0.9,1.8,6.7,1.3,1.8,0.2
+weihnachtsmarkt-der-tausend-sterne-cottbus,Weihnachtsmarkt der tausend Sterne,Cottbus,Brandenburg,source,51.76069,14.33434,contains,0,88.1,93,81,,2,0.2,0.2,1.9,3.7,1.5,3.6,2.2
+weihnachtsmarkt-konigs-wusterhausen-brandenburg,Weihnachtsmarkt Königs Wusterhausen,Brandenburg,Brandenburg,source,52.3,13.626,contains,0,79.5,87,69,,3.5,1.4,1.7,1.1,4.2,1,0.8,0.2
+adventsmarkt-hermannswerder-brandenburg,Adventsmarkt Hermannswerder,Brandenburg,Brandenburg,source,52.382,13.033,contains,0,33,23,84,,21.1,2.9,13.5,-1,0.2,0.2,-1,6.5
+adventsmarkt-werkstatten-hermannswerder-potsdam,Adventsmarkt Werkstätten Hermannswerder,Potsdam,Brandenburg,source,52.385156,13.037249,contains,0,36.6,27,81,,16.8,3.7,7.8,-1,5.5,2.9,-1,0.4
+adventsmarkt-mit-allen-sinnen-campus-oberlinhaus-potsdam,"Adventsmarkt mit allen Sinnen, Campus Oberlinhaus",Potsdam,Brandenburg,source,52.393685,13.088617,contains,0,82.2,89,71,,4.1,1.5,1.8,0.7,0.5,1.5,4.1,2.4
+adventswochenende-im-schloss-belvedere-potsdam,Adventswochenende im Schloss Belvedere,Potsdam,Brandenburg,source,52.418612,13.059284,contains,0,50.3,40,76,,13,6.5,9.9,11,8.9,3.1,8,9
+botanischer-garten-weihnachtszauber-und-adventsfloristik-pot,Botanischer Garten: Weihnachtszauber und Adventsfloristik,Potsdam,Brandenburg,source,52.404035,13.025456,contains,0,45.4,35,76,,9.2,6.1,12.5,14.8,18.7,0,12,1.6
+bohmischer-weihnachtsmarkt-babelsberg-potsdam,Böhmischer Weihnachtsmarkt Babelsberg,Potsdam,Brandenburg,source,52.393618,13.095165,contains,0,83.5,87,78,,4.5,3.1,1.4,2.3,2.9,1.6,4.4,3.5
+eisfest-mit-wintermarkt-das-minsk-potsdam,Eisfest mit Wintermarkt DAS MINSK,Potsdam,Brandenburg,source,52.388997,13.06438,contains,0,74.6,80,66,,5.6,3.6,2.1,4.4,7,0.7,1.6,2.6
+hofweihnachtsmarkt-in-der-alexandrowka-potsdam,Hofweihnachtsmarkt in der Alexandrowka,Potsdam,Brandenburg,source,52.411498,13.058204,contains,0,70.5,66,77,,9.1,2.3,5.8,2.2,7.8,3.1,3.8,1.8
+krongut-adventsdorf-potsdam,Krongut Adventsdorf,Potsdam,Brandenburg,source,52.408537,13.03078,contains,0,24.3,14,71,,-1,-1,2.4,-1,-1,0.4,2.6,-1
+markt-in-der-halle-brandenburg,MARKT in der Halle,Brandenburg,Brandenburg,source,52.401,13.054,contains,0,87.8,93,80,,1.9,0.9,0.5,1,4.4,2.3,0.3,2.8
+nachhaltiger-adventsmarkt-naju-potsdam,Nachhaltiger Adventsmarkt NAJU,Potsdam,Brandenburg,source,52.396275,13.051591,contains,0,78.6,84,70,,6.3,1.8,1.9,5.2,2.7,1.4,0.6,3
+nikolausmarkt-potsdam,Nikolausmarkt,Potsdam,Brandenburg,source,52.396171,13.036089,contains,0,81.6,82,81,,4.2,4.1,3.7,4.9,2.7,1.2,5.7,4
+potsdamer-schokoladenmarkt-brandenburg,Potsdamer Schokoladenmarkt,Brandenburg,Brandenburg,source,52.396,13.06,contains,0,81.6,89,71,,1.1,0.6,1,3.6,6.5,2.6,1.7,2.1
+potsdamer-weihnachtszauber-brandenburg,Potsdamer Weihnachtszauber,Brandenburg,Brandenburg,source,52.401,13.059,contains,0,87.9,95,77,,0.5,0.1,0.4,0.5,1.4,2.5,0.7,1.3
+potsdamer-weihnachtszauber-brandenburger-strasse-potsdam,"Potsdamer Weihnachtszauber, Brandenburger Straße",Potsdam,Brandenburg,source,52.400228,13.053516,contains,0,87.7,94,79,,2.2,0.1,0.2,0.6,3.4,2.7,1.4,2
+potsdamer-weihnachtszauber-kunsthandwerkermarkt-potsdam,"Potsdamer Weihnachtszauber, Kunsthandwerkermarkt",Potsdam,Brandenburg,source,52.399392,13.050176,contains,0,86.2,91,79,,2.4,0.3,0.1,0.6,2.4,5.1,1.6,2.1
+potsdamer-weihnachtszauber-luisenplatz-potsdam,"Potsdamer Weihnachtszauber, Luisenplatz",Potsdam,Brandenburg,source,52.399494,13.047648,contains,0,85.3,92,75,,1.8,1,1,0.7,1.8,2.9,1.7,0.9
+potsdamer-weihnachtszauber-sternengasse-potsdam,"Potsdamer Weihnachtszauber, Sternengasse",Potsdam,Brandenburg,source,52.400343,13.049801,contains,0,85.7,91,78,,3.2,0.5,1.6,2.4,1,3.6,0.5,2.7
+sinterklaas-fest-im-hollandischen-viertel-potsdam,Sinterklaas-Fest im Holländischen Viertel,Potsdam,Brandenburg,source,52.402996,13.060599,contains,0,86.2,93,76,,4,0.1,0.3,0.9,1.9,2.2,1.4,2.4
+sternenmarkt-mit-sternenfest-potsdam,Sternenmarkt mit Sternenfest,Potsdam,Brandenburg,source,52.396171,13.056385,contains,0,78.7,86,68,,2.6,1.1,1.9,1.7,5.7,4.1,0.1,3.6
+waldstadter-nikolausmarkt-potsdam,Waldstädter Nikolausmarkt,Potsdam,Brandenburg,source,52.364761,13.0905,contains,0,83.5,82,85,,4.2,2.8,1.9,2.8,0.6,1.9,2.6,4.1
+weihnachtsmarkt-kreativ-quartier-potsdam,Weihnachtsmarkt Kreativ Quartier,Potsdam,Brandenburg,source,52.39648,13.05457,contains,0,79.1,85,70,,4.4,0.1,2.6,4.8,3.1,0.9,0.3,4.8
+weinnacht-auf-dem-koniglichen-weinberg-potsdam,Weinnacht auf dem Königlichen Weinberg,Potsdam,Brandenburg,source,52.406299,13.019117,contains,0,50.2,40,76,,7.4,4.4,12.8,10.1,21,2.1,9.6,4
+advent-an-der-kirche-grube-potsdam,Advent an der Kirche Grube,Potsdam,Brandenburg,source,52.432037,12.953214,contains,0,31.8,22,65,,8.4,-1,-1,-1,-1,0.7,-1,1.5
+der-etwas-andere-weihnachtsmarkt-im-naturparkzentrum-branden,"Der ""etwas andere"" Weihnachtsmarkt im Naturparkzentrum",Brandenburg,Brandenburg,source,52.041,12.577,contains,0,33.6,24,60,,-1,2.5,2.5,-1,-1,1.1,13.7,2.3
+golmer-adventsmarkt-potsdam,Golmer Adventsmarkt,Potsdam,Brandenburg,source,52.408954,12.973276,contains,0,64.3,58,74,,6.6,2,5.9,12.9,10.5,1.8,1.9,1.7
+weihnachtsmarkt-ludwigsfelde-brandenburg,Weihnachtsmarkt Ludwigsfelde,Brandenburg,Brandenburg,source,52.301,13.26,contains,0,78.2,88,63,,1.7,1.5,1.8,2.2,3.3,3,2,1.3
+prenzlauer-weihnachtsmarkt-brandenburg,Prenzlauer Weihnachtsmarkt,Brandenburg,Brandenburg,source,53.313,13.856,contains,0,72.8,81,61,,4,2.4,2.5,1.5,3.6,1.8,6.3,2.2
+bremer-weihnachtsmarkt-bremen,Bremer Weihnachtsmarkt,Bremen,Bremen,source,53.075833,8.807222,contains,0,88,94,79,,3.4,1,0.9,2.1,3.7,1,0.9,0.8
+bergedorfer-weihnachtsmarkt-hamburg,Bergedorfer Weihnachtsmarkt,Hamburg,Hamburg,nominatim_address,53.489655,10.21263,contains,0,88.2,90,86,,3.4,0.6,2.4,2.5,4.8,1,1,1.5
+harburger-weihnachtsmarkt-hamburg,Harburger Weihnachtsmarkt,Hamburg,Hamburg,nominatim_address,53.459117,9.979524,contains,0,87.9,96,76,,2.9,2.4,2.1,0.8,5.1,0.5,0.3,3.1
+historischer-weihnachtsmarkt-rathausmarkt-hamburg,Historischer Weihnachtsmarkt Rathausmarkt,Hamburg,Hamburg,nominatim_address,53.550861,9.992898,contains,0,81.9,89,71,,2.3,1.4,1.7,2.2,7.4,5.8,1.7,0.1
+santa-pauli-hamburg,Santa Pauli,Hamburg,Hamburg,nominatim_address,53.549517,9.965654,contains,0,84,92,72,,1.2,0.3,0.3,3.2,6.3,4.4,2.2,2.9
+weihnachtlicher-gansemarkt-hamburg,Weihnachtlicher Gänsemarkt,Hamburg,Hamburg,nominatim_address,53.555659,9.98604,contains,0,76.9,88,61,,1.4,0.4,1.3,1.2,6.8,5.8,3.8,0.8
+weihnachtsmarkt-altona-ottensen-hamburg,Weihnachtsmarkt Altona-Ottensen,Hamburg,Hamburg,nominatim_address,53.552092,9.933129,contains,0,90.1,96,81,,1,0.5,0.5,0.7,5,2.9,2.5,0.9
+weihnachtsmarkt-gerhart-hauptmann-platz-hamburg,Weihnachtsmarkt Gerhart-Hauptmann-Platz,Hamburg,Hamburg,nominatim_address,53.551478,9.999113,contains,0,79.8,92,61,,2.5,0.1,0.2,1.7,6.8,5.3,2.2,2.4
+weihnachtsmarkt-hafencity-hamburg,Weihnachtsmarkt HafenCity,Hamburg,Hamburg,nominatim_address,53.543252,9.9978,contains,0,76.9,91,55,,0.8,0.8,0.6,5.5,6.5,1.2,2.6,1.1
+weihnachtsmarkt-osterstrasse-hamburg,Weihnachtsmarkt Osterstraße,Hamburg,Hamburg,nominatim_address,53.576298,9.952203,contains,0,86.5,94,75,,1.4,0.7,0.3,0.8,2.6,1.7,10.4,0
+weihnachtsmarkt-spitalerstrasse-hamburg,Weihnachtsmarkt Spitalerstraße,Hamburg,Hamburg,nominatim_address,53.551876,10.002478,contains,0,81.1,92,65,,2.7,0,0.7,1.8,6.9,6,4.3,0.1
+weihnachtsmarkt-an-der-hauptkirche-st-petri-hamburg,Weihnachtsmarkt an der Hauptkirche St. Petri,Hamburg,Hamburg,nominatim_address,53.550709,9.997565,contains,0,78.9,92,59,,1.5,1.8,0.7,1.6,5.5,4.2,2.6,0.4
+weihnachtsmarkt-auf-der-fleetinsel-hamburg,Weihnachtsmarkt auf der Fleetinsel,Hamburg,Hamburg,nominatim_address,53.548986,9.986015,contains,0,77.2,89,60,,3.7,1.1,1.5,1.4,10.3,2.5,2.2,0.9
+weisser-zauber-jungfernstieg-hamburg,Weißer Zauber Jungfernstieg,Hamburg,Hamburg,nominatim_address,53.552095,9.993397,contains,0,78.3,90,61,,2.2,1.5,1.3,1.8,7.8,2.4,3.4,1.5
+winter-pride-hamburg,Winter Pride,Hamburg,Hamburg,nominatim_address,53.557928,10.012864,contains,0,87.7,91,83,,3.8,0.7,0.1,2.2,2.4,4.5,2.7,1.9
+darmstadter-weihnachtsmarkt-darmstadt-stadte,Darmstädter Weihnachtsmarkt,,Hessen,source,49.872582,8.655509,contains,0,86.6,95,74,,1.3,0.3,0.2,2.6,2.4,1.5,2.5,1.2
+finnischer-und-schwedischer-weihnachtsmarkt-frankfurt-am-mai,Finnischer und Schwedischer Weihnachtsmarkt,Frankfurt am Main,Hessen,nominatim_marktplatz,50.110867,8.68388,contains,0,86.6,93,77,,1.1,0.5,0.3,1.7,9.2,1.5,0.6,0.6
+frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),Frankfurt am Main,Hessen,nominatim_address,50.11021,8.682166,contains,0,84,91,74,,3.1,0.2,0.8,2.6,8.8,0.4,1.2,1.6
+kinder-weihnachtsmarkt-mainkai-frankfurt-am-main,Kinder-Weihnachtsmarkt Mainkai,Frankfurt am Main,Hessen,nominatim_address,50.109326,8.683706,contains,0,80.2,87,71,,1.5,1.2,2.9,4,10.9,1.9,2.2,2.8
+rosa-weihnachtsmarkt-frankfurt-am-main,Rosa Weihnachtsmarkt,Frankfurt am Main,Hessen,nominatim_address,50.11271,8.679744,contains,0,89.6,96,80,,1.3,0.2,0.3,1.9,4.2,2.6,1.3,0.9
+sachsenhauser-weihnachtsmarkt-am-goetheturm-frankfurt-am-mai,Sachsenhäuser Weihnachtsmarkt am Goetheturm,Frankfurt am Main,Hessen,nominatim_address,50.088993,8.711373,contains,0,38.8,29,77,,13.3,0.7,2.1,21.2,21.4,0.5,20.9,2
+weihnachtsrossmarkt-frankfurt-am-main,WeihnachtsRoßmarkt,Frankfurt am Main,Hessen,nominatim_address,50.112287,8.676683,contains,0,86.9,94,76,,2.5,0.3,1.1,1.8,2.6,4.7,2.6,2.1
+marchenweihnachtsmarkt-kassel-kassel,Märchenweihnachtsmarkt Kassel,Kassel,Hessen,source,51.31581,9.49802,contains,0,89.4,93,84,,1.1,0.9,0.9,1.2,5.9,3.1,2,0.7
+adventsmarkt-am-rathaus-marburg,Adventsmarkt am Rathaus,Marburg,Hessen,nominatim_address,50.809132,8.770479,contains,0,81.4,89,70,,0.8,0,0.3,1.3,6.9,4.2,0.9,0.2
+weihnachtsmarkt-an-der-elisabethkirche-marburg,Weihnachtsmarkt an der Elisabethkirche,Marburg,Hessen,nominatim_address,50.814923,8.769969,contains,0,77.4,87,63,,1.9,1.8,1.7,2,8.6,3.4,1.3,1.3
+schlitzer-weihnachtskerze-schlitz,Schlitzer Weihnachtskerze,Schlitz,Hessen,source,50.673,9.56061,contains,0,71.4,74,67,,5.3,1.3,3,3,11.5,1.2,3,5.7
+kindersternschnuppenmarkt-wiesbaden,Kindersternschnuppenmarkt,Wiesbaden,Hessen,source,50.07848,8.239747,contains,0,81.7,91,68,,2.1,0.7,1.2,1,4.2,3.6,2.1,1.3
+wiesbadener-sternschnuppenmarkt-wiesbaden,Wiesbadener Sternschnuppenmarkt,Wiesbaden,Hessen,source,50.081944,8.241389,contains,0,86.7,88,84,,2.2,0.5,0.3,2,6.7,5,2.7,2.8
+rostocker-weihnachtsmarkt-rostock-stadte,Rostocker Weihnachtsmarkt,,Mecklenburg-Vorpommern,source,54.088333,12.135,contains,0,89.8,92,86,,2.4,0.8,0.3,1.4,3,0.5,1.6,3
+weihnachtsmarkt-warnemunde-rostock,Weihnachtsmarkt Warnemünde,Rostock,Mecklenburg-Vorpommern,source,54.17677,12.08428,contains,0,91.6,95,87,,1,0.5,0.4,0.6,2.6,1.7,4,0.8
+mittelalter-weihnachtsmarkt-im-johanniskloster-nikolai-markt,Mittelalter-Weihnachtsmarkt im Johanniskloster (Nikolai-Markt),Stralsund,Mecklenburg-Vorpommern,nominatim_address,54.317343,13.092012,contains,0,84.9,87,82,,4,0.8,1.3,2.1,2.9,3.4,1.5,2
+stralsunder-weihnachtsmarkt-alter-markt-stralsund,Stralsunder Weihnachtsmarkt - Alter Markt,Stralsund,Mecklenburg-Vorpommern,nominatim_address,54.316007,13.090272,contains,0,86.7,89,83,,2.1,0.9,0.5,0.9,3.1,3.5,0.9,2.2
+stralsunder-weihnachtsmarkt-neuer-markt-stralsund,Stralsunder Weihnachtsmarkt - Neuer Markt,Stralsund,Mecklenburg-Vorpommern,nominatim_address,54.31099,13.087935,contains,0,80.9,83,77,,1.4,0.3,1.2,1.3,5.3,3.6,2.1,1.7
+wismarer-weihnachtsmarkt-wismar,Wismarer Weihnachtsmarkt,Wismar,Mecklenburg-Vorpommern,source,53.89136,11.46615,contains,0,85.4,90,79,,1.3,0.9,0.9,1.9,3.5,4.1,4.6,0.4
+braunschweiger-weihnachtsmarkt-braunschweig,Braunschweiger Weihnachtsmarkt,Braunschweig,Niedersachsen,source,52.2644,10.5244,contains,0,84.8,92,74,,2.1,1,1.1,2.9,2.5,5,2.9,1.6
+bremerhavener-weihnachtsmarkt-bremerhaven,Bremerhavener Weihnachtsmarkt,Bremerhaven,Niedersachsen,source,53.54089,8.58175,contains,0,79.4,85,71,,1.4,0.5,1,4.3,6.8,2.9,1.5,1.2
+gottinger-weihnachtsmarkt-gottingen,Göttinger Weihnachtsmarkt,Göttingen,Niedersachsen,source,51.532878,9.934681,contains,0,90.9,92,89,,1.9,0.3,0.1,0.2,5.3,1.4,2.3,0.9
+roncalli-weihnachtsdorf-hannover,Roncalli Weihnachtsdorf,Hannover,Niedersachsen,source,52.375691,9.740223,contains,0,83.1,88,76,,1.7,0.3,0.3,2,13.2,7.9,2.6,0.4
+weihnachtsmarkt-lister-meile-hannover,Weihnachtsmarkt Lister Meile,Hannover,Niedersachsen,source,52.38245,9.74523,contains,0,90.4,95,84,,0.2,0.6,0.8,1.2,5.7,0.2,3.2,2.3
+weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,Mitte,Niedersachsen,source,52.37162,9.735354,contains,0,87.6,92,81,,2.7,0.2,1,2.6,12.4,2,1.4,2.3
+weihnachtsmarkt-sarstedt-hildesheim,Weihnachtsmarkt Sarstedt,,Niedersachsen,source,52.234113,9.853401,contains,0,79.5,81,77,,6.6,0.6,0.6,4.2,3.2,3.9,2.3,2.5
+oldenburger-lambertimarkt-oldenburg,Oldenburger Lambertimarkt,Oldenburg,Niedersachsen,source,53.13891,8.21471,contains,0,87.8,91,83,,1.6,0.2,0.3,1.5,4,3.2,2.5,2.8
+osnabrucker-weihnachtsmarkt-osnabruck,Osnabrücker Weihnachtsmarkt,Osnabrück,Niedersachsen,nominatim_marktplatz,52.27751,8.04178,contains,0,89.3,93,84,,1.7,0.8,0.8,2,3.3,3.7,0.7,2.7
+wolfenbutteler-weihnachtsmarkt-wolfenbuttel,Wolfenbütteler Weihnachtsmarkt,,Niedersachsen,source,52.162706,10.531428,contains,0,83.2,90,73,,3.2,1.3,1.8,2.3,0.4,1.3,1.9,1.2
+aachener-weihnachtsmarkt-aachen-mitte,Aachener Weihnachtsmarkt,Aachen-Mitte,Nordrhein-Westfalen,source,50.7756,6.08382,contains,0,90.4,93,87,,0.9,1.3,0.6,0.1,2,1.6,1.9,3.4
+bielefelder-weihnachtsmarkt-bielefeld,Bielefelder Weihnachtsmarkt,Bielefeld,Nordrhein-Westfalen,source,52.02041,8.53198,contains,0,92.3,95,88,,2.5,0.3,0.5,0.8,4,1.1,0.1,2.4
+bochumer-weihnachtsmarkt-bochum,Bochumer Weihnachtsmarkt,Bochum,Nordrhein-Westfalen,source,51.4799,7.21805,contains,0,87.5,95,76,,1.6,0.3,0.6,0.2,4.1,3.6,3.2,2.9
+bonner-weihnachtsmarkt-in-der-innenstadt-bonn,Bonner Weihnachtsmarkt in der Innenstadt,Bonn,Nordrhein-Westfalen,source,50.73531,7.10182,contains,0,89,94,81,,0.8,0.4,0.4,0.7,5.9,3.1,1.6,2
+ehrenfelder-weihnachtsmarkt-koln,Ehrenfelder Weihnachtsmarkt,Köln,Nordrhein-Westfalen,nominatim_address,50.952128,6.917987,contains,0,84.7,95,70,,1.6,1.1,1.6,4,2.1,2.7,1.3,0.6
+heinzels-wintermarchen-koln,Heinzels Wintermärchen,Köln,Nordrhein-Westfalen,nominatim_address,50.935239,6.957603,contains,0,86.4,97,71,,1.4,0.4,1.4,1.8,2.8,4,1.8,0.1
+markt-der-engel-koln,Markt der Engel,Köln,Nordrhein-Westfalen,nominatim_address,50.936038,6.947659,contains,0,85.6,95,72,,0.3,1.4,0.5,2.4,5.1,5.9,2.6,0.1
+markt-der-herzen-koln,Markt der Herzen,Köln,Nordrhein-Westfalen,nominatim_address,50.936339,6.940454,contains,0,84.8,96,68,,1.8,0.9,0.9,2.4,4.4,5.9,2.1,0.6
+weihnachtsmarkt-am-kolner-dom-koln,Weihnachtsmarkt am Kölner Dom,Köln,Nordrhein-Westfalen,nominatim_address,50.940249,6.957987,contains,0,85.7,90,80,,1.7,1.2,0.6,1.9,9.6,3.6,1.2,3.2
+adventszauber-am-zoo-dortmund-dortmund,Adventszauber am Zoo Dortmund,Dortmund,Nordrhein-Westfalen,nominatim_address,51.479456,7.468977,contains,0,47.8,38,84,,14.3,4.4,6.1,8.4,8,0.3,7,8.4
+aplerbecker-nikolausmarkt-dortmund,Aplerbecker Nikolausmarkt,Dortmund,Nordrhein-Westfalen,nominatim_address,51.492919,7.554372,contains,0,79.3,88,67,,3.7,2,2.8,4.3,5,0.9,4.9,2.3
+dellwig-im-advent-dortmund,Dellwig im Advent,Dortmund,Nordrhein-Westfalen,nominatim_address,51.509159,7.349388,contains,0,35.5,26,80,,17.7,15.3,11.8,16.9,15,1,1.1,7.5
+dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,Dortmund,Nordrhein-Westfalen,nominatim_address,51.512973,7.464579,contains,0,89.9,94,85,,0.8,0.2,0.2,0.8,3.1,2.5,1.1,2.2
+hoeschpark-wintermarchen-dortmund,Hoeschpark Wintermärchen,Dortmund,Nordrhein-Westfalen,nominatim_address,51.526745,7.492726,contains,0,49.5,39,69,,9.8,11.4,3.2,14,8,2.7,14.7,10.2
+indoor-weihnachtsmarkt-horde-dortmund,Indoor-Weihnachtsmarkt Hörde,Dortmund,Nordrhein-Westfalen,nominatim_address,51.488431,7.497245,contains,0,83.8,94,69,,1.1,1.1,1.2,2.4,3.8,3.7,2.7,1
+marten-im-advent-dortmund,Marten im Advent,Dortmund,Nordrhein-Westfalen,nominatim_address,51.510484,7.383584,contains,0,80.5,87,71,,2.8,0.7,1.2,2,4.6,0.8,0.5,2.7
+mengeder-adventsmarkt-dortmund,Mengeder Adventsmarkt,Dortmund,Nordrhein-Westfalen,nominatim_address,51.570324,7.378979,contains,0,79.9,88,68,,5.2,1,1.5,0.5,4.8,3.1,5.6,1.1
+wischlinger-weihnachtszauber-dortmund,Wischlinger Weihnachtszauber,Dortmund,Nordrhein-Westfalen,nominatim_address,51.519587,7.404799,contains,0,46.2,36,82,,9.7,10.3,5.6,18.1,5.7,0.7,-1,4.2
+duisburger-weihnachtsmarkt-duisburg,Duisburger Weihnachtsmarkt,Duisburg,Nordrhein-Westfalen,source,51.43306,6.76813,contains,0,87.9,95,77,,2,0.8,0.3,1.2,2.3,1.1,3.6,0.2
+altstadt-markt-dusseldorf,Altstadt-Markt,Düsseldorf,Nordrhein-Westfalen,nominatim_address,51.225349,6.774746,contains,0,89.4,94,82,,0.6,0.5,0.5,1.7,5.9,4.1,1.2,1.9
+engelchen-markt-dusseldorf,Engelchen-Markt,Düsseldorf,Nordrhein-Westfalen,source,51.225284,6.776386,contains,0,87.4,94,78,,0.1,0.6,0.4,2,6.5,1.9,2.3,0.4
+handwerker-markt-dusseldorf,Handwerker-Markt,Düsseldorf,Nordrhein-Westfalen,source,51.22581,6.772016,contains,0,87.8,93,80,,1.9,0.2,0,1,5,3.7,1.1,4
+ko-bogen-markt-dusseldorf,Kö-Bogen-Markt,Düsseldorf,Nordrhein-Westfalen,nominatim_address,51.227069,6.781054,contains,0,83.1,89,74,,0.9,0.4,0.9,4.4,9.3,0.5,4.5,1.5
+ko-lichter-markt-dusseldorf,Kö-Lichter-Markt,Düsseldorf,Nordrhein-Westfalen,source,51.223019,6.779219,contains,0,81,91,67,,3.1,1.5,1.1,3.2,2.7,1.4,2.6,0.6
+marchen-markt-dusseldorf,Märchen-Markt,Düsseldorf,Nordrhein-Westfalen,source,51.226386,6.780539,contains,0,82.1,87,74,,1.3,1.5,1.2,3.5,9.4,3,4.3,2.9
+roncalli-weihnachtsmarkt-dusseldorf,Roncalli-Weihnachtsmarkt,Düsseldorf,Nordrhein-Westfalen,nominatim_marktplatz,51.225851,6.772227,contains,0,87.8,93,80,,1.9,0.2,0,1,5,3.7,1.1,4
+schadow-markt-dusseldorf,Schadow-Markt,Düsseldorf,Nordrhein-Westfalen,nominatim_address,51.225923,6.781116,contains,0,83.4,91,71,,0.1,0.6,0.1,2.5,8.4,2,3.3,1.8
+sternchen-markt-dusseldorf,Sternchen-Markt,Düsseldorf,Nordrhein-Westfalen,source,51.224651,6.776403,contains,0,84.6,94,71,,0.8,0.4,0.2,1.7,5.6,2.1,2.5,0.3
+weihnachtsmarkt-burgplatz-dusseldorf,Weihnachtsmarkt Burgplatz,Düsseldorf,Nordrhein-Westfalen,nominatim_address,51.227028,6.77137,contains,0,85.4,90,79,,3.2,0.7,0.3,3.3,4.7,5,1.6,5.2
+13-altenessener-adventsmarkt-essen,13. Altenessener Adventsmarkt,Essen,Nordrhein-Westfalen,source,51.496377,7.008464,contains,0,79.4,92,60,,1.6,0.1,0.8,1.1,2.5,1.1,6.4,0.5
+23-ruttenscheider-wintermarkt-essen,23. Rüttenscheider Wintermarkt,Essen,Nordrhein-Westfalen,source,51.437532,7.006115,contains,0,85.4,94,72,,0.7,0.3,0.7,0.4,4.6,6.7,4.5,0.1
+30-borbecker-weihnachtsmarkttag-essen,30. Borbecker Weihnachtsmarkttag,Essen,Nordrhein-Westfalen,source,51.474088,6.949888,contains,0,87.8,92,81,,1.9,1,1.1,0.3,2.7,1.2,3.3,1.4
+54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,Essen,Nordrhein-Westfalen,source,51.456526,7.011059,contains,0,88.9,95,80,,2.7,0.4,0.8,1.4,3.1,5.4,0.7,3.2
+adventsdorf-2026-essen,Adventsdorf 2026,Essen,Nordrhein-Westfalen,source,51.362877,6.937579,contains,0,83.1,88,75,,1.6,0.1,1,3.5,4.9,2.6,0.2,2.4
+adventsmarkt-adventsgenuss-an-stephanus-essen,Adventsmarkt (Adventsgenuss an Stephanus),Essen,Nordrhein-Westfalen,source,51.421892,7.072641,contains,0,63.5,62,67,,2.4,4.5,2.6,9.6,3.8,0.8,11.1,2
+adventsmarkt-heisingen-2026-essen,Adventsmarkt Heisingen 2026,Essen,Nordrhein-Westfalen,source,51.401574,7.068916,contains,0,82.5,88,74,,1.6,0.7,1,1.5,1.9,0.9,5.6,3.5
+adventszauber-essen,Adventszauber,Essen,Nordrhein-Westfalen,source,51.390934,7.081601,contains,0,82.1,92,67,,1.1,1.1,1.3,0.9,3.9,3.2,2.4,0.3
+bocholder-weihnachtsmarkt-essen,Bocholder Weihnachtsmarkt,Essen,Nordrhein-Westfalen,source,51.477523,6.975365,contains,0,68.7,68,69,,5.4,4,3.7,7.1,5.2,0.4,16.2,3.3
+burgweihnacht-an-der-burg-altendorf-essen,BurgWeihnacht an der Burg Altendorf,Essen,Nordrhein-Westfalen,source,51.417238,7.122906,contains,0,67.7,71,63,,2.5,0.9,2.6,4.8,3.7,0.5,-1,1.3
+frohnhauser-nikolausmarkt-2026-essen,Frohnhauser Nikolausmarkt 2026,Essen,Nordrhein-Westfalen,source,51.44952,6.973018,contains,0,86.1,94,75,,0.7,0.5,0.3,1.1,3.7,1,3.1,0
+mittelalter-weihnachtsmarkt-essen,Mittelalter-Weihnachtsmarkt,Essen,Nordrhein-Westfalen,source,51.448345,7.074322,contains,0,82,91,69,,3.5,0.6,1.3,0.7,1.5,1.4,1.3,1.1
+nikolausmarkt-essen,Nikolausmarkt,Essen,Nordrhein-Westfalen,source,51.497438,7.047519,contains,0,75.3,80,69,,1.8,2.9,1.3,1.2,2.1,2.6,14.2,1.2
+steeler-weihnachtsmarkt-essen,Steeler Weihnachtsmarkt,Essen,Nordrhein-Westfalen,source,51.448245,7.07579,contains,0,83.9,90,74,,1.3,0.9,1.2,1.3,1.8,1.3,1.9,1.7
+weihnachtsmarkt-margarethenhohe-2026-essen,Weihnachtsmarkt Margarethenhöhe 2026,Essen,Nordrhein-Westfalen,source,51.432463,6.977027,contains,0,77.9,80,74,,0.4,2.8,1.8,0.8,6.4,3.2,1.9,1.6
+werdener-weihnachtsmarkt-essen,Werdener Weihnachtsmarkt,Essen,Nordrhein-Westfalen,source,51.389076,7.001457,contains,0,85.1,92,74,,1.7,0.1,0.1,0.6,0.3,3.3,1.5,2.7
+wintermarkt-im-sudviertel-2026-essen,Wintermarkt im Südviertel 2026,Essen,Nordrhein-Westfalen,source,51.44129,7.015035,contains,0,84.4,90,76,,1.6,0.7,0.6,2.8,5.5,3.2,1.2,2.7
+weihnachten-in-gelsenkirchen-heinrich-konig-platz-gelsenkirc,Weihnachten in Gelsenkirchen - Heinrich-König-Platz,Gelsenkirchen,Nordrhein-Westfalen,source,51.50989,7.09456,contains,0,87.4,94,77,,1.8,1.2,0.6,0.9,3.9,2.5,5.5,0.2
+uckendorfer-weihnachtsmarkt-gelsenkirchen,Ückendorfer Weihnachtsmarkt,Gelsenkirchen,Nordrhein-Westfalen,source,51.49918,7.12008,contains,0,74.5,73,77,,1.3,6.4,1.6,3.2,5.3,0.4,-1,2
+herforder-weihnachtsmarkt-herford,Herforder Weihnachtsmarkt,Herford,Nordrhein-Westfalen,nominatim_rathaus,52.116017,8.670024,contains,0,85,91,77,,0.3,1.5,2.1,2.2,2.5,1.2,0.8,1.3
+bad-salzufler-weihnachtstraum-bad-salzuflen,Bad Salzufler Weihnachtstraum,Bad Salzuflen,Nordrhein-Westfalen,source,52.083551,8.746328,contains,0,85.3,89,80,,1.8,0.9,0.9,2.3,5,0.4,4.6,1.1
+nikolausmarkt-auf-hugenpoet-essen,Nikolausmarkt auf Hugenpoet,Essen,Nordrhein-Westfalen,source,51.361907,6.916702,contains,0,27.4,17,67,,21.7,2.7,19.1,17,-1,1,-1,3.2
+32-haarzopfer-weihnachtsmarkt-essen,32. Haarzopfer Weihnachtsmarkt,Essen,Nordrhein-Westfalen,source,51.419627,6.957026,contains,0,68,69,66,,1.6,2.5,1.3,1.7,6.8,3.6,-1,2.1
+aegidii-weihnachtsmarkt-munster,Aegidii-Weihnachtsmarkt,Münster,Nordrhein-Westfalen,source,51.960478,7.623027,contains,0,86.2,92,78,,0.8,0.1,0.1,2.9,2.3,2.3,1.2,0.4
+giebelhuuskesmarkt-munster,Giebelhüüskesmarkt,Münster,Nordrhein-Westfalen,source,51.963964,7.622745,contains,0,85.2,89,79,,1.6,0.6,0.8,0.3,1.2,2.1,1,1.7
+lichtermarkt-st-lamberti-munster,Lichtermarkt St. Lamberti,Münster,Nordrhein-Westfalen,source,51.962696,7.628854,contains,0,87.4,91,82,,2,0.9,0.7,1,2.9,3.7,0.8,1.2
+rund-um-das-rathaus-munster,Rund um das Rathaus,Münster,Nordrhein-Westfalen,source,51.961378,7.6292,contains,0,89.3,91,87,,2,0.6,0.8,2.1,4.4,1,2.3,0.5
+weihnachtsdorf-am-kiepenkerl-munster,Weihnachtsdorf am Kiepenkerl,Münster,Nordrhein-Westfalen,source,51.964185,7.626305,contains,0,85.1,91,75,,2,0.5,0.1,1.3,3.7,1.5,2.8,0.2
+weihnachtsmarkt-an-der-pferdegasse-munster,Weihnachtsmarkt an der Pferdegasse,Münster,Nordrhein-Westfalen,source,51.961763,7.623657,contains,0,85.3,90,78,,2.4,2.1,2.4,4.4,3.9,0.7,0.5,1.5
+westfalischer-weihnachtsmarkt-auf-dem-muhlenhof-in-munster-m,Westfälischer Weihnachtsmarkt auf dem Mühlenhof in Münster,Münster,Nordrhein-Westfalen,source,51.94981,7.5982,contains,0,44.4,34,80,,15,0.9,11.3,14.9,11.5,0.6,2.1,7.1
+x-ms-weihnachtsmarkt-munster,X-MS Weihnachtsmarkt,Münster,Nordrhein-Westfalen,source,51.959053,7.628776,contains,0,89.2,92,85,,1.8,1.5,0.3,0.4,4.4,1.1,1,0.4
+alternativer-adventsmarkt-oberbergischer-kreis,Alternativer Adventsmarkt,,Nordrhein-Westfalen,source,51.118515,7.398168,contains,0,79.8,90,64,,2.9,1.7,1.3,1.7,5.6,2.6,2.3,2.7
+centro-weihnachtsmarkt-oberhausen-oberhausen,Centro Weihnachtsmarkt Oberhausen,Oberhausen,Nordrhein-Westfalen,source,51.48938,6.87857,contains,0,71.4,68,76,,6.8,1.9,0.2,2.3,9,2.8,7,4.4
+weihnachtsdorf-rheinisch-bergischer-kreis,Weihnachtsdorf,,Nordrhein-Westfalen,source,50.957253,7.274162,contains,0,29,19,54,1,-1,-1,10.5,-1,-1,1.4,-1,2.8
+siegener-weihnachtsmarkt-siegen-wittgenstein,Siegener Weihnachtsmarkt,,Nordrhein-Westfalen,source,50.873976,8.021455,contains,0,81.7,88,73,,3.7,1.6,0.2,3,6.5,2.6,1.4,1.4
+16-weihnachtsmarkt-mollen-voerde,16. Weihnachtsmarkt Möllen,Voerde,Nordrhein-Westfalen,nominatim_rathaus,51.59737,6.682301,contains,0,73.1,82,60,,2.7,1.1,2.6,2.6,6.8,4.3,5.5,1.6
+21-adventsmarkt-an-der-evangelischen-kirche-rheinberg,21. Adventsmarkt an der Evangelischen Kirche,Rheinberg,Nordrhein-Westfalen,nominatim_marktplatz,51.545972,6.602819,contains,0,77.5,77,79,,1.2,0.4,0.7,1.3,9.7,1.2,13.1,0.5
+43-weihnachtsmarkt-vor-dem-moerser-schloss-und-in-der-altsta,43. Weihnachtsmarkt vor dem Moerser Schloss und in der Altstadt. Bühnenprogra…,Moers,Nordrhein-Westfalen,nominatim_rathaus,51.453076,6.624195,contains,0,79.2,85,71,,3.8,1.9,0.2,2.9,6.5,1.9,2.7,1.2
+7-kunst-weihnachtsmarkt-mit-musik-kaffee-kuchen-im-50ties-ca,"7. Kunst-Weihnachtsmarkt mit Musik, Kaffee & Kuchen im 50ties Café",Wesel,Nordrhein-Westfalen,nominatim_rathaus,51.659251,6.611015,contains,0,82.2,91,70,,3.5,1.8,2.3,2.9,0.5,3,1.7,0.6
+advent-am-see-weihnachtsbasar-am-rotbachsee-im-muhlendorf-hi,"Advent am See, Weihnachtsbasar am Rotbachsee im Mühlendorf Hiesfeld",Dinslaken,Nordrhein-Westfalen,nominatim_marktplatz,51.560045,6.729116,contains,0,77.3,81,72,,4.4,3.7,3.2,0.1,3.8,2.4,5,4.6
+advent-an-der-burg-dinslaken,Advent an der Burg,Dinslaken,Nordrhein-Westfalen,nominatim_address,51.562681,6.731809,contains,0,82.2,86,77,,4,2.1,3.5,3.6,0.4,0.1,2.1,2.8
+adventmarkt-am-dom-wesel,Adventmarkt am Dom,Wesel,Nordrhein-Westfalen,nominatim_address,51.65681,6.611337,contains,0,88.3,92,83,,1.8,0.7,1.2,0.6,4,1.5,2.9,1.6
+adventsmarkt-in-orsoy-rheinberg,Adventsmarkt in Orsoy,Rheinberg,Nordrhein-Westfalen,nominatim_marktplatz,51.545972,6.602819,contains,0,77.5,77,79,,1.2,0.4,0.7,1.3,9.7,1.2,13.1,0.5
+adventsmarkt-vor-dem-kloster-kamp-kamp-lintfort,Adventsmarkt vor dem Kloster Kamp,Kamp-Lintfort,Nordrhein-Westfalen,nominatim_marktplatz,51.495219,6.556783,contains,0,64.8,63,68,,2.7,6.2,1.1,3.8,10.7,5.8,12.5,1.2
+barbaramarkt-kamp-lintfort,Barbaramarkt,Kamp-Lintfort,Nordrhein-Westfalen,nominatim_marktplatz,51.495219,6.556783,contains,0,64.8,63,68,,2.7,6.2,1.1,3.8,10.7,5.8,12.5,1.2
+bruner-weihnachtsmarkt-hamminkeln,Brüner Weihnachtsmarkt,Hamminkeln,Nordrhein-Westfalen,nominatim_rathaus,51.72801,6.589232,contains,0,71.6,74,68,,3.1,3.9,2.3,2.9,0.4,5.5,2.1,4.7
+diersfordter-waldweihnacht-traditioneller-weihnachtsmarkt-in,Diersfordter Waldweihnacht ? Traditioneller Weihnachtsmarkt in Diersfordt,Wesel,Nordrhein-Westfalen,nominatim_rathaus,51.659251,6.611015,contains,0,82.2,91,70,,3.5,1.8,2.3,2.9,0.5,3,1.7,0.6
+hobbyund-handwerkermarkt-alpen,Hobbyund Handwerkermarkt,Alpen,Nordrhein-Westfalen,nominatim_rathaus,51.570366,6.523629,contains,0,44.2,41,49,,12.7,11.3,2.6,12.8,12.2,2.8,13.1,0.6
+marienthaler-martinsmarkt-hamminkeln,Marienthaler Martinsmarkt,Hamminkeln,Nordrhein-Westfalen,nominatim_address,51.739873,6.765496,contains,0,24.6,15,61,,-1,-1,-1,-1,-1,4.9,-1,0.7
+marktplatz-der-hilfe-2019-karitativer-weihnachtsmarkt-scherm,Marktplatz der Hilfe ? 2019 karitativer Weihnachtsmarkt,Schermbeck,Nordrhein-Westfalen,nominatim_rathaus,51.691367,6.867467,contains,0,76.2,82,68,,2.5,1.9,2.4,2.6,5.4,1.2,2.4,2.7
+mollener-christkindlmarkt-voerde,Möllener Christkindlmarkt,Voerde,Nordrhein-Westfalen,nominatim_address,51.581924,6.693869,contains,0,52.9,45,66,,6.6,5.7,5.9,4.8,2.4,1.7,3.2,1.2
+niederrheinischer-weihnachtsmarkt-budberg-rheinberg,Niederrheinischer Weihnachtsmarkt Budberg,Rheinberg,Nordrhein-Westfalen,nominatim_marktplatz,51.545972,6.602819,contains,0,77.5,77,79,,1.2,0.4,0.7,1.3,9.7,1.2,13.1,0.5
+nikolausbasar-im-nikolausstift-wesel,Nikolausbasar im NikolausStift,Wesel,Nordrhein-Westfalen,nominatim_address,51.65099,6.611669,contains,0,62.8,65,59,,8.2,3.7,2.2,8,2.1,2.1,3.6,2
+nikolausmarkt-mehrhoog-hamminkeln,Nikolausmarkt Mehrhoog,Hamminkeln,Nordrhein-Westfalen,nominatim_rathaus,51.72801,6.589232,contains,0,71.6,74,68,,3.1,3.9,2.3,2.9,0.4,5.5,2.1,4.7
+nikolausmarkt-am-berliner-tor-verkaufsoffener-sonntag-wesel,Nikolausmarkt am Berliner Tor (verkaufsoffener Sonntag),Wesel,Nordrhein-Westfalen,nominatim_address,51.657242,6.622161,contains,0,82.1,88,73,,1.7,0.9,0.5,0.7,6.5,1.7,2.2,1.5
+nikolausmarkt-kunsthandwerker-weihnachtsmarkt-alpen,"Nikolausmarkt, Kunsthandwerker-Weihnachtsmarkt",Alpen,Nordrhein-Westfalen,nominatim_address,51.575009,6.512526,contains,0,76.6,83,68,,0.4,0.9,1.4,0.8,4.9,2.7,1.4,1.6
+nikolauszug-in-gahlen-umrahmt-von-einem-kleinen-gemutlichen-,Nikolauszug in Gahlen - umrahmt von einem kleinen gemütlichen Nikolausmarkt. …,Schermbeck,Nordrhein-Westfalen,nominatim_rathaus,51.691367,6.867467,contains,0,76.2,82,68,,2.5,1.9,2.4,2.6,5.4,1.2,2.4,2.7
+sternenmarkt-in-spellen-voerde,Sternenmarkt in Spellen,Voerde,Nordrhein-Westfalen,nominatim_rathaus,51.59737,6.682301,contains,0,73.1,82,60,,2.7,1.1,2.6,2.6,6.8,4.3,5.5,1.6
+stimmungsvoller-weihnachtsmarkt-am-schloss-ringenberg-hammin,Stimmungsvoller Weihnachtsmarkt am Schloss Ringenberg,Hamminkeln,Nordrhein-Westfalen,nominatim_rathaus,51.72801,6.589232,contains,0,71.6,74,68,,3.1,3.9,2.3,2.9,0.4,5.5,2.1,4.7
+vorweihnachtlicher-kunsthandwerkermarkt-bonninghardt-mit-nie,Vorweihnachtlicher Kunsthandwerkermarkt Bönninghardt mit niederrh. Kaffeetafel,Alpen,Nordrhein-Westfalen,nominatim_rathaus,51.570366,6.523629,contains,0,44.2,41,49,,12.7,11.3,2.6,12.8,12.2,2.8,13.1,0.6
+weihnachtsbasar-der-akademie-klausenhof-hamminkeln,Weihnachtsbasar der Akademie Klausenhof,Hamminkeln,Nordrhein-Westfalen,nominatim_address,51.773015,6.63359,contains,0,31.1,21,74,,18,2.3,19.1,19.9,21.7,7.2,2.3,4.8
+weihnachtskunstmarkt-xanten,Weihnachtskunstmarkt,Xanten,Nordrhein-Westfalen,nominatim_address,51.662356,6.455297,contains,0,80.2,84,75,,3.2,0.8,0.9,2.2,4.9,2.6,3.7,0.5
+weihnachtsmarkt-buhnenprogramm-an-den-wochenenden-late-night,Weihnachtsmarkt - Bühnenprogramm an den Wochenenden - Late-Night Shopping a…,Xanten,Nordrhein-Westfalen,nominatim_marktplatz,51.661543,6.454237,contains,0,80.8,84,76,,0.2,0.2,0.1,1.8,5.5,2.9,2.9,3.8
+weihnachtsmarkt-schone-alte-weihnachtszeit-schermbeck,Weihnachtsmarkt ?Schöne alte Weihnachtszeit?,Schermbeck,Nordrhein-Westfalen,nominatim_rathaus,51.691367,6.867467,contains,0,76.2,82,68,,2.5,1.9,2.4,2.6,5.4,1.2,2.4,2.7
+weihnachtsmarkt-krudenburg-hunxe,Weihnachtsmarkt Krudenburg,Hünxe,Nordrhein-Westfalen,nominatim_address,51.650314,6.755213,contains,0,29.5,19,71,,12.9,-1,-1,20.2,-1,1.3,-1,3.6
+weihnachtsmarkt-am-wasserschloss-haus-voerde-voerde,Weihnachtsmarkt am Wasserschloss Haus Voerde,Voerde,Nordrhein-Westfalen,nominatim_rathaus,51.59737,6.682301,contains,0,73.1,82,60,,2.7,1.1,2.6,2.6,6.8,4.3,5.5,1.6
+weihnachtsmarkt-auf-dem-neutorplatz-dinslaken,Weihnachtsmarkt auf dem Neutorplatz,Dinslaken,Nordrhein-Westfalen,nominatim_marktplatz,51.560045,6.729116,contains,0,77.3,81,72,,4.4,3.7,3.2,0.1,3.8,2.4,5,4.6
+weihnachtsmarkt-auf-dem-schulte-drevenacks-hof-hunxe,Weihnachtsmarkt auf dem Schulte-Drevenacks-Hof,Hünxe,Nordrhein-Westfalen,nominatim_address,51.665064,6.752783,contains,0,47.1,37,63,,0.3,11.1,10.3,9,18.2,0.4,19.4,10
+weihnachtsmarkt-der-albertschweitzer-einrichtung-ggmbh-leben,Weihnachtsmarkt der AlbertSchweitzer-Einrichtung gGmbH & Lebenshilfe Dinslake…,Dinslaken,Nordrhein-Westfalen,nominatim_marktplatz,51.560045,6.729116,contains,0,77.3,81,72,,4.4,3.7,3.2,0.1,3.8,2.4,5,4.6
+weihnachtsmarkt-im-park-wesel,Weihnachtsmarkt im Park,Wesel,Nordrhein-Westfalen,nominatim_address,51.652396,6.628951,contains,0,66.5,68,65,,7.7,4.5,4.2,5.2,1.5,1,9.2,1.9
+weihnachtsmarkt-in-drevenack-hunxe,Weihnachtsmarkt in Drevenack,Hünxe,Nordrhein-Westfalen,nominatim_marktplatz,51.642087,6.765952,contains,0,68.2,70,66,,2.1,1.4,2.7,0.8,7.5,3.1,9.9,2.2
+weihnachtsmarkt-in-der-zechenwerkstatt-dinslaken,Weihnachtsmarkt in der Zechenwerkstatt,Dinslaken,Nordrhein-Westfalen,nominatim_address,51.581144,6.762573,contains,0,30.6,21,55,,13.7,1.1,16.2,11.6,21.6,1.2,12.5,12.2
+lautrer-advent-kaiserslautern,Lautrer Advent,Kaiserslautern,Rheinland-Pfalz,source,49.44482,7.77104,contains,0,86.2,92,78,,0.6,0.3,0.3,0.8,3.8,2.1,2.9,2.4
+mainzer-weihnachtsmarkt-mainz,Mainzer Weihnachtsmarkt,Mainz,Rheinland-Pfalz,source,49.99951,8.27366,contains,0,87,91,80,,0.1,0.4,0.6,0.9,5.7,2.2,2.7,1.8
+mainzer-winterzeit-bahnhofsvorplatz-mainz,Mainzer WinterZeit - Bahnhofsvorplatz,Mainz,Rheinland-Pfalz,source,49.992862,8.247253,contains,0,63.6,62,66,,4.4,5.8,5.2,9.4,13.3,2.4,8.3,3.2
+neuwintermarkt-mainz,Neuwintermarkt,Mainz,Rheinland-Pfalz,source,50.002174,8.265853,contains,0,87.6,93,80,,1.6,0.6,0.4,0.4,5.7,3.6,1.2,0.5
+michelbacher-weihnachtsmarkt-rhein-lahn,Michelbacher Weihnachtsmarkt,,Rheinland-Pfalz,source,50.231106,8.057308,contains,0,53.8,48,63,,5.5,4.5,4,2.7,6.4,1.2,-1,2.8
+trierer-weihnachtsmarkt-trier,Trierer Weihnachtsmarkt,Trier,Rheinland-Pfalz,source,49.756667,6.641111,contains,0,89.1,91,87,,2.5,0.1,0.2,0.7,4.9,3.2,1,3.2
+weihnerdsmarkt-volklingen,WeihNERDsmarkt,Völklingen,Saarland,nominatim_marktplatz,49.250421,6.856116,contains,0,77.7,82,71,,1.5,0.1,0.6,0.8,6.1,2.3,17.4,0.8
+weihnachtsmarkt-schwarzenberg-aue-schwarzenberg,Weihnachtsmarkt Schwarzenberg,,Sachsen,source,50.537675,12.783736,contains,0,81.2,92,65,,0.6,0.3,0.4,0.9,2.9,0.9,0.9,3.1
+bautzener-wenzelsmarkt-bautzen,Bautzener Wenzelsmarkt,Bautzen,Sachsen,source,51.180597,14.427539,contains,0,84.1,91,74,,2.2,0.5,0.9,1.9,6.8,0.1,1.2,1.4
+chemnitzer-weihnachtsmarkt-zentrum,Chemnitzer Weihnachtsmarkt,Zentrum,Sachsen,source,50.833044,12.919808,contains,0,87.9,92,82,,3,0.4,0.2,0.8,4,4.2,3.2,3.3
+viktorianischer-weihnachtsmarkt-schkeuditz,Viktorianischer Weihnachtsmarkt,Schkeuditz,Sachsen,source,51.430519,12.323038,contains,0,30.1,20,64,,21.8,2.4,-1,-1,-1,0.2,2,3.8
+augustusmarkt-dresden,Augustusmarkt,Dresden,Sachsen,source,51.061557,13.744874,contains,0,87,93,79,,2.6,0.3,0.8,1.5,6.6,0.3,3.5,2
+dresdner-striezelmarkt-dresden,Dresdner Striezelmarkt,Dresden,Sachsen,source,51.049631,13.737964,contains,0,82,85,77,,3.6,1.6,2.2,1.9,10.3,6.1,4.5,2.9
+dresdner-winterlichter-weihnachtsmarkt-prager-strasse-dresde,Dresdner Winterlichter – Weihnachtsmarkt Prager Straße,Dresden,Sachsen,source,51.04431,13.73576,contains,0,83.4,90,74,,1,0.3,0.3,2.5,7.6,2,2.8,3.2
+elbhangfest-weihnachtsmarkt-dresden,Elbhangfest-Weihnachtsmarkt,Dresden,Sachsen,source,51.054009,13.81469,contains,0,80.7,94,61,,1.1,0.1,1,1.3,2.7,0.6,0.1,0.3
+mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,Dresden,Sachsen,source,51.05265,13.73881,contains,0,80.2,85,74,,1.5,1,1.4,5.1,10,3.4,0.6,3.1
+moritzburger-weihnachtsmarkt-dresden-stadte,Moritzburger Weihnachtsmarkt,,Sachsen,source,51.16357,13.678283,contains,0,67.5,71,63,,3.9,2.3,2,7.2,8.9,4.2,6.9,1.8
+freiberger-christmarkt-freiberg,Freiberger Christmarkt,Freiberg,Sachsen,source,50.917118,13.342434,contains,0,86.1,90,81,,0.4,0.7,0.4,1.9,6.6,2.6,1.8,2.1
+schlesischer-christkindelmarkt-gorlitz,Schlesischer Christkindelmarkt,Görlitz,Sachsen,source,51.156573,14.991025,contains,0,85.2,88,81,,1.7,0.1,0.8,3.2,2.6,3.1,0.4,2.9
+1-leipziger-hunde-weihnachtsmarkt-leipzig,1. Leipziger Hunde-Weihnachtsmarkt,Leipzig,Sachsen,source,51.340586,12.342847,contains,0,45.4,35,66,,12.7,10,8.3,15.1,17,2,10.9,10.9
+8-weihnachtliches-treiben-am-zuckelhausener-ring-leipzig,8. Weihnachtliches Treiben am Zuckelhausener Ring,Leipzig,Sachsen,source,51.304043,12.452582,contains,0,53.3,46,65,,14.2,8.9,0.6,8.2,12.3,0.6,4.1,2.7
+advent-in-den-hinterhofen-kleinzschochers-leipzig,Advent in den Hinterhöfen Kleinzschochers,Leipzig,Sachsen,source,51.315105,12.327703,contains,0,73.7,75,72,,4.6,3,3.9,7.6,4.9,0.8,5.1,5.4
+advent-unterm-ginkgobaum-kulturweihnachtsmarkt-leipzig,Advent unterm Ginkgobaum: Kulturweihnachtsmarkt,Leipzig,Sachsen,source,51.363765,12.373771,contains,0,81,88,71,,3.2,1.5,1.2,2.3,2.2,0.4,0.7,1.1
+adventsmarkt-bei-brot-kees-markkleeberg,Adventsmarkt bei Brot & Kees,Markkleeberg,Sachsen,source,51.281304,12.35622,contains,0,61.1,51,78,,3.4,7.5,7,7.6,6.3,2,10.3,4.8
+adventsmarkt-im-faunauge-leipzig,Adventsmarkt im Faunauge,Leipzig,Sachsen,source,51.321087,12.368011,contains,0,75,82,65,,4,4.7,0.8,2.2,3.7,2.9,6.8,0.6
+adventsmarkt-im-kulturhof-gohlis-leipzig,Adventsmarkt im Kulturhof Gohlis,Leipzig,Sachsen,source,51.362387,12.359246,contains,0,83.4,89,75,,3.1,0.8,3.7,2.9,3.1,5,4.8,3.9
+adventsmarkt-im-palmendieb-leipzig,Adventsmarkt im Palmendieb,Leipzig,Sachsen,source,51.340698,12.324845,contains,0,81.2,86,74,,2.6,0.6,0.9,1.8,0.3,2,8.8,1.2
+drag-queer-weihnachtsmarkt-leipzig,"Drag-, Queer-Weihnachtsmarkt",Leipzig,Sachsen,source,51.343893,12.417283,contains,0,81.5,89,70,,1.1,0.6,1.4,0.8,3.4,0.8,5.4,3.1
+dolitzer-adventsmarkt-leipzig,Dölitzer Adventsmarkt,Leipzig,Sachsen,source,51.28888,12.387941,contains,0,69.2,67,72,,11.5,4.2,2.2,3.7,2.4,0.6,4.1,3.6
+felsenkeller-weihnachtsmarkt-leipzig,Felsenkeller Weihnachtsmarkt,Leipzig,Sachsen,nominatim_address,51.332822,12.338525,contains,0,81.7,95,62,,1.4,0.8,1,1,3.7,0.1,2,0.6
+kleiner-weihnachtsmarkt-leipzig,Kleiner Weihnachtsmarkt,Leipzig,Sachsen,source,51.279671,12.305845,contains,0,51.2,43,64,,9.9,7.8,7.7,7.6,8.1,11.1,-1,6.5
+kleiner-weihnachtsmarkt-im-gohliser-wannenbad-leipzig,Kleiner Weihnachtsmarkt im Gohliser Wannenbad,Leipzig,Sachsen,source,51.364352,12.359237,contains,0,85.5,92,75,,0.2,0.5,1.9,1.8,2.4,2.9,3.1,0.2
+kulturweihnachtsmarkt-advent-unterm-ginkgobaum-leipzig,Kulturweihnachtsmarkt Advent unterm Ginkgobaum,Leipzig,Sachsen,nominatim_address,51.363765,12.373771,contains,0,81,88,71,,3.2,1.5,1.2,2.3,2.2,0.4,0.7,1.1
+leipziger-wasser-weihnachtsmarkt-leipzig,Leipziger Wasser-Weihnachtsmarkt,Leipzig,Sachsen,nominatim_address,51.332413,12.35054,contains,0,73.7,76,70,,5.9,2.8,2.5,6.5,7.6,0.3,8,0.4
+leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,Leipzig,Sachsen,nominatim_address,51.340553,12.374683,contains,0,89.4,94,83,,3.1,0.5,0.1,1.7,9.4,1.6,1.5,0.5
+leipziger-winterzauber-leipzig,Leipziger Winterzauber,Leipzig,Sachsen,nominatim_address,51.319841,12.405203,contains,0,72.1,80,61,,7,1.6,0.8,2.4,3.6,2,9.6,1.1
+nikolaus-adventsbasar-leipzig,Nikolaus-Adventsbasar,Leipzig,Sachsen,source,51.337023,12.333968,contains,0,86.3,96,72,,0.8,0.6,0.6,0.6,0.7,2.3,1.3,0.4
+oh-supermarkt-leipzig,OH-Supermarkt,Leipzig,Sachsen,source,51.32555,12.330106,contains,0,75.1,83,64,,0.3,1.4,2.8,7.2,4.4,4.5,4.6,2.9
+paunsdorfer-weihnachtsmarkt-leipzig,Paunsdorfer Weihnachtsmarkt,Leipzig,Sachsen,nominatim_address,51.352367,12.468517,contains,0,64.6,57,75,,9.5,8.8,6.5,4.4,1,0.8,8.9,5.6
+singer-songwriter-weihnachtsmarkt-leipzig,Singer-Songwriter-Weihnachtsmarkt,Leipzig,Sachsen,source,51.343893,12.417283,contains,0,81.5,89,70,,1.1,0.6,1.4,0.8,3.4,0.8,5.4,3.1
+stotteritzer-adventsmarkt-leipzig,Stötteritzer Adventsmarkt,Leipzig,Sachsen,source,51.321634,12.424106,contains,0,82.3,85,77,,2.6,1.8,3.9,2.8,4,0.6,9.7,2.9
+techno-xmas-weihnachtsmarkt-leipzig,Techno-Xmas-Weihnachtsmarkt,Leipzig,Sachsen,source,51.343893,12.417283,contains,0,81.5,89,70,,1.1,0.6,1.4,0.8,3.4,0.8,5.4,3.1
+unser-weihnachsmarkt-leipzig,Unser Weihnachsmarkt,Leipzig,Sachsen,source,51.363268,12.38899,contains,0,78,82,72,,3.4,0.9,1.9,4,2.5,0.5,1.1,3.3
+weihnachten-am-kreuz-2022-werk-2-weihnachtsmarkt-leipzig,Weihnachten Am Kreuz 2022 - Werk 2 Weihnachtsmarkt,Leipzig,Sachsen,source,51.31005,12.371372,contains,0,80.2,92,63,,1.9,1.5,0.4,0.8,3.5,0.6,2.2,2.8
+weihnachten-im-botanischen-garten-leipzig,Weihnachten im Botanischen Garten,Leipzig,Sachsen,source,51.328674,12.391406,contains,0,77.3,76,79,,7,4.2,7.1,2.9,5.2,1,7.2,2.5
+weihnachts-brimborium-leipzig,Weihnachts-Brimborium,Leipzig,Sachsen,source,51.357568,12.313838,contains,0,49.3,39,71,,13.9,3.1,8,14.4,4.7,1.2,17.8,3.6
+weihnachtsduft-und-lichterglanz-leipzig,Weihnachtsduft und Lichterglanz,Leipzig,Sachsen,nominatim_address,51.35673,12.364273,contains,0,80.8,82,80,,4.2,3.3,3.2,4.1,6.9,2.8,2.9,3.6
+weihnachtsmarkt-makerspace-leipzig,Weihnachtsmarkt (Makerspace),Leipzig,Sachsen,source,51.356841,12.390084,contains,0,64.8,69,59,,5.6,1.4,4.3,11.5,4.7,2.1,4.7,2.6
+weihnachtsmarkt-koch-park-leipzig,Weihnachtsmarkt Koch-Park,Leipzig,Sachsen,source,51.317776,12.302074,contains,0,71.4,66,80,,7.4,6,7.7,0.3,4.1,1,10,4.7
+weihnachtsmarkt-kulturhaus-sonne-leipzig,Weihnachtsmarkt Kulturhaus Sonne,Leipzig,Sachsen,nominatim_marktplatz,51.340553,12.374683,contains,0,89.4,94,83,,3.1,0.5,0.1,1.7,9.4,1.6,1.5,0.5
+weihnachtsmarkt-schonefeld-leipzig,Weihnachtsmarkt Schönefeld,Leipzig,Sachsen,source,51.359627,12.40682,contains,0,72.4,73,71,,2.7,0.9,5.8,5.1,0.4,0.5,8,3.4
+weihnachtsmarkt-auf-der-feinkost-leipzig,Weihnachtsmarkt auf der Feinkost,Leipzig,Sachsen,nominatim_address,51.32659,12.373109,contains,0,84.4,95,69,,1.8,0.4,0.8,2.5,3.2,0.4,2,2.8
+weihnachtsmarkt-der-muhlstrasse-leipzig,Weihnachtsmarkt der Mühlstraße,Leipzig,Sachsen,source,51.33012,12.400757,contains,0,80.4,88,69,,2,1.6,0.4,2.4,3.4,2.3,5.3,3.2
+gluhn-flohmarkt-leipzig,glühən × flohmarkt,Leipzig,Sachsen,source,51.348301,12.396323,contains,0,59.2,58,61,,7.5,7.2,5.1,8.6,10.4,6,13.5,7.5
+14-markranstadter-weihnachtsmarkt-markranstadt,14. Markranstädter Weihnachtsmarkt,Markranstädt,Sachsen,source,51.301934,12.220582,contains,0,75.4,82,66,,6.5,1.3,0.5,2.7,3,1.6,0.9,0.3
+adventsmarkt-altscherbitz-altscherbitz,Adventsmarkt Altscherbitz,Altscherbitz,Sachsen,source,51.392024,12.238229,contains,0,54.8,48,66,,6.6,6.2,6.2,3.1,13.5,3.7,11.1,5
+adventsmarkt-an-der-schlosskirche-lutzschena-leipzig,Adventsmarkt an der Schloßkirche Lützschena,Leipzig,Sachsen,nominatim_address,51.379863,12.280626,contains,0,39.6,30,67,,-1,4.7,5,5.8,16.2,2.6,-1,5.7
+adventsmarkt-in-der-imkerei-leipzig,Adventsmarkt in der Imkerei,Leipzig,Sachsen,source,51.419213,12.45103,contains,0,28,18,56,,-1,6.6,-1,-1,-1,0.6,-1,5.4
+bergbreitenweihnacht-schkeuditz,Bergbreitenweihnacht,Schkeuditz,Sachsen,source,51.395547,12.223974,contains,0,82.8,91,70,,1.9,1.6,1.8,2.1,0.9,1.2,3.1,3.6
+grunauer-adventsleuchten-leipzig,Grünauer Adventsleuchten,Leipzig,Sachsen,source,51.31367,12.26486,contains,0,77.1,80,72,,0.8,1.1,0.5,0.6,3.5,1.9,8.7,1
+hafenweihnacht-zwenkau,Hafenweihnacht,Zwenkau,Sachsen,source,51.234178,12.334049,contains,0,35.8,26,65,,17,0.3,12.9,-1,-1,4.5,8.2,6.1
+hof-advent-leipzig,Hof-Advent,Leipzig,Sachsen,source,51.282325,12.464162,contains,0,70.5,75,64,,3.3,2.3,0.2,1,4.8,0.9,6.9,1.5
+mittelalterlicher-weihnachtsmarkt-taucha,Mittelalterlicher Weihnachtsmarkt,Taucha,Sachsen,source,51.381381,12.497343,contains,0,79,83,72,,3.5,1.1,3.3,4.3,4,3.1,4,0.9
+muhlen-gluhen-groitzsch,Mühlen-Glühen,Groitzsch,Sachsen,source,51.112784,12.336062,contains,0,32.7,23,61,,6.2,0.2,18.9,-1,-1,6.8,-1,3.9
+weihnachtsmarkt-bohlitz-ehrenberg-leipzig,Weihnachtsmarkt Böhlitz-Ehrenberg,Leipzig,Sachsen,source,51.359938,12.281574,contains,0,63.6,66,59,,2.9,8.6,1.7,2.9,8.2,2.1,10.3,3.9
+weihnachtsmarkt-grosslehna-markranstadt,Weihnachtsmarkt Großlehna,Markranstädt,Sachsen,nominatim_marktplatz,51.301934,12.220582,contains,0,75.4,82,66,,6.5,1.3,0.5,2.7,3,1.6,0.9,0.3
+weihnachtsmarkt-gut-grassdorf-taucha,Weihnachtsmarkt Gut Graßdorf,Taucha,Sachsen,nominatim_marktplatz,51.380281,12.500226,contains,0,81.9,88,73,,2.1,2.1,0.9,3.7,2.6,0.8,3.5,2
+weihnachtsmarkt-kirchenruine-wachau-markkleeberg,Weihnachtsmarkt Kirchenruine Wachau,Markkleeberg,Sachsen,nominatim_address,51.275337,12.430314,contains,0,41.2,32,55,,9,4.5,10.9,14.2,-1,1.2,-1,3.3
+weihnachtsmarkt-markkleeberg-markkleeberg,Weihnachtsmarkt Markkleeberg,Markkleeberg,Sachsen,source,51.28036,12.376989,contains,0,79,85,71,,3.2,0.4,0.6,3,1.1,2.6,4.9,3.9
+weihnachtsmarkt-pittlerwerke-leipzig,Weihnachtsmarkt Pittlerwerke,Leipzig,Sachsen,source,51.378587,12.316118,contains,0,51.1,42,64,,5.6,8.9,2,12.7,10.6,4.4,21.9,7.5
+weihnachtsmarkt-rund-ums-eis-markkleeberg,Weihnachtsmarkt Rund ums Eis,Markkleeberg,Sachsen,nominatim_address,51.280286,12.377692,contains,0,79,85,71,,3.2,0.4,0.6,3,1.1,2.6,4.9,3.9
+weihnachtsmarkt-taucha-taucha,Weihnachtsmarkt Taucha,Taucha,Sachsen,source,51.380319,12.500227,contains,0,81.9,88,73,,2.1,2.1,0.9,3.7,2.6,0.8,3.5,2
+weihnachtsmarkt-torhaus-markkleeberg,Weihnachtsmarkt Torhaus,Markkleeberg,Sachsen,source,51.277716,12.389461,contains,0,60.8,55,69,,8.1,7.9,6.8,5.7,10.1,1,10.5,3.1
+weihnachtsmarkt-im-miltitzer-park-leipzig,Weihnachtsmarkt im Miltitzer Park,Leipzig,Sachsen,source,51.321832,12.256178,contains,0,51.3,41,70,,11.9,3.4,11.1,14.6,6,1.2,15.1,2.7
+weihnachtszauber-weihnachtsmarkt-markkleeberg,Weihnachtszauber-Weihnachtsmarkt,Markkleeberg,Sachsen,source,51.28769,12.376131,contains,0,58.7,54,65,,9.8,7,10.1,4.2,13.6,1.3,0.3,3.7
+wichtelmarkt-grossposna,Wichtelmarkt,Großpösna,Sachsen,source,51.269111,12.502409,contains,0,62,60,65,,6.6,3.1,5.7,8.1,2.5,1.3,-1,1.7
+advents-faktum-naunhof,Advents-Faktum,Naunhof,Sachsen,source,51.280043,12.59377,contains,0,68.9,72,65,,6.7,1.5,6.2,6.8,2.6,1.9,1.5,3.3
+schlossadvent-in-trebsen-trebsen,Schlossadvent in Trebsen,Trebsen,Sachsen,source,51.291175,12.757396,contains,0,59.9,53,70,,3.2,4.7,5.7,5.7,5,2.4,6.3,4.2
+weihnachtsmarkt-schloss-machern-machern,Weihnachtsmarkt Schloss Machern,Machern,Sachsen,source,51.361039,12.63103,contains,0,69,67,73,,6.6,0.8,2.1,1.4,4.3,0.4,2,6
+mollensdorfer-wald-weihnachtsmarkt-anhalt-zerbst,Möllensdorfer Wald-Weihnachtsmarkt,,Sachsen-Anhalt,source,51.9185,12.538265,contains,0,27.2,17,67,,-1,-1,-1,-1,-1,3,-1,4.4
+halles-kleinster-weihnachtsmarkt-halle-saale,Halles kleinster Weihnachtsmarkt,Halle (Saale),Sachsen-Anhalt,source,51.486541,11.967349,contains,0,88.9,94,81,,1.7,0.2,1.6,1.7,2.3,1.2,0.9,2.3
+hallescher-weihnachtsmarkt-halle-saale,Hallescher Weihnachtsmarkt,Halle (Saale),Sachsen-Anhalt,nominatim_marktplatz,51.482678,11.969716,contains,0,90.7,94,86,,0.7,1.2,0.7,0.6,3.7,5.3,2,0.1
+magdeburger-weihnachtsmarkt-magdeburg,Magdeburger Weihnachtsmarkt,Magdeburg,Sachsen-Anhalt,source,52.13162,11.63886,contains,0,80.8,91,65,,2.4,1.2,0.3,3,5.5,0.5,2.3,1.5
+christmas-market-in-hettstedt-mansfelder-land,Christmas market in Hettstedt,,Sachsen-Anhalt,source,51.645475,11.512047,contains,0,73.5,76,69,,1.5,1,1.6,3.6,1.5,1.2,4,0.9
+advent-in-den-hofen-quedlinburg,Advent in den Höfen,Quedlinburg,Sachsen-Anhalt,source,51.788947,11.141419,contains,0,87.2,90,83,,2.5,0.6,0.2,4.1,4,2,0.7,1.8
+kieler-weihnachtsmarkt-kiel,Kieler Weihnachtsmarkt,Kiel,Schleswig-Holstein,source,54.319136,10.133569,contains,0,78.1,85,67,,3.8,0.2,1.4,2.5,11.4,2.4,1,1.4
+harbor-glow-am-drehbruckenplatz-lubeck,Harbor Glow am Drehbrückenplatz,Lübeck,Schleswig-Holstein,source,53.87229,10.68269,contains,0,75.6,82,67,,3.4,0.6,2.2,5.3,4.5,3.6,0.3,4.3
+lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,Lübeck,Schleswig-Holstein,source,53.866589,10.684908,contains,0,86.7,92,78,,0.9,0.5,0.2,0.9,3.3,4.1,1.9,0.2
+secret-santa-wonderland-lubeck,Secret Santa Wonderland,Lübeck,Schleswig-Holstein,source,53.87059,10.68875,contains,0,86,92,78,,1.9,0.3,1.3,1,1.7,3.1,1.1,1.2
+weihnachtsmarkt-gut-stockseehof-segeberg,Weihnachtsmarkt Gut Stockseehof,,Schleswig-Holstein,source,54.090573,10.336236,contains,0,27.8,18,65,,-1,-1,10,15.9,-1,0.3,-1,8.5
+erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,Erfurt,Thüringen,source,50.9769,11.0239,contains,0,82.5,88,74,,3.7,0.5,3.4,3.7,7.9,2.5,4.1,3.1
+weihnachtsmarkt-an-der-kramerbrucke-erfurt,Weihnachtsmarkt an der Krämerbrücke,Erfurt,Thüringen,source,50.97875,11.030756,contains,0,89.1,92,85,,0.6,0.1,0.5,3.6,4.1,0.8,1.3,3.4
+historischer-weihnachtsmarkt-zu-jena-jena,Historischer Weihnachtsmarkt zu Jena,Jena,Thüringen,nominatim_address,50.929394,11.584065,contains,0,85.2,92,75,,2.1,0.2,0.5,1.8,5.1,2.1,1.1,0.5
+jenaer-weihnachtsmarkt-jena,Jenaer Weihnachtsmarkt,Jena,Thüringen,nominatim_address,50.928105,11.588038,contains,0,87,95,75,,0.2,0.2,0.1,1.2,4.8,1.8,0.4,2.9

@@ -1,0 +1,5 @@
+shapely==2.1.2
+pyproj==3.7.1
+requests==2.34.2
+pmtiles==3.8.1
+mapbox-vector-tile==2.2.0

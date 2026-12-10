@@ -1,0 +1,48 @@
+{
+ "_note": "Cities ranked 11-40 by population (Destatis, approx. 2023) plus cities the user named on 2026-12-10 (Marburg, Cottbus, Stralsund, Bremerhaven, Wismar, Jena). Freiburg is already in 11-40. skip_aggregator_for: cities whose own website is used instead (cityweb.json).",
+ "tier2": [
+  "Bremen",
+  "Dresden",
+  "Hannover",
+  "Nürnberg",
+  "Duisburg",
+  "Bochum",
+  "Wuppertal",
+  "Bielefeld",
+  "Bonn",
+  "Münster",
+  "Mannheim",
+  "Karlsruhe",
+  "Augsburg",
+  "Wiesbaden",
+  "Mönchengladbach",
+  "Gelsenkirchen",
+  "Aachen",
+  "Braunschweig",
+  "Kiel",
+  "Chemnitz",
+  "Halle (Saale)",
+  "Magdeburg",
+  "Freiburg im Breisgau",
+  "Krefeld",
+  "Mainz",
+  "Lübeck",
+  "Erfurt",
+  "Oberhausen",
+  "Rostock",
+  "Kassel"
+ ],
+ "named": [
+  "Marburg",
+  "Cottbus",
+  "Stralsund",
+  "Bremerhaven",
+  "Wismar",
+  "Jena"
+ ],
+ "skip_aggregator_for": [
+  "Stralsund",
+  "Marburg",
+  "Jena"
+ ]
+}

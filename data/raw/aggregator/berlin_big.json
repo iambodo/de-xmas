@@ -1,0 +1,126 @@
+{
+ "_note": "Berlin's major markets missing from the official Senate list (57 entries), taken from aggregator sites on 2026-12-09 (user decision). Coordinates from the sites; dates only where confirmed for 2026.",
+ "markets": [
+  {
+   "city": "Berlin",
+   "name": "WeihnachtsZauber Gendarmenmarkt",
+   "address": "Gendarmenmarkt",
+   "lat": 52.5135698,
+   "lon": 13.392297,
+   "start_date": "2026-11-23",
+   "end_date": "2026-12-31",
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Weihnachtsmarkt am Alexanderplatz",
+   "address": "Alexanderplatz",
+   "lat": 52.5219814,
+   "lon": 13.4136358,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Winterwelt am Potsdamer Platz",
+   "address": "Potsdamer Platz",
+   "lat": 52.5098014,
+   "lon": 13.3755898,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Lucia Weihnachtsmarkt in der Kulturbrauerei",
+   "address": "Schönhauser Allee 36",
+   "lat": 52.5383047,
+   "lon": 13.4127573,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Spandauer Weihnachtsmarkt",
+   "address": "Altstadt Spandau",
+   "lat": 52.5368018,
+   "lon": 13.2035765,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Christmas Garden Berlin",
+   "address": "Botanischer Garten, Königin-Luise-Straße",
+   "lat": 52.4585322,
+   "lon": 13.3046593,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Weihnachten im Tierpark",
+   "address": "Tierpark Berlin, Am Tierpark 125",
+   "lat": 52.5015541,
+   "lon": 13.5312674,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Weihnachtsmarkt am KaDeWe",
+   "address": "Tauentzienstraße / Wittenbergplatz",
+   "lat": 52.5017976,
+   "lon": 13.3430005,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Nordische Märchenweihnacht auf Schloss Britz",
+   "address": "Schloss Britz, Alt-Britz 73",
+   "lat": 52.4459291,
+   "lon": 13.4378259,
+   "start_date": null,
+   "end_date": null,
+   "site": "becm",
+   "source_url": "https://www.besteuropeanchristmasmarkets.com/germany/berlin"
+  },
+  {
+   "city": "Berlin",
+   "name": "Historischer Weihnachtsmarkt auf dem RAW-Gelände",
+   "address": "RAW-Gelände, Revaler Straße 99",
+   "lat": 52.50744,
+   "lon": 13.45576,
+   "start_date": null,
+   "end_date": null,
+   "site": "bcme",
+   "source_url": "https://bestchristmasmarketseurope.com/germany/"
+  },
+  {
+   "city": "Berlin",
+   "name": "Alt-Rixdorfer Weihnachtsmarkt",
+   "address": "Richardplatz",
+   "lat": 52.47476,
+   "lon": 13.44691,
+   "start_date": null,
+   "end_date": null,
+   "site": "bcme",
+   "source_url": "https://bestchristmasmarketseurope.com/germany/"
+  }
+ ]
+}

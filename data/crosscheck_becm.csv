@@ -1,0 +1,311 @@
+site_name,site_dates,lat,lon,bundesland,kreis,matched,match_rule,distance_m,our_id,our_name,our_source
+Weihnachtsmarkt Aachen,,50.7763308,6.0837866,Nordrhein-Westfalen,Aachen Städte,True,≤300 m,81,aachener-weihnachtsmarkt-aachen-mitte,Aachener Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Aachen - Katschhof,,50.7754374,6.0837919,Nordrhein-Westfalen,Aachen Städte,True,≤300 m,18,aachener-weihnachtsmarkt-aachen-mitte,Aachener Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Aachen - Münsterplatz,,50.7744783,6.0840553,Nordrhein-Westfalen,Aachen Städte,True,≤300 m,126,aachener-weihnachtsmarkt-aachen-mitte,Aachener Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Aachen - Rathaus area,,50.7763308,6.0837866,Nordrhein-Westfalen,Aachen Städte,True,≤300 m,81,aachener-weihnachtsmarkt-aachen-mitte,Aachener Weihnachtsmarkt,wikidata
+Augsburger Christkindlesmarkt,,48.368978,10.8982175,Bayern,Augsburg Städte,True,≤300 m,20,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Christkindelsmarkt,,48.7603523,8.2362954,Baden-Württemberg,Baden-Baden Städte,False,,,,,
+Bamberger Weihnachtsmarkt,,49.894986,10.889674,Bayern,Bamberg Städte,False,,,,,
+Christkindlesmarkt,,49.9450357,11.5731159,Bayern,Bayreuth Städte,False,,,,,
+Berliner Weihnachtszeit at the Rotes Rathaus,,52.5182718,13.4078309,Berlin,Berlin,True,≤300 m,229,berliner-weihnachtszeit-vor-dem-roten-rathaus-in-berlin-mitt,Berliner Weihnachtszeit vor dem Roten Rathaus in Berlin Mitte,municipal_open_data
+Christmas Market on Alexanderplatz,,52.5219814,13.4136358,Berlin,Berlin,True,≤300 m,0,weihnachtsmarkt-am-alexanderplatz-berlin,Weihnachtsmarkt am Alexanderplatz,aggregator
+Christmas Market at Charlottenburg Palace,,52.5189825,13.2894873,Berlin,Berlin,True,≤300 m,263,weihnachtsmarkt-am-schloss-charlottenburg-berlin,Weihnachtsmarkt am Schloss Charlottenburg,municipal_open_data
+WeihnachtsZauber at Gendarmenmarkt,,52.5135698,13.392297,Berlin,Berlin,True,≤300 m,0,weihnachtszauber-gendarmenmarkt-berlin,WeihnachtsZauber Gendarmenmarkt,aggregator
+Christmas Market on Breitscheidplatz,,52.5049676,13.335294,Berlin,Berlin,True,≤300 m,139,weihnachtsmarkt-an-der-kaiser-wilhelm-gedachtniskirche-2026-,Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtniskirche 2026,municipal_open_data
+Christmas Garden Berlin,,52.4585322,13.3046593,Berlin,Berlin,True,≤300 m,0,christmas-garden-berlin-berlin,Christmas Garden Berlin,aggregator
+Christmas Market at the Humboldt Forum,,52.5167106,13.4024811,Berlin,Berlin,True,≤300 m,128,wintermarkt-schlossplatz-berlin-mitte-berlin,Wintermarkt Schlossplatz Berlin Mitte,municipal_open_data
+Christmas Market in Spandau,,52.5368018,13.2035765,Berlin,Berlin,True,≤300 m,0,spandauer-weihnachtsmarkt-berlin,Spandauer Weihnachtsmarkt,aggregator
+Winter World on Potsdamer Platz,,52.5098014,13.3755898,Berlin,Berlin,True,≤300 m,0,winterwelt-am-potsdamer-platz-berlin,Winterwelt am Potsdamer Platz,aggregator
+Sustainable Christmas Market on Sophienstraße,,52.5256518,13.4008662,Berlin,Berlin,True,≤300 m,93,umwelt-und-weihnachtsmarkt-in-der-sophienstrasse-berlin,Umwelt- und Weihnachtsmarkt in der Sophienstraße,municipal_open_data
+Lucia Christmas Market at Kulturbrauerei,,52.5383047,13.4127573,Berlin,Berlin,True,≤300 m,0,lucia-weihnachtsmarkt-in-der-kulturbrauerei-berlin,Lucia Weihnachtsmarkt in der Kulturbrauerei,aggregator
+Historischer Weihnachtsmarkt,,52.5074638,13.4546177,Berlin,Berlin,True,≤300 m,77,historischer-weihnachtsmarkt-auf-dem-raw-gelande-berlin,Historischer Weihnachtsmarkt auf dem RAW-Gelände,aggregator
+Christmas Market at Domäne Dahlem,,52.4612763,13.2892721,Berlin,Berlin,True,name,365,adventsmarkt-auf-der-domane-dahlem-berlin,Adventsmarkt auf der Domäne Dahlem,municipal_open_data
+Christmas in the Tierpark,,52.5015541,13.5312674,Berlin,Berlin,True,≤300 m,0,weihnachten-im-tierpark-berlin,Weihnachten im Tierpark,aggregator
+Christmas Market at KaDeWe,,52.5017976,13.3430005,Berlin,Berlin,True,≤300 m,0,weihnachtsmarkt-am-kadewe-berlin,Weihnachtsmarkt am KaDeWe,aggregator
+Japan Market Christmas Edition,,52.4965441,13.4528982,Berlin,Berlin,False,,,,,
+LGBTIQA Winterdays and Christmas Avenue,,52.4995972,13.3537297,Berlin,Berlin,False,,,,,
+Medieval Christmas Market at Britz Palace,,52.4459291,13.4378259,Berlin,Berlin,True,≤300 m,0,nordische-marchenweihnacht-auf-schloss-britz-berlin,Nordische Märchenweihnacht auf Schloss Britz,aggregator
+Christmas Market at Natur Park Südgelände,,52.4631114,13.3594486,Berlin,Berlin,False,,,,,
+All Inclusive Christmas Market at Spreespeicher,,52.5017594,13.4487616,Berlin,Berlin,False,,,,,
+Heissa Holzmarkt,,52.5115453,13.4265729,Berlin,Berlin,True,≤300 m,67,heissa-holzmarkt-winterfestival-berlin,HEISSA HOLZMARKT WINTERFESTIVAL,municipal_open_data
+Winterquartier Berlin,,52.5032695,13.4576519,Berlin,Berlin,True,≤300 m,85,weihnachtsmarkt-winterquartier-berlin,Weihnachtsmarkt Winterquartier,municipal_open_data
+Christmas Market at Späth'sche Baumschulen,,52.4543212,13.4737021,Berlin,Berlin,True,≤300 m,235,weihnachtsmarkt-lichterglanz-im-tannenwald-in-den-spath-sche,"Weihnachtsmarkt ""Lichterglanz im Tannenwald"" in den Späth'schen Baumschulen",municipal_open_data
+Glühwald at Uber Platz,,52.5063143,13.4436316,Berlin,Berlin,False,,,,,
+Culinary Christmas Market in Schöneberg,,52.486586,13.3592574,Berlin,Berlin,True,≤300 m,67,weihnachtsmarkt-berlin-by-der-weinlobbyist-berlin,Weihnachtsmarkt Berlin by der Weinlobbyist,municipal_open_data
+Lichtenberger Winterzeit,,52.5340142,13.5024721,Berlin,Berlin,False,,,,,
+Weddingmarkt - Christmas Edition,,52.5463833,13.3591672,Berlin,Berlin,True,≤300 m,218,weihnachtsmarkt-weddingmarkt-berlin,Weihnachtsmarkt Weddingmarkt,municipal_open_data
+Bonner Weihnachtsmarkt,,50.7336848,7.0989897,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Bonner Weihnachtsmarkt - Bottlerplatz,,50.7350081,7.0980324,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Bonner Weihnachtsmarkt - Friedensplatz,,50.7363194,7.0980805,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Bonner Weihnachtsmarkt - Münsterplatz,,50.7336848,7.0989897,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Bonner Weihnachtsmarkt - Poststraße,,50.7333583,7.097739,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Bonner Weihnachtsmarkt - Remigiusplatz,,50.7348968,7.1017318,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Bonner Weihnachtsmarkt - Vivatsgasse,,50.7352255,7.098653,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Bonner Weihnachtsmarkt - Windeckstraße,,50.7344726,7.0979056,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Braunschweiger Weihnachtsmarkt,,52.2647687,10.5236133,Niedersachsen,Braunschweig Städte,True,≤300 m,67,braunschweiger-weihnachtsmarkt-braunschweig,Braunschweiger Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Bremen,,53.0755914,8.8071412,Bremen,Bremen Städte,True,≤300 m,27,bremer-weihnachtsmarkt-bremen,Bremer Weihnachtsmarkt,wikidata
+Celler Weihnachtsmarkt,,52.6239734,10.0805683,Niedersachsen,Celle,False,,,,,
+Weihnachtsmarkt am Kölner Dom,,50.9408211,6.9581462,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,65,weihnachtsmarkt-am-kolner-dom-koln,Weihnachtsmarkt am Kölner Dom,municipal_web
+Heinzels Wintermärchen,,50.9355282,6.9607789,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,225,heinzels-wintermarchen-koln,Heinzels Wintermärchen,municipal_web
+Kölner Hafen-Weihnachtsmarkt,,50.9319828,6.9644356,Nordrhein-Westfalen,Cologne Städte,True,name,1024,weihnachtsmarkt-am-kolner-dom-koln,Weihnachtsmarkt am Kölner Dom,municipal_web
+Markt der Engel,,50.9360383,6.9476587,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,0,markt-der-engel-koln,Markt der Engel,municipal_web
+Nikolausdorf,,50.9363061,6.9397824,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,47,markt-der-herzen-koln,Markt der Herzen,municipal_web
+Weihnachtsmarkt im Stadtgarten,,50.9429856,6.9351821,Nordrhein-Westfalen,Cologne Städte,False,,,,,
+Ehrenfelder Weihnachtsmarkt,,50.9521378,6.9179839,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,1,ehrenfelder-weihnachtsmarkt-koln,Ehrenfelder Weihnachtsmarkt,municipal_web
+Der Kleinste Weihnachtsmarkt der Stadt,,50.9224231,6.9438604,Nordrhein-Westfalen,Cologne Städte,False,,,,,
+Heinzels Wintermärchen - Alter Markt,,50.9385436,6.9600193,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,237,weihnachtsmarkt-am-kolner-dom-koln,Weihnachtsmarkt am Kölner Dom,municipal_web
+Heinzels Wintermärchen - Heumarkt,,50.9367596,6.9606259,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,271,heinzels-wintermarchen-koln,Heinzels Wintermärchen,municipal_web
+Weihnachtsmarkt Dinkelsbühl,,49.0715043,10.3187842,Bayern,Ansbach,False,,,,,
+Weihnachtsmarkt Dortmund,,51.5135872,7.4652981,Nordrhein-Westfalen,Dortmund Städte,True,≤300 m,85,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Hansaplatz,,51.5127946,7.4651376,Nordrhein-Westfalen,Dortmund Städte,True,≤300 m,43,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Reinoldi Kirchplatz,,51.5303207,7.4164574,Nordrhein-Westfalen,Dortmund Städte,False,,,,,
+Weihnachtsmarkt Dortmund - Reinoldi Nord-Seite,,51.5145798,7.4909975,Nordrhein-Westfalen,Dortmund Städte,True,name,1837,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Alter Markt,,51.5139912,7.4664441,Nordrhein-Westfalen,Dortmund Städte,True,≤300 m,172,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Kleppingstraße,,51.5122318,7.4682232,Nordrhein-Westfalen,Dortmund Städte,True,≤300 m,265,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Katharinentor,,51.5157997,7.4596621,Nordrhein-Westfalen,Dortmund Städte,True,name,463,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Platz von Netanya,,51.5144584,7.4640518,Nordrhein-Westfalen,Dortmund Städte,True,≤300 m,169,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Westenhellweg,,51.5141057,7.4587706,Nordrhein-Westfalen,Dortmund Städte,True,name,421,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Platz von Leeds,,51.5150127,7.4667534,Nordrhein-Westfalen,Dortmund Städte,True,≤300 m,272,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Weihnachtsmarkt Dortmund - Petri-Kirchplatz,,51.5303207,7.4164574,Nordrhein-Westfalen,Dortmund Städte,False,,,,,
+Striezelmarkt,,51.0496269,13.7378803,Sachsen,Dresden Städte,True,≤300 m,6,dresdner-striezelmarkt-dresden,Dresdner Striezelmarkt,wikidata
+Stallhöfisches Adventsspektakel,,51.0524882,13.7391983,Sachsen,Dresden Städte,True,≤300 m,33,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Augustusmarkt,,51.061557,13.7448737,Sachsen,Dresden Städte,False,,,,,
+Advent auf dem Neumarkt,,51.0513099,13.7407113,Sachsen,Dresden Städte,True,≤300 m,200,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Finn Village,,51.0491902,13.7354072,Sachsen,Dresden Städte,True,≤300 m,185,dresdner-striezelmarkt-dresden,Dresdner Striezelmarkt,wikidata
+Dresdner Winterlichter,,51.0447158,13.7358131,Sachsen,Dresden Städte,True,name,567,dresdner-striezelmarkt-dresden,Dresdner Striezelmarkt,wikidata
+Weihnachtsmarkt an der Frauenkirche,,51.0529821,13.7413039,Sachsen,Dresden Städte,True,≤300 m,178,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Romantischer Weihnachtsmarkt,,51.0520421,13.7367448,Sachsen,Dresden Städte,True,≤300 m,159,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Elbhangfest-Weihnachtsmarkt,,51.0540091,13.8146902,Sachsen,Dresden Städte,False,,,,,
+Märchen-Markt,,51.2263904,6.7801507,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,27,marchen-markt-dusseldorf,Märchen-Markt,municipal_open_data
+Kö-Lichter-Markt,,51.2253755,6.7788934,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,160,marchen-markt-dusseldorf,Märchen-Markt,municipal_open_data
+Burgplatz French Village Christmas Market,,51.2270276,6.7713702,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,0,weihnachtsmarkt-burgplatz-dusseldorf,Weihnachtsmarkt Burgplatz,municipal_web
+Altstadt-Markt,,51.2253525,6.7748266,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,6,altstadt-markt-dusseldorf,Altstadt-Markt,municipal_web
+Weihnachtsmarkt Schloss Benrath,,51.1616447,6.8719935,Nordrhein-Westfalen,Düsseldorf Städte,False,,,,,
+Kö-Bogen-Markt,,51.2263533,6.7824679,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,106,schadow-markt-dusseldorf,Schadow-Markt,municipal_web
+Handwerker-Markt,,51.225976,6.7713951,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,47,handwerker-markt-dusseldorf,Handwerker-Markt,municipal_open_data
+Engelchen-Markt,,51.225045,6.7759633,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,40,engelchen-markt-dusseldorf,Engelchen-Markt,municipal_open_data
+Schadow-Markt,,51.2264533,6.7827195,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,126,schadow-markt-dusseldorf,Schadow-Markt,municipal_web
+Roncallis Weihnachtspromenade,,51.2230411,6.7824545,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,225,ko-lichter-markt-dusseldorf,Kö-Lichter-Markt,municipal_open_data
+Duisburger Weihnachtsmarkt,,51.4332566,6.7715677,Nordrhein-Westfalen,Duisburg Städte,False,,,,,
+Erfurter Weihnachtsmarkt,,50.9768923,11.0238375,Thüringen,Erfurt Städte,True,≤300 m,4,erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,wikidata
+Erfurter Weihnachtsmarkt - Anger,,50.9773067,11.0356795,Thüringen,Erfurt Städte,True,name,826,erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,wikidata
+Erfurter Weihnachtsmarkt - Domplatz,,50.9768923,11.0238375,Thüringen,Erfurt Städte,True,≤300 m,4,erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,wikidata
+Erfurter Weihnachtsmarkt - Fischmarkt,,50.9778244,11.0288128,Thüringen,Erfurt Städte,True,name,359,erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,wikidata
+Erfurter Weihnachtsmarkt - Schlösserbrücke,,50.9768019,11.0307086,Thüringen,Erfurt Städte,True,name,477,erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,wikidata
+Erfurter Weihnachtsmarkt - Willy-Brandt-Platz,,50.9736388,11.0379955,Thüringen,Erfurt Städte,True,name,1051,erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,wikidata
+Krämerbrücke Christmas Market,,50.97875,11.0307564,Thüringen,Erfurt Städte,False,,,,,
+Erlanger Winterzauber,,49.5896744,11.0119611,Bayern,Erlangen Städte,False,,,,,
+Erlanger Winterzauber - Altstädter Kirchenplatz,,49.6014258,11.0040235,Bayern,Erlangen Städte,False,,,,,
+Erlanger Winterzauber - Neustädter Kirchenplatz,,49.5958042,11.0051049,Bayern,Erlangen Städte,False,,,,,
+Erlanger Winterzauber - Schloßplatz,,49.5978623,11.0043565,Bayern,Erlangen Städte,False,,,,,
+Historischer Weihnachtsmarkt Erlangen,,49.5956948,11.0055725,Bayern,Erlangen Städte,False,,,,,
+Internationaler Weihnachtsmarkt Essen,,51.456928,7.012622,Nordrhein-Westfalen,Essen Städte,True,≤300 m,117,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Internationaler Weihnachtsmarkt Essen - Kennedyplatz,,51.4568969,7.0116682,Nordrhein-Westfalen,Essen Städte,True,≤300 m,59,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Internationaler Weihnachtsmarkt Essen - Kettwiger Straße / Burgplatz / Kardinal-Hengsbach-Platz,,51.4552918,7.0139766,Nordrhein-Westfalen,Essen Städte,True,≤300 m,244,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Internationaler Weihnachtsmarkt Essen - Markt / Porschekanzel,,51.4571616,7.0121347,Nordrhein-Westfalen,Essen Städte,True,≤300 m,103,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Internationaler Weihnachtsmarkt Essen - Theaterplatz,,51.4544225,7.0115701,Nordrhein-Westfalen,Essen Städte,True,≤300 m,237,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Internationaler Weihnachtsmarkt Essen - Willy-Brandt-Platz,,51.4521411,7.0137228,Nordrhein-Westfalen,Essen Städte,True,name,521,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Mittelaltermarkt Essen,,51.458126,7.0126712,Nordrhein-Westfalen,Essen Städte,True,≤300 m,210,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Mittelaltermarkt \u0026 Weihnachtsmarkt,,48.7427756,9.3068519,Baden-Württemberg,Esslingen,True,≤300 m,25,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Mittelaltermarkt \u0026 Weihnachtsmarkt - Hafenmarkt,,48.7419688,9.3088207,Baden-Württemberg,Esslingen,True,≤300 m,184,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Mittelaltermarkt \u0026 Weihnachtsmarkt - Marktplatz,,48.7425995,9.3058172,Baden-Württemberg,Esslingen,True,≤300 m,54,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Mittelaltermarkt \u0026 Weihnachtsmarkt - Rathausplatz,,48.7424613,9.3076065,Baden-Württemberg,Esslingen,True,≤300 m,81,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Mittelaltermarkt \u0026 Weihnachtsmarkt - Zwergenland,,48.742178,9.3144229,Baden-Württemberg,Esslingen,True,name,580,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Flensburg,,54.7825608,9.4359919,Schleswig-Holstein,Flensburg Städte,False,,,,,
+Frankfurter Weihnachtsmarkt,,50.1102096,8.6821665,Hessen,Frankfurt am Main Städte,True,≤300 m,0,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Frankfurter Künstler-Weihnachtsmarkt,,50.1111734,8.680755,Hessen,Frankfurt am Main Städte,True,≤300 m,147,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Sachsenhäuser Weihnachtsmarkt,,50.0908209,8.7236582,Hessen,Frankfurt am Main Städte,True,name,900,sachsenhauser-weihnachtsmarkt-am-goetheturm-frankfurt-am-mai,Sachsenhäuser Weihnachtsmarkt am Goetheturm,municipal_web
+Frankfurter Weihnachtsmarkt - Römerberg,,50.1102096,8.6821665,Hessen,Frankfurt am Main Städte,True,≤300 m,0,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Frankfurter Weihnachtsmarkt - Roßmarkt,,50.1122867,8.6766833,Hessen,Frankfurt am Main Städte,True,≤300 m,0,weihnachtsrossmarkt-frankfurt-am-main,WeihnachtsRoßmarkt,municipal_web
+Frankfurter Weihnachtsmarkt - Paulsplatz,,50.1111598,8.6814982,Hessen,Frankfurt am Main Städte,True,≤300 m,116,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Frankfurter Weihnachtsmarkt - Mainkai,,50.1091808,8.6828063,Hessen,Frankfurt am Main Städte,True,≤300 m,66,kinder-weihnachtsmarkt-mainkai-frankfurt-am-main,Kinder-Weihnachtsmarkt Mainkai,municipal_web
+Frankfurter Weihnachtsmarkt - Hauptwache,,50.1137833,8.6792621,Hessen,Frankfurt am Main Städte,True,≤300 m,124,rosa-weihnachtsmarkt-frankfurt-am-main,Rosa Weihnachtsmarkt,municipal_web
+Frankfurter Weihnachtsmarkt - Friedrich-Stoltze-Platz,,50.1127575,8.6799915,Hessen,Frankfurt am Main Städte,True,≤300 m,18,rosa-weihnachtsmarkt-frankfurt-am-main,Rosa Weihnachtsmarkt,municipal_web
+Frankfurter Künstler-Weihnachtsmarkt - Römer City Hall,,50.1102879,8.6821547,Hessen,Frankfurt am Main Städte,True,≤300 m,9,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Frankfurter Künstler-Weihnachtsmarkt - St. Paul's Church,,50.1111734,8.680755,Hessen,Frankfurt am Main Städte,True,≤300 m,147,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Weihnachtsmarkt Freiburg,,47.9963719,7.8492107,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Colombipark,,47.9974395,7.8465235,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Franziskanerstraße,,47.9963836,7.8503416,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Kartoffelmarkt,,47.9969472,7.8509679,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Predigertor,,47.9972289,7.8476279,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Rathausplatz,,47.9963719,7.8492107,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Rotteckring,,47.9971018,7.8472611,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Turmstraße,,47.9965723,7.8482678,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Unterlindenplatz,,47.9990077,7.8421043,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt \u0026 Weihnachtswald Goslar,,51.905811,10.4284558,Niedersachsen,Goslar,False,,,,,
+Weihnachtsmarkt \u0026 Weihnachtswald Goslar - Marktplatz,,51.905811,10.4284558,Niedersachsen,Goslar,False,,,,,
+Weihnachtsmarkt \u0026 Weihnachtswald Goslar - Schuhhof,,51.9059197,10.4279619,Niedersachsen,Goslar,False,,,,,
+Historischer Weihnachtsmarkt,,53.550861,9.9928917,Hamburg,Hamburg Städte,True,≤300 m,0,historischer-weihnachtsmarkt-rathausmarkt-hamburg,Historischer Weihnachtsmarkt Rathausmarkt,municipal_web
+Weihnachtsmarkt am Jungfernstieg,,53.5520952,9.9933974,Hamburg,Hamburg Städte,True,≤300 m,0,weisser-zauber-jungfernstieg-hamburg,Weißer Zauber Jungfernstieg,municipal_web
+Christmas Garden,,53.5581236,9.8573121,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt an der Petri-Kirche,,53.550343,9.9967304,Hamburg,Hamburg Städte,True,≤300 m,69,weihnachtsmarkt-an-der-hauptkirche-st-petri-hamburg,Weihnachtsmarkt an der Hauptkirche St. Petri,municipal_web
+Bergedorfer Weihnachtsmarkt,,53.4928064,10.2072199,Hamburg,Hamburg Städte,True,name,501,bergedorfer-weihnachtsmarkt-hamburg,Bergedorfer Weihnachtsmarkt,municipal_web
+Hamburger Märchenschiffe,,53.5520952,9.9933974,Hamburg,Hamburg Städte,True,≤300 m,0,weisser-zauber-jungfernstieg-hamburg,Weißer Zauber Jungfernstieg,municipal_web
+Weihnachtsmarkt HafenCity,,53.5423305,9.9976828,Hamburg,Hamburg Städte,True,≤300 m,103,weihnachtsmarkt-hafencity-hamburg,Weihnachtsmarkt HafenCity,municipal_web
+Skandinavische Weihnachtsmärkte,,53.5466379,9.9776253,Hamburg,Hamburg Städte,False,,,,,
+Niendorf Tibarg,,53.6204496,9.9514895,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt Spitalerstraße,,53.5519671,10.0026133,Hamburg,Hamburg Städte,True,≤300 m,14,weihnachtsmarkt-spitalerstrasse-hamburg,Weihnachtsmarkt Spitalerstraße,municipal_web
+Christgrindelmarkt,,53.567312,9.9830032,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt auf der Fleetinsel,,53.5489559,9.9861021,Hamburg,Hamburg Städte,True,≤300 m,7,weihnachtsmarkt-auf-der-fleetinsel-hamburg,Weihnachtsmarkt auf der Fleetinsel,municipal_web
+Wandsbeker Winterzauber,,53.571684,10.067285,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt am Gänsemarkt,,53.5551011,9.9886415,Hamburg,Hamburg Städte,True,≤300 m,183,weihnachtlicher-gansemarkt-hamburg,Weihnachtlicher Gänsemarkt,municipal_web
+Weihnachtsmarkt am Gerhart-Hauptmann-Platz,,53.5514781,9.9991127,Hamburg,Hamburg Städte,True,≤300 m,0,weihnachtsmarkt-gerhart-hauptmann-platz-hamburg,Weihnachtsmarkt Gerhart-Hauptmann-Platz,municipal_web
+Marché de Noël - Stadthöfe,,53.5518507,9.9876253,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt Osterstraße,,53.5762844,9.9519556,Hamburg,Hamburg Städte,True,≤300 m,16,weihnachtsmarkt-osterstrasse-hamburg,Weihnachtsmarkt Osterstraße,municipal_web
+StadtParkZauber,,53.5940441,10.0151044,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt an der Apostelkirche,,53.5759194,9.9449913,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt Barmbek,,53.5885838,10.0553744,Hamburg,Hamburg Städte,False,,,,,
+Santa Pauli,,53.5495744,9.9651277,Hamburg,Hamburg Städte,True,≤300 m,35,santa-pauli-hamburg,Santa Pauli,municipal_web
+Adventszeit St. Markus,,53.5821753,9.9738697,Hamburg,Hamburg Städte,False,,,,,
+Harburger Weihnachtsmarkt,,53.4584715,9.9798473,Hamburg,Hamburg Städte,True,≤300 m,75,harburger-weihnachtsmarkt-hamburg,Harburger Weihnachtsmarkt,municipal_web
+Winterhuder Weihnachtstreff,,53.5944998,9.9992454,Hamburg,Hamburg Städte,False,,,,,
+Eppendorfer Weihnachtsbummel,,53.5904024,9.9852048,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtsmarkt Ottensen,,53.5520587,9.9299055,Hamburg,Hamburg Städte,True,≤300 m,213,weihnachtsmarkt-altona-ottensen-hamburg,Weihnachtsmarkt Altona-Ottensen,municipal_web
+Roncalli Weihnachtsdorf,,52.3756914,9.7402234,Niedersachsen,Hanover,False,,,,,
+Weihnachtsmarkt Hannover,,52.3715678,9.7349248,Niedersachsen,Hanover,True,≤300 m,30,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Weihnachtsmarkt Hannover - Ballhofplatz,,52.3725491,9.7323856,Niedersachsen,Hanover,True,≤300 m,226,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Weihnachtsmarkt Hannover - Burgstraße/Roßmühle/Klostergang/Pferdestraße,,52.3723855,9.7319976,Niedersachsen,Hanover,True,≤300 m,243,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Weihnachtsmarkt Hannover - Hanns-Lilje-Platz/Köbelingerstraße,,52.3709827,9.7359302,Niedersachsen,Hanover,True,≤300 m,81,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Weihnachtsmarkt Hannover - Holzmarkt,,52.3714368,9.7326539,Niedersachsen,Hanover,True,≤300 m,184,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Weihnachtsmarkt Hannover - Marktkirche,,52.3715678,9.7349248,Niedersachsen,Hanover,True,≤300 m,30,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Heidelberger Weihnachtsmarkt,,49.4111168,8.7020724,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt - Universitätsplatz,,49.4110817,8.705778,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Eisbahn,,49.4124073,8.713282,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt - Kornmarkt,,49.4119863,8.7117016,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt - Marktplatz,,49.4123036,8.7102245,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt - Karlsplatz,,49.4124073,8.713282,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt - Bismarckplatz,,49.4096395,8.692833,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt - Anatomiegarten,,49.4106973,8.6980421,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Weihnachtsmarkt Hildesheim,,52.1525188,9.951813,Niedersachsen,Hildesheim,False,,,,,
+Märchenweihnachtsmarkt,,51.3127204,9.4959353,Hessen,Kassel Städte,False,,,,,
+Kieler Weihnachtsmarkt,,54.3232927,10.1227652,Schleswig-Holstein,Kiel Städte,True,name,839,kieler-weihnachtsmarkt-kiel,Kieler Weihnachtsmarkt,wikidata
+Kieler Weihnachtsmarkt - Asmus-Bremer-Platz,,54.3211562,10.1351683,Schleswig-Holstein,Kiel Städte,True,≤300 m,247,kieler-weihnachtsmarkt-kiel,Kieler Weihnachtsmarkt,wikidata
+Kieler Weihnachtsmarkt - Bernhard Minetti Platz,,54.3387316,10.1331521,Schleswig-Holstein,Kiel Städte,False,,,,,
+Kieler Weihnachtsmarkt - Bootshafen,,54.3213195,10.1386736,Schleswig-Holstein,Kiel Städte,True,name,411,kieler-weihnachtsmarkt-kiel,Kieler Weihnachtsmarkt,wikidata
+Kieler Weihnachtsmarkt - Holstenplatz,,54.3198794,10.1344751,Schleswig-Holstein,Kiel Städte,True,≤300 m,101,kieler-weihnachtsmarkt-kiel,Kieler Weihnachtsmarkt,wikidata
+Kieler Weihnachtsmarkt - Rathausplatz,,54.3226131,10.1341884,Schleswig-Holstein,Kiel Städte,True,name,389,kieler-weihnachtsmarkt-kiel,Kieler Weihnachtsmarkt,wikidata
+Koblenzer Weihnachtsmarkt,,50.3623073,7.5964369,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Koblenzer Weihnachtsmarkt - Am Plan,,50.3602516,7.5951657,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Koblenzer Weihnachtsmarkt - Jesuitenplatz,,50.3605354,7.5978727,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Koblenzer Weihnachtsmarkt - Josef-Görres-Platz,,50.3599169,7.600317,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Koblenzer Weihnachtsmarkt - Liebfrauenkirche,,50.3607619,7.5959673,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Koblenzer Weihnachtsmarkt - Münzplatz,,50.3614732,7.5943158,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Koblenzer Weihnachtsmarkt - Willi-Hörter-Platz,,50.3601954,7.5982914,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Koblenzer Weihnachtsmarkt - Zentralplatz,,50.358586,7.5960616,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Weihnachtsmarkt am See,,47.6717274,9.1757519,Baden-Württemberg,Konstanz,False,,,,,
+Leipziger Weihnachtsmarkt,,51.3405529,12.3746831,Sachsen,Leipzig Städte,True,≤300 m,0,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Marktplatz,,51.3405529,12.3746831,Sachsen,Leipzig Städte,True,≤300 m,0,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Augustusplatz,,51.3388188,12.380698,Sachsen,Leipzig Städte,True,name,460,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Grimmaische Strasse,,51.3397538,12.3774123,Sachsen,Leipzig Städte,True,≤300 m,209,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Naschmarkt,,51.3403766,12.3758284,Sachsen,Leipzig Städte,True,≤300 m,82,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Salzgässchen,,51.3408067,12.3759115,Sachsen,Leipzig Städte,True,≤300 m,90,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Nikolaikirche,,51.3400786,12.3785683,Sachsen,Leipzig Städte,True,≤300 m,275,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Thomaskirche,,51.3391651,12.3730283,Sachsen,Leipzig Städte,True,≤300 m,192,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Finnish Christmas Market,,51.3388188,12.380698,Sachsen,Leipzig Städte,False,,,,,
+Weihnachtswelten Lübeck,,53.8678197,10.6926075,Schleswig-Holstein,Lübeck Städte,True,name,523,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Hafenglühen,,53.8723315,10.6829059,Schleswig-Holstein,Lübeck Städte,True,name,652,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Historischer Weihnachtsmarkt,,53.8674938,10.6849947,Schleswig-Holstein,Lübeck Städte,True,≤300 m,101,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Kunsthandwerkermarkt Heiligen-Geist-Hospital,,53.8714028,10.6899675,Schleswig-Holstein,Lübeck Städte,True,name,630,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Kunsthandwerkermarkt St. Petri,,53.8658389,10.6828321,Schleswig-Holstein,Lübeck Städte,True,≤300 m,160,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Lübecker Weihnachtsmarkt,,53.8666881,10.6850021,Schleswig-Holstein,Lübeck Städte,True,≤300 m,13,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Lübsche Wiehnacht,,53.862988,10.683224,Schleswig-Holstein,Lübeck Städte,True,name,415,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Märchenwald an der Marienkirche,,53.8677841,10.6842834,Schleswig-Holstein,Lübeck Städte,True,≤300 m,139,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Maritimer Weihnachtsmarkt,,53.8666881,10.6850021,Schleswig-Holstein,Lübeck Städte,True,≤300 m,13,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Sternenwald,,53.8654673,10.6865593,Schleswig-Holstein,Lübeck Städte,True,≤300 m,165,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Weihnachtswelten Lübeck - Wichtelwunderland,,53.8654673,10.6865593,Schleswig-Holstein,Lübeck Städte,True,≤300 m,165,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Ludwigsburger Barock-Weihnachtsmarkt,,48.8973026,9.1915798,Baden-Württemberg,Ludwigsburg,True,≤300 m,14,ludwigsburger-barock-weihnachtsmarkt-ludwigsburg,Ludwigsburger Barock-Weihnachtsmarkt,wikidata
+Ludwigsburger Barock-Weihnachtsmarkt - Arsenalplatz,,48.8954722,9.1882791,Baden-Württemberg,Ludwigsburg,True,name,326,ludwigsburger-barock-weihnachtsmarkt-ludwigsburg,Ludwigsburger Barock-Weihnachtsmarkt,wikidata
+Ludwigsburger Barock-Weihnachtsmarkt - Marktplatz,,48.8973026,9.1915798,Baden-Württemberg,Ludwigsburg,True,≤300 m,14,ludwigsburger-barock-weihnachtsmarkt-ludwigsburg,Ludwigsburger Barock-Weihnachtsmarkt,wikidata
+TO HUUS Weihnachtsmarkt,,53.2486189,10.4061991,Niedersachsen,Lüneburg,False,,,,,
+Weihnachten am Sande,,53.2477273,10.4107658,Niedersachsen,Lüneburg,False,,,,,
+Weihnachtsmarkt am alten Kran,,53.25101,10.4137704,Niedersachsen,Lüneburg,False,,,,,
+Weihnachtsmarkt am Rathaus,,53.2499858,10.4083268,Niedersachsen,Lüneburg,False,,,,,
+Weihnachtsmarkt unter Polarlichtern an der Ratsmühle,,53.2469893,10.4145487,Niedersachsen,Lüneburg,False,,,,,
+Magdeburger Weihnachtsmarkt,,52.1315933,11.6389043,Sachsen-Anhalt,Magdeburg Städte,True,≤300 m,4,magdeburger-weihnachtsmarkt-magdeburg,Magdeburger Weihnachtsmarkt,wikidata
+Historischer Weihnachtsmarkt,,49.9996691,8.2743549,Rheinland-Pfalz,Mainz Städte,True,≤300 m,53,mainzer-weihnachtsmarkt-mainz,Mainzer Weihnachtsmarkt,wikidata
+Mainzer WinterZeit,,50.003045,8.2614088,Rheinland-Pfalz,Mainz Städte,True,name,960,mainzer-weihnachtsmarkt-mainz,Mainzer Weihnachtsmarkt,wikidata
+Mainzer WinterZeit - Bahnhofsvorplatz,,49.9928617,8.2472526,Rheinland-Pfalz,Mainz Städte,False,,,,,
+Mainzer WinterZeit - Hopfengarten,,49.9959231,8.2755482,Rheinland-Pfalz,Mainz Städte,True,name,421,mainzer-weihnachtsmarkt-mainz,Mainzer Weihnachtsmarkt,wikidata
+Mainzer WinterZeit - Kurfürstliches Schloss,,50.0068451,8.2697738,Rheinland-Pfalz,Mainz Städte,True,name,862,mainzer-weihnachtsmarkt-mainz,Mainzer Weihnachtsmarkt,wikidata
+Mainzer WinterZeit - Schillerplatz,,49.9987523,8.2671474,Rheinland-Pfalz,Mainz Städte,True,name,473,mainzer-weihnachtsmarkt-mainz,Mainzer Weihnachtsmarkt,wikidata
+Neuwintermarkt,,50.0021741,8.2658531,Rheinland-Pfalz,Mainz Städte,False,,,,,
+Meißner Weihnacht,,51.1626166,13.4703021,Sachsen,Meißen,False,,,,,
+Münchner Christkindlmarkt,,48.1370318,11.5759246,Bayern,Munich Städte,True,≤300 m,39,munchner-christkindlmarkt-am-marienplatz-munchen,Münchner Christkindlmarkt am Marienplatz,municipal_open_data
+Neuhauser Weihnachtsmarkt,,48.1540479,11.5330186,Bayern,Munich Städte,True,≤300 m,158,neuhauser-weihnachtsmarkt-munchen,Neuhauser Weihnachtsmarkt,municipal_open_data
+Pasinger Christkindlmarkt,,48.1446029,11.4621576,Bayern,Munich Städte,True,≤300 m,50,pasinger-christkindlmarkt-munchen,Pasinger Christkindlmarkt,municipal_open_data
+Eiszauber,,48.1398497,11.5646112,Bayern,Munich Städte,True,≤300 m,146,eiszauber-am-karlsplatz-stachus-munchen,Eiszauber am Karlsplatz-Stachus,municipal_open_data
+WinterWunderWERK im Werksviertel,,48.1243893,11.6055351,Bayern,Munich Städte,True,≤300 m,7,zauberhafter-weihnachtsmarkt-im-werksviertel-munchen,Zauberhafter Weihnachtsmarkt im Werksviertel,municipal_open_data
+Pink Christmas,,0.0,0.0,?,?,False,,,,,
+Kripperlmarkt,,48.1364312,11.5760214,Bayern,Munich Städte,True,≤300 m,99,munchner-christkindlmarkt-am-marienplatz-munchen,Münchner Christkindlmarkt am Marienplatz,municipal_open_data
+Christkindlmarkt am Sendlinger Tor,,48.1337356,11.5668147,Bayern,Munich Städte,True,≤300 m,43,christkindlmarkt-am-sendlinger-tor-munchen,Christkindlmarkt am Sendlinger Tor,municipal_open_data
+Tollwood – das Winterfestival,,48.135672,11.5522316,Bayern,Munich Städte,True,≤300 m,232,tollwood-das-winterfestival-munchen,Tollwood – das Winterfestival,municipal_open_data
+Münchner Adventsspektakel und Mittelalterlicher Weihnachtsmarkt,,0.0,0.0,?,?,False,,,,,
+Weihnachtsdorf im Kaiserhof der Residenz,,48.1414477,11.5778316,Bayern,Munich Städte,True,≤300 m,44,weihnachtsdorf-im-kaiserhof-der-residenz-munchen,Weihnachtsdorf im Kaiserhof der Residenz,municipal_open_data
+Weihnachtsmarkt am Chinesischen Turm,,0.0,0.0,?,?,False,,,,,
+Haidhauser Weihnachtsmarkt,,48.1288085,11.5959166,Bayern,Munich Städte,True,≤300 m,32,haidhauser-weihnachtsmarkt-munchen,Haidhauser Weihnachtsmarkt,municipal_open_data
+Blutenburger Weihnacht,,0.0,0.0,?,?,False,,,,,
+Winterzauber auf dem Viktualienmarkt,,0.0,0.0,?,?,False,,,,,
+Märchenbazar im Olympiapark,,0.0,0.0,?,?,False,,,,,
+Christkindlmarkt unterm Maibaum,,48.1124904,11.518328,Bayern,Munich Städte,True,≤300 m,27,christkindlmarkt-unterm-maibaum-munchen,Christkindlmarkt unterm Maibaum,municipal_open_data
+Die Weihnachtsmacherei,,48.1298822,11.6235043,Bayern,Munich Städte,True,≤300 m,50,die-weihnachtsmacherei-in-berg-am-laim-munchen,Die Weihnachtsmacherei in Berg am Laim,municipal_open_data
+Münchner Feuerzangenbowle,,0.0,0.0,?,?,False,,,,,
+Glühwein-Festival im Bogenhausener Weihnachtszauberwald,,0.0,0.0,?,?,False,,,,,
+Der Mondscheinexpress,,0.0,0.0,?,?,False,,,,,
+Winterworld Motorworld,,0.0,0.0,?,?,False,,,,,
+Schwabinger Weihnachtsmarkt,,0.0,0.0,?,?,False,,,,,
+Sternenflotte auf der Alten Utting,,48.1199346,11.5565157,Bayern,Munich Städte,True,≤300 m,45,sternenflotte-auf-der-alten-utting-munchen,Sternenflotte auf der Alten Utting,municipal_open_data
+Winterzauber Gans am Wasser,,0.0,0.0,?,?,False,,,,,
+Weihnachts- und Wintermarkt am Flughafen München,,0.0,0.0,?,?,False,,,,,
+Winterrausch im Hexenhaus,,0.0,0.0,?,?,False,,,,,
+Sendlinger Bergweihnacht am Harras,,48.1170397,11.5396019,Bayern,Munich Städte,False,,,,,
+Weihnachtsmarkt Rund um das Rathaus,,51.9614619,7.6288031,Nordrhein-Westfalen,Münster Städte,True,≤300 m,29,rund-um-das-rathaus-munster,Rund um das Rathaus,municipal_open_data
+Romantischer Weihnachtsmarkt Nördlingen,,48.8516589,10.4889045,Bayern,Donau-Ries,False,,,,,
+Christkindlesmarkt,,49.4536843,11.0772703,Bayern,Nuremberg Städte,True,≤300 m,28,nurnberger-christkindlesmarkt-nurnberg,Nürnberger Christkindlesmarkt,wikidata
+Markt der Partnerstädte,,49.4554469,11.0772394,Bayern,Nuremberg Städte,True,≤300 m,168,nurnberger-christkindlesmarkt-nurnberg,Nürnberger Christkindlesmarkt,wikidata
+WinterDorf,,49.4494499,11.0692867,Bayern,Nuremberg Städte,False,,,,,
+Original Regional,,49.4554469,11.0772394,Bayern,Nuremberg Städte,True,≤300 m,168,nurnberger-christkindlesmarkt-nurnberg,Nürnberger Christkindlesmarkt,wikidata
+Kinderweihnacht,,49.4536388,11.0798955,Bayern,Nuremberg Städte,True,≤300 m,193,nurnberger-christkindlesmarkt-nurnberg,Nürnberger Christkindlesmarkt,wikidata
+Christkindlmarkt - Domplatz,,48.5743054,13.4640066,Bayern,Passau Städte,False,,,,,
+Quedlinburger Weihnachtsmarkt,,51.7889967,11.1414721,Sachsen-Anhalt,Quedlinburg,True,≤300 m,7,advent-in-den-hofen-quedlinburg,Advent in den Höfen,wikidata
+Adventsmarkt im St. Katharinenspital,,49.0242764,12.0967937,Bayern,Regensburg Städte,False,,,,,
+Christkindlmarkt - Neupfarrplatz,,49.0183178,12.0968035,Bayern,Regensburg Städte,True,≤300 m,269,regensburger-christkindlmarkt-regensburg,Regensburger Christkindlmarkt,wikidata
+Lucreziamarkt,,49.019711,12.092903,Bayern,Regensburg Städte,True,≤300 m,160,regensburger-christkindlmarkt-regensburg,Regensburger Christkindlmarkt,wikidata
+Lucreziamarkt - Haidplatz,,49.0197113,12.0928139,Bayern,Regensburg Städte,True,≤300 m,166,regensburger-christkindlmarkt-regensburg,Regensburger Christkindlmarkt,wikidata
+Lucreziamarkt - Kohlenmarkt,,49.0202219,12.0952278,Bayern,Regensburg Städte,True,≤300 m,32,regensburger-christkindlmarkt-regensburg,Regensburger Christkindlmarkt,wikidata
+Romantischer Weihnachtsmarkt,,49.0147049,12.0933599,Bayern,Regensburg Städte,True,≤300 m,42,weihnachtsmarkt-auf-schloss-thurn-und-taxis-regensburg,Weihnachtsmarkt auf Schloss Thurn und Taxis,wikidata
+Rostocker Weihnachtsmarkt,,54.0886039,12.1401166,Mecklenburg-Vorpommern,Rostock Städte,True,name,335,rostocker-weihnachtsmarkt-rostock-stadte,Rostocker Weihnachtsmarkt,wikidata
+Alt-Rothenburger Reiterlesmarkt,,49.3772363,10.1785432,Bayern,Ansbach,True,≤300 m,34,rothenburger-reiterlesmarkt-rothenburg-ob-der-tauber,Rothenburger Reiterlesmarkt,wikidata
+Alt-Rothenburger Reiterlesmarkt - Marktplatz,,49.3772709,10.1791681,Bayern,Ansbach,True,≤300 m,13,rothenburger-reiterlesmarkt-rothenburg-ob-der-tauber,Rothenburger Reiterlesmarkt,wikidata
+Alt-Rothenburger Reiterlesmarkt - Grüner Markt,,49.3774584,10.1786971,Bayern,Ansbach,True,≤300 m,36,rothenburger-reiterlesmarkt-rothenburg-ob-der-tauber,Rothenburger Reiterlesmarkt,wikidata
+Alt-Rothenburger Reiterlesmarkt - Lichthof am Rathaus,,49.3772363,10.1785432,Bayern,Ansbach,True,≤300 m,34,rothenburger-reiterlesmarkt-rothenburg-ob-der-tauber,Rothenburger Reiterlesmarkt,wikidata
+Alt-Rothenburger Reiterlesmarkt - Kirchplatz,,49.3781577,10.1784947,Bayern,Ansbach,True,≤300 m,112,rothenburger-reiterlesmarkt-rothenburg-ob-der-tauber,Rothenburger Reiterlesmarkt,wikidata
+Rüdesheimer Weihnachtsmarkt der Nationen,,49.9773553,7.9129592,Hessen,Rheingau-Taunus-Kreis,False,,,,,
+Weihnachts- und Neujahrsmarkt Speyer,,49.317363,8.4368455,Rheinland-Pfalz,Speyer Spires Städte,False,,,,,
+Weihnachts- und Neujahrsmarkt Speyer - Altpörtel,,49.317363,8.4368455,Rheinland-Pfalz,Speyer Spires Städte,False,,,,,
+Weihnachts- und Neujahrsmarkt Speyer - Maximilianstraße (Kaiserdom area),,49.317363,8.4368455,Rheinland-Pfalz,Speyer Spires Städte,False,,,,,
+Weihnachts- und Neujahrsmarkt Speyer - Rathaus Speyer (ground floor),,49.3171893,8.4386966,Rheinland-Pfalz,Speyer Spires Städte,False,,,,,
+Weihnachts- und Neujahrsmarkt Speyer - Rathausensemble,,49.317363,8.4368455,Rheinland-Pfalz,Speyer Spires Städte,False,,,,,
+Stuttgarter Weihnachtsmarkt,,48.7786307,9.1796403,Baden-Württemberg,Stuttgart Städte,True,≤300 m,184,stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,municipal_web
+Stuttgarter Weihnachtsmarkt - Schlossplatz,,48.7784723,9.1797446,Baden-Württemberg,Stuttgart Städte,True,≤300 m,172,stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,municipal_web
+Stuttgarter Weihnachtsmarkt - Schillerplatz,,48.7771612,9.1784874,Baden-Württemberg,Stuttgart Städte,True,≤300 m,0,stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,municipal_web
+Stuttgarter Weihnachtsmarkt - Marktplatz,,48.7756025,9.1783122,Baden-Württemberg,Stuttgart Städte,True,≤300 m,174,stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,municipal_web
+Stuttgarter Weihnachtsmarkt - Karlsplatz,,48.7765321,9.1807471,Baden-Württemberg,Stuttgart Städte,True,≤300 m,180,stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,municipal_web
+Stuttgarter Weihnachtsmarkt - Markthalle area,,48.7762502,9.1794097,Baden-Württemberg,Stuttgart Städte,True,≤300 m,122,stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,municipal_web
+Bad Cannstatt Weihnachtsmarkt,,48.8042591,9.2147017,Baden-Württemberg,Stuttgart Städte,False,,,,,
+Trierer Weihnachtsmarkt,,49.7568952,6.6413905,Rheinland-Pfalz,Trier Städte,True,≤300 m,32,trierer-weihnachtsmarkt-trier,Trierer Weihnachtsmarkt,wikidata
+Trierer Weihnachtsmarkt - Domfreihof,,49.7568952,6.6413905,Rheinland-Pfalz,Trier Städte,True,≤300 m,32,trierer-weihnachtsmarkt-trier,Trierer Weihnachtsmarkt,wikidata
+Trierer Weihnachtsmarkt - Hauptmarkt,,49.7568952,6.6413905,Rheinland-Pfalz,Trier Städte,True,≤300 m,32,trierer-weihnachtsmarkt-trier,Trierer Weihnachtsmarkt,wikidata
+Ulmer Weihnachtsmarkt,,48.3983431,9.9914257,Baden-Württemberg,Ulm Städte,True,≤300 m,18,ulmer-weihnachtsmarkt-ulm,Ulmer Weihnachtsmarkt,wikidata
+Schwimmender Christkindlmarkt,,48.6187819,13.1748089,Bayern,Passau,False,,,,,
+Vilshofener Adventszauber,,48.6187819,13.1748089,Bayern,Passau,False,,,,,
+Weihnachtsmarkt Wernigerode,,51.8332527,10.7843163,Sachsen-Anhalt,Wernigerode,False,,,,,
+Weihnachtsmarkt Wernigerode - Breite Straße,,51.8350075,10.7890902,Sachsen-Anhalt,Wernigerode,False,,,,,
+Weihnachtsmarkt Wernigerode - Breite Straße / Ecke Kohlmarkt,,51.8340009,10.7859677,Sachsen-Anhalt,Wernigerode,False,,,,,
+Weihnachtsmarkt Wernigerode - Kunsthof in der Marktstraße,,51.8330548,10.7849214,Sachsen-Anhalt,Wernigerode,False,,,,,
+Weihnachtsmarkt Wernigerode - Marktplatz,,51.8332527,10.7843163,Sachsen-Anhalt,Wernigerode,False,,,,,
+Weihnachtsmarkt Wernigerode - Nicolaiplatz,,51.8343092,10.7858808,Sachsen-Anhalt,Wernigerode,False,,,,,
+Weihnachtsmarkt Wernigerode - Oberpfarrkirchhof,,51.8322791,10.7841014,Sachsen-Anhalt,Wernigerode,False,,,,,
+Weihnachtsmarkt Wernigerode - Rimker Tor,,51.8368737,10.7930836,Sachsen-Anhalt,Wernigerode,False,,,,,
+Kindersternschnuppenmarkt,,50.0784797,8.2397465,Hessen,Wiesbaden Städte,False,,,,,
+Sternschnuppenmarkt,,50.0821067,8.2415437,Hessen,Wiesbaden Städte,True,≤300 m,21,wiesbadener-sternschnuppenmarkt-wiesbaden,Wiesbadener Sternschnuppenmarkt,wikidata
+Würzburger Weihnachtsmarkt,,49.7948966,9.9309421,Bayern,Würzburg Städte,False,,,,,

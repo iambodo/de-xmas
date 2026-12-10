@@ -1,0 +1,30 @@
+{
+ "id": "kreis-snowfall-forecast",
+ "name": "Kreis snowfall forecast (Open-Meteo, daily) → DHIS2",
+ "workflow": {
+  "id": "aggregate_by_features",
+  "arguments": {
+   "dataset_id": "openmeteo_snowfall_forecast_daily",
+   "geometries": {
+    "from_features": "dhis2_kreise"
+   },
+   "method": "mean"
+  }
+ },
+ "destination": {
+  "plugin": "dhis2",
+  "settings": {
+   "connection": "local-dhis2",
+   "data_set": "ejaetlyQgX0",
+   "series": [
+    {
+     "data_element": "umK6cumnIBl"
+    }
+   ]
+  }
+ },
+ "delivery": {
+  "mode": "dry_run",
+  "policy": "on_update"
+ }
+}

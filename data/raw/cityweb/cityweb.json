@@ -1,0 +1,493 @@
+{
+"_note": "Extracted 2026-12-09 from official city / city-tourism websites (web-fetch). Dates only where the page stated a 2026 date; stale-season dates set to null. 2026-12-10: Stralsund (stralsunder-weihnachtsmarkt.de, Rathauskeller indoor section skipped), Marburg (marburg.de) and Jena (jenakultur.de) added; Jena 'Markt' from the event calendar (page says 'diverse Orte in der Innenstadt').",
+"markets": [
+{
+"city": "Hamburg",
+"name": "Historischer Weihnachtsmarkt Rathausmarkt",
+"address": "Rathausmarkt, 20095",
+"start_date": "2026-11-23",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/historic-christmas-market-on-rathausmarkt/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtlicher Gänsemarkt",
+"address": "Gänsemarkt, 20354",
+"start_date": "2026-11-18",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-at-the-gaensemarkt/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtsmarkt HafenCity",
+"address": "Überseeboulevard, 20457",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-in-the-hafencity/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtsmarkt Spitalerstraße",
+"address": "Spitalerstraße, 20095",
+"start_date": "2026-11-18",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-on-spitalerstrasse/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtsmarkt Gerhart-Hauptmann-Platz",
+"address": "Gerhart-Hauptmann-Platz, 20095",
+"start_date": "2026-11-18",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-on-gerhart-hauptmann-platz/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtsmarkt auf der Fleetinsel",
+"address": "Heiligengeistbrücke, 20459",
+"start_date": "2026-11-23",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-on-the-fleetinsel/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtsmarkt Altona-Ottensen",
+"address": "Ottenser Hauptstraße 1, 22765",
+"start_date": "2026-11-19",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-altona-ottensen/"
+},
+{
+"city": "Hamburg",
+"name": "Bergedorfer Weihnachtsmarkt",
+"address": "Bergedorfer Schlossstraße 4, 21029",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.hamburg-travel.com/see-explore/events/bergedorfer-christmas-market/"
+},
+{
+"city": "Hamburg",
+"name": "Weißer Zauber Jungfernstieg",
+"address": "Jungfernstieg, 20095",
+"start_date": "2026-11-18",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-on-jungfernstieg/"
+},
+{
+"city": "Hamburg",
+"name": "Santa Pauli",
+"address": "Spielbudenplatz, 20359",
+"start_date": "2026-11-09",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/st-pauli-christmas-market/"
+},
+{
+"city": "Hamburg",
+"name": "Winter Pride",
+"address": "Lange Reihe 4, 20099",
+"start_date": "2026-11-18",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/winter-pride/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtsmarkt an der Hauptkirche St. Petri",
+"address": "Kreuslerstraße 6, 20095",
+"start_date": "2026-11-18",
+"end_date": "2026-12-23",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-at-the-church-of-st-petri/"
+},
+{
+"city": "Hamburg",
+"name": "Harburger Weihnachtsmarkt",
+"address": "Harburger Rathausplatz 1, 21073",
+"start_date": "2026-11-19",
+"end_date": "2026-12-28",
+"source_url": "https://www.hamburg-travel.com/see-explore/events/harburger-christmas-market/"
+},
+{
+"city": "Hamburg",
+"name": "Weihnachtsmarkt Osterstraße",
+"address": "Fanny-Mendelssohn-Platz, 20259",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.hamburg-travel.com/see-explore/events/christmas-market-osterstrasse/"
+},
+{
+"city": "Köln",
+"name": "Weihnachtsmarkt am Kölner Dom",
+"address": "Roncalliplatz",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.cologne-tourism.com/experiences-lifestyle/christmas"
+},
+{
+"city": "Köln",
+"name": "Markt der Herzen",
+"address": "Rudolfplatz",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.cologne-tourism.com/experiences-lifestyle/christmas"
+},
+{
+"city": "Köln",
+"name": "Heinzels Wintermärchen",
+"address": "Heumarkt",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.cologne-tourism.com/experiences-lifestyle/christmas"
+},
+{
+"city": "Köln",
+"name": "Markt der Engel",
+"address": "Neumarkt",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.cologne-tourism.com/experiences-lifestyle/christmas"
+},
+{
+"city": "Köln",
+"name": "Ehrenfelder Weihnachtsmarkt",
+"address": "Bartholomäus-Schink-Straße 2, 50825",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.cologne-tourism.com/"
+},
+{
+"city": "Frankfurt am Main",
+"name": "Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz)",
+"address": "Römerberg",
+"start_date": "2026-11-23",
+"end_date": "2026-12-22",
+"source_url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+},
+{
+"city": "Frankfurt am Main",
+"name": "Kinder-Weihnachtsmarkt Mainkai",
+"address": "Mainkai",
+"start_date": "2026-11-23",
+"end_date": "2026-12-22",
+"source_url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+},
+{
+"city": "Frankfurt am Main",
+"name": "Rosa Weihnachtsmarkt",
+"address": "Friedrich-Stoltze-Platz",
+"start_date": "2026-11-23",
+"end_date": "2026-12-22",
+"source_url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+},
+{
+"city": "Frankfurt am Main",
+"name": "WeihnachtsRoßmarkt",
+"address": "Roßmarkt",
+"start_date": "2026-11-23",
+"end_date": "2026-12-22",
+"source_url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+},
+{
+"city": "Frankfurt am Main",
+"name": "Sachsenhäuser Weihnachtsmarkt am Goetheturm",
+"address": "Goetheturm",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+},
+{
+"city": "Frankfurt am Main",
+"name": "Finnischer und Schwedischer Weihnachtsmarkt",
+"address": null,
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen/frankfurter-weihnachtsmarkt"
+},
+{
+"city": "Stuttgart",
+"name": "Stuttgarter Weihnachtsmarkt",
+"address": "Schillerplatz",
+"start_date": "2026-11-25",
+"end_date": "2026-12-23",
+"source_url": "https://www.stuttgarter-weihnachtsmarkt.de/"
+},
+{
+"city": "Dortmund",
+"name": "Dortmunder Weihnachtsstadt",
+"address": "Hansaplatz",
+"start_date": "2026-11-19",
+"end_date": "2026-12-30",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Wischlinger Weihnachtszauber",
+"address": "Revierpark Wischlingen",
+"start_date": "2026-11-27",
+"end_date": "2026-12-20",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Indoor-Weihnachtsmarkt Hörde",
+"address": "Hörde",
+"start_date": "2026-11-28",
+"end_date": "2026-11-29",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Dellwig im Advent",
+"address": "Haus Dellwig",
+"start_date": "2026-11-28",
+"end_date": "2026-11-29",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Adventszauber am Zoo Dortmund",
+"address": "Rombergpark",
+"start_date": "2026-12-09",
+"end_date": "2026-12-13",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Hoeschpark Wintermärchen",
+"address": "Hoeschpark",
+"start_date": "2026-12-04",
+"end_date": "2026-12-06",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Mengeder Adventsmarkt",
+"address": "Am Widum, Mengede",
+"start_date": "2026-12-05",
+"end_date": "2026-12-06",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Aplerbecker Nikolausmarkt",
+"address": "Haus Rodenberg, Aplerbeck",
+"start_date": "2026-12-04",
+"end_date": "2026-12-06",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Dortmund",
+"name": "Marten im Advent",
+"address": "An der Wasserburg 1",
+"start_date": "2026-12-05",
+"end_date": "2026-12-06",
+"source_url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/weihnachtsmarkt-tour-durch-dortmund.html"
+},
+{
+"city": "Düsseldorf",
+"name": "Altstadt-Markt",
+"address": "Flinger Straße",
+"start_date": "2026-11-19",
+"end_date": "2026-12-30",
+"source_url": "https://www.visitduesseldorf.de/weihnachtsmarkt"
+},
+{
+"city": "Düsseldorf",
+"name": "Kö-Bogen-Markt",
+"address": "Kö-Bogen",
+"start_date": "2026-11-19",
+"end_date": "2026-12-30",
+"source_url": "https://www.visitduesseldorf.de/weihnachtsmarkt"
+},
+{
+"city": "Düsseldorf",
+"name": "Schadow-Markt",
+"address": "Schadowstraße",
+"start_date": "2026-11-19",
+"end_date": "2026-12-30",
+"source_url": "https://www.visitduesseldorf.de/weihnachtsmarkt"
+},
+{
+"city": "Düsseldorf",
+"name": "Weihnachtsmarkt Burgplatz",
+"address": "Burgplatz",
+"start_date": "2026-11-19",
+"end_date": "2026-12-30",
+"source_url": "https://www.visitduesseldorf.de/weihnachtsmarkt"
+},
+{
+"city": "Düsseldorf",
+"name": "Roncalli-Weihnachtsmarkt",
+"address": "Rheinuferpromenade, Alter Hafen",
+"start_date": null,
+"end_date": null,
+"source_url": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/anreisetipps-zu-den-duesseldorfer-weihnachtsmaerkten-2"
+},
+{
+"city": "Leipzig",
+"name": "Leipziger Weihnachtsmarkt",
+"address": "Markt",
+"start_date": "2026-11-24",
+"end_date": "2026-12-23",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Weihnachtsduft und Lichterglanz",
+"address": "Gohliser Schlösschen",
+"start_date": "2026-11-25",
+"end_date": "2026-12-20",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Felsenkeller Weihnachtsmarkt",
+"address": "Felsenkeller, Karl-Heine-Straße",
+"start_date": "2026-11-26",
+"end_date": "2026-12-30",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Leipziger Winterzauber",
+"address": "Alte Messe",
+"start_date": "2026-11-27",
+"end_date": "2027-01-03",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Markkleeberg",
+"name": "Weihnachtsmarkt Rund ums Eis",
+"address": "Rathausplatz",
+"start_date": "2026-12-11",
+"end_date": "2026-12-13",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Kulturweihnachtsmarkt Advent unterm Ginkgobaum",
+"address": "Budde-Haus",
+"start_date": "2026-12-11",
+"end_date": "2026-12-13",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Weihnachtsmarkt Kulturhaus Sonne",
+"address": "Kulturhaus Sonne",
+"start_date": "2026-12-11",
+"end_date": "2026-12-13",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Markranstädt",
+"name": "Weihnachtsmarkt Großlehna",
+"address": "Sportplatz Großlehna",
+"start_date": "2026-12-11",
+"end_date": "2026-12-12",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Taucha",
+"name": "Weihnachtsmarkt Gut Graßdorf",
+"address": "Landgasthof Gut Graßdorf",
+"start_date": "2026-12-11",
+"end_date": "2026-12-13",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Leipziger Wasser-Weihnachtsmarkt",
+"address": "Klingerweg",
+"start_date": "2026-12-11",
+"end_date": "2026-12-13",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Weihnachtsmarkt auf der Feinkost",
+"address": "Karl-Liebknecht-Straße 36",
+"start_date": "2026-12-12",
+"end_date": "2026-12-20",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Adventsmarkt an der Schloßkirche Lützschena",
+"address": "Schlosskirche Lützschena",
+"start_date": "2026-12-13",
+"end_date": "2026-12-13",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Leipzig",
+"name": "Paunsdorfer Weihnachtsmarkt",
+"address": "Paunsdorf",
+"start_date": "2026-12-18",
+"end_date": "2026-12-18",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Markkleeberg",
+"name": "Weihnachtsmarkt Kirchenruine Wachau",
+"address": "Kirchenruine Wachau",
+"start_date": "2026-12-19",
+"end_date": "2026-12-19",
+"source_url": "https://www.leipzig.de/kultur-und-freizeit/veranstaltungen/weihnachten/weihnachtsmaerkte"
+},
+{
+"city": "Stralsund",
+"name": "Stralsunder Weihnachtsmarkt - Alter Markt",
+"address": "Alter Markt",
+"start_date": "2026-11-23",
+"end_date": "2026-12-31",
+"source_url": "https://www.stralsunder-weihnachtsmarkt.de/alter-markt"
+},
+{
+"city": "Stralsund",
+"name": "Stralsunder Weihnachtsmarkt - Neuer Markt",
+"address": "Neuer Markt",
+"start_date": "2026-11-23",
+"end_date": "2026-12-22",
+"source_url": "https://www.stralsunder-weihnachtsmarkt.de/neuer-markt"
+},
+{
+"city": "Stralsund",
+"name": "Mittelalter-Weihnachtsmarkt im Johanniskloster (Nikolai-Markt)",
+"address": "Johanniskloster",
+"start_date": "2026-12-11",
+"end_date": "2026-12-13",
+"source_url": "https://www.stralsunder-weihnachtsmarkt.de/johanniskloster"
+},
+{
+"city": "Marburg",
+"name": "Weihnachtsmarkt an der Elisabethkirche",
+"address": "Elisabethkirche",
+"start_date": "2026-11-27",
+"end_date": "2026-12-23",
+"source_url": "https://www.marburg.de/portal/seiten/die-weihnachtsstadt-marburg-900001475-23001.html"
+},
+{
+"city": "Marburg",
+"name": "Adventsmarkt am Rathaus",
+"address": "Marktplatz",
+"start_date": "2026-11-27",
+"end_date": "2026-12-23",
+"source_url": "https://www.marburg.de/portal/seiten/die-weihnachtsstadt-marburg-900001475-23001.html"
+},
+{
+"city": "Jena",
+"name": "Jenaer Weihnachtsmarkt",
+"address": "Markt",
+"start_date": "2026-11-25",
+"end_date": "2026-12-22",
+"source_url": "https://www.jenakultur.de/de/maerkte_und_stadtfeste/weihnachtsmarkt/605603"
+},
+{
+"city": "Jena",
+"name": "Historischer Weihnachtsmarkt zu Jena",
+"address": "Johannistor",
+"start_date": "2026-11-26",
+"end_date": "2026-12-13",
+"source_url": "https://www.jenakultur.de/de/maerkte_und_stadtfeste/weihnachtsmarkt/997610"
+}
+]
+}

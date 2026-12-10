@@ -1,0 +1,14 @@
+# Copy to your open-geo-service checkout (next to compose.ghcr.yml) and start with:
+#   DEXMAS_DIR=/path/to/de-xmas docker compose -f compose.ghcr.yml -f compose.local.yml up -d
+#  - joins the docker-deployment network so OGS reaches DHIS2 at http://app:8080
+#    (OGS always verifies TLS; the local Traefik certificate is self-signed)
+#  - mounts the de-xmas OGS plugins (Open-Meteo forecast rasters, DHIS2 Kreise feature collection) at /app/plugins
+services:
+  api:
+    networks: [default, dhis2]
+    volumes:
+      - ${DEXMAS_DIR:?set DEXMAS_DIR to the de-xmas checkout}/ogs-plugins:/app/plugins:ro
+networks:
+  dhis2:
+    external: true
+    name: docker-deployment_application

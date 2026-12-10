@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env.example
+# python
+.venv/
+__pycache__/
+# raw downloads: re-fetch with scripts/fetch_sources.sh
+data/raw/*
+# ...except the hand-curated inputs, which cannot be re-fetched
+!data/raw/cityweb/
+data/raw/cityweb/*
+!data/raw/cityweb/cityweb.json
+!data/raw/aggregator/
+# boundaries (DIVA-GIS/GADM-derived, not redistributed) and per-run outputs
+data/geojson/
+data/forecast_datavalues.json

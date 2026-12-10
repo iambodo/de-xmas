@@ -1,0 +1,512 @@
+site_name,site_dates,lat,lon,bundesland,kreis,matched,match_rule,distance_m,our_id,our_name,our_source
+Aachener Weihnachtsmarkt - Holzgraben,21 Nov – 20 Dec 2025 (last season),50.77524,6.08771,Nordrhein-Westfalen,Aachen Städte,True,≤300 m,276,aachener-weihnachtsmarkt-aachen-mitte,Aachener Weihnachtsmarkt,wikidata
+Aachener Weihnachtsmarkt - Katschof,21 Nov – 20 Dec 2025 (last season),50.77547,6.08383,Nordrhein-Westfalen,Aachen Städte,True,≤300 m,14,aachener-weihnachtsmarkt-aachen-mitte,Aachener Weihnachtsmarkt,wikidata
+Weihnachtsmarkt am Spritzenhausplatz,26 Nov – 23 Dec 2025 (last season),48.83935,10.09371,Baden-Württemberg,Ostalbkreis,False,,,,,
+Christmas market in the courtyard Affing e.V.,6 Dec – 14 Dec 2025 (last season),48.45886,10.98319,Bayern,Aichach-Friedberg,False,,,,,
+Alsfelder Weihnachtsmarkt,5 Dec – 14 Dec 2025 (last season),50.75086,9.2712,Hessen,Vogelsbergkreis,False,,,,,
+Altdorfer Christkindlimarkt,6 Dec – 14 Dec 2025 (last season),48.56296,12.10594,Bayern,Landshut,False,,,,,
+Altenstädter Weihnachtsmarkt,Dates to be announced,50.28614,8.94447,Hessen,Wetteraukreis,False,,,,,
+Weihnachtsmarkt Altensteig,28 Nov – 30 Nov 2025 (last season),48.58623,8.60368,Baden-Württemberg,Calw,False,,,,,
+Altöttinger Christkindlmarkt,28 Nov – 21 Dec 2025 (last season),48.22622,12.67681,Bayern,Altötting,False,,,,,
+Amberger Weihnachtsmarkt,27 Nov – 23 Dec 2025 (last season),49.44536,11.85808,Bayern,Amberg Städte,False,,,,,
+Annaberger Weihnachtsmarkt (Annaberg Christmas Market),28 Nov – 23 Dec 2025 (last season),50.58029,13.00228,Sachsen,Annaberg,False,,,,,
+Ansbacher Weihnachtsmarkt,27 Nov – 23 Dec 2025 (last season),49.30288,10.57228,Bayern,Ansbach Städte,False,,,,,
+Aschaffenburg Weihnachtsmarkt,Dates to be announced,49.97587,9.14317,Bayern,Aschaffenburg Städte,True,≤300 m,32,aschaffenburger-weihnachtsmarkt-aschaffenburg,Aschaffenburger Weihnachtsmarkt,wikidata
+Augsburger Christkindlesmarkt,24 Nov – 24 Dec 2025 (last season),48.36703,10.89748,Bayern,Augsburg Städte,True,≤300 m,204,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Christkindlesmarkt - Fuggerplatz,24 Nov – 24 Dec 2025 (last season),48.36776,10.89699,Bayern,Augsburg Städte,True,≤300 m,146,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Christkindlesmarkt - Lutherplatz,24 Nov – 24 Dec 2025 (last season),48.36745,10.89585,Bayern,Augsburg Städte,True,≤300 m,229,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Christkindlesmarkt - Maximilianstrasse A,24 Nov – 24 Dec 2025 (last season),48.36834,10.8982,Bayern,Augsburg Städte,True,≤300 m,51,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Christkindlesmarkt - Maximilianstrasse B,24 Nov – 24 Dec 2025 (last season),48.3675,10.89817,Bayern,Augsburg Städte,True,≤300 m,145,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Christkindlesmarkt - Philippine-Welser-Platz,24 Nov – 24 Dec 2025 (last season),48.36741,10.89768,Bayern,Augsburg Städte,True,≤300 m,159,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Christkindlesmarkt - Rathausplatz,24 Nov – 24 Dec 2025 (last season),48.36877,10.89793,Bayern,Augsburg Städte,True,≤300 m,20,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Christkindlesmarkt - Weslerplatz,24 Nov – 24 Dec 2025 (last season),48.36889,10.89644,Bayern,Augsburg Städte,True,≤300 m,130,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Augsburger Kinder-Christkindlmarkt,24 Nov – 24 Dec 2025 (last season),48.36683,10.89734,Bayern,Augsburg Städte,True,≤300 m,228,augsburger-christkindlesmarkt-augsburg-stadte,Augsburger Christkindlesmarkt,wikidata
+Weihnachtszauber Aurich,24 Nov – 30 Dec 2025 (last season),53.46979,7.48274,Niedersachsen,Aurich,False,,,,,
+Dürkheimer Advent,28 Nov – 21 Dec 2025 (last season),49.45962,8.16817,Rheinland-Pfalz,Bad Dürkheim,False,,,,,
+Bad Godesberger Nikolausmarkt,22 Nov – 30 Dec 2025 (last season),50.68362,7.15391,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Weihnachtsmarkt der Träume in Bad Hersfeld,28 Nov – 23 Dec 2025 (last season),50.8676,9.70547,Hessen,Hersfeld-Rotenburg,False,,,,,
+Bad Hindelanger Erlebnis-Weihnachtsmarkt,27 Nov – 14 Dec 2025 (last season),47.50649,10.37053,Bayern,Oberallgäu,False,,,,,
+Romantischer Weihnachtsmarkt am Schloss Bad Homburg,28 Nov – 21 Dec 2025 (last season),50.22839,8.61766,Hessen,Hochtaunuskreis,False,,,,,
+Romantischer Weihnachtsmarkt auf Schloss Arenfels,14 Nov – 28 Dec 2025 (last season),50.52198,7.30718,Rheinland-Pfalz,Neuwied,False,,,,,
+Nikolausmarkt Bad Kreuznach,Dates to be announced,49.84701,7.85606,Rheinland-Pfalz,Bad Kreuznach,False,,,,,
+Christkind'l-Markt in der Goethestadt Bad Lauchstädt,Dates to be announced,51.38676,11.86337,Sachsen-Anhalt,Merseburg-Querfurt,False,,,,,
+Knusperzelt Weihnachtsmarkt,21 Nov – 30 Dec 2025 (last season),50.55417,6.76222,Nordrhein-Westfalen,Euskirchen,False,,,,,
+Zauberhafter Altstadt-Weihnachtsmarkt,4 Dec – 7 Dec 2025 (last season),47.55274,7.94905,?,?,False,,,,,
+Bad Sodener Weihnachtsmarkt,6 Dec 2025 (last season),50.1454,8.50229,Hessen,Main-Taunus-Kreis Städte,False,,,,,
+Tölzer Christkindlmarkt,28 Nov – 24 Dec 2025 (last season),47.76095,11.55856,Bayern,Bad Tölz-Wolfratshausen,False,,,,,
+Bad Wiesseer Seeadvent,Dates to be announced,47.714,11.72601,Bayern,Miesbach,False,,,,,
+Altdeutscher Weihnachtsmarkt,28 Nov – 14 Dec 2025 (last season),49.23045,9.1622,Baden-Württemberg,Heilbronn,False,,,,,
+Baden-Badener Christkindelsmarkt,27 Nov 2025 – 6 Jan 2026 (last season),48.76021,8.23696,Baden-Württemberg,Baden-Baden Städte,False,,,,,
+Bamberg Christmas Market,25 Nov – 23 Dec 2025 (last season),49.89447,10.8901,Bayern,Bamberg Städte,False,,,,,
+"Bautzen Christmas Market (also known as the Bautzener Wenzelsmarkt, or Bautzen Wenceslas Market)",28 Nov – 22 Dec 2025 (last season),51.18159,14.42411,Sachsen,Bautzen,True,≤300 m,263,bautzener-wenzelsmarkt-bautzen,Bautzener Wenzelsmarkt,wikidata
+Christkindlesmarkt Bayreuth,25 Nov – 23 Dec 2025 (last season),49.94454,11.57421,Bayern,Bayreuth Städte,False,,,,,
+Kunsthandwerker-Weihnachtsmarkt im Schlosspark Moyland,10 Dec – 14 Dec 2025 (last season),51.75522,6.23679,Nordrhein-Westfalen,Cleves,False,,,,,
+Berchtesgadener Advent,21 Nov 2025 – 3 Jan 2026 (last season),47.63304,13.002,Bayern,Berchtesgadener Land,False,,,,,
+Christkindlmarkt Bergen,5 Dec – 7 Dec 2025 (last season),47.80556,12.59115,Bayern,Traunstein,False,,,,,
+Winter World and Christmas market at Potsdamer Platz,31 Oct – 31 Dec 2025 (last season),52.50964,13.37594,Berlin,Berlin,True,≤300 m,30,winterwelt-am-potsdamer-platz-berlin,Winterwelt am Potsdamer Platz,aggregator
+Historischer Weihnachtsmarkt on the grounds of the RAW cultural centre,13 Nov – 22 Dec 2025 (last season),52.50744,13.45576,Berlin,Berlin,True,≤300 m,0,historischer-weihnachtsmarkt-auf-dem-raw-gelande-berlin,Historischer Weihnachtsmarkt auf dem RAW-Gelände,aggregator
+WeihnachtsZauber at Gendarmenmarkt,23 Nov – 31 Dec 2026 (confirmed),52.51321,13.39251,Berlin,Berlin,True,≤300 m,43,weihnachtszauber-gendarmenmarkt-berlin,WeihnachtsZauber Gendarmenmarkt,aggregator
+Alexanderplatz Christmas Market,24 Nov – 26 Dec 2025 (last season),52.52198,13.4133,Berlin,Berlin,True,≤300 m,23,weihnachtsmarkt-am-alexanderplatz-berlin,Weihnachtsmarkt am Alexanderplatz,aggregator
+Berliner Weihnachtszeit at the Rotes Rathaus,24 Nov – 30 Dec 2025 (last season),52.5196,13.40684,Berlin,Berlin,True,≤300 m,72,berliner-weihnachtszeit-vor-dem-roten-rathaus-in-berlin-mitt,Berliner Weihnachtszeit vor dem Roten Rathaus in Berlin Mitte,municipal_open_data
+Christmas Market at the Humboldt Forum,24 Nov 2025 – 1 Jan 2026 (last season),52.51727,13.40163,Berlin,Berlin,True,≤300 m,148,wintermarkt-schlossplatz-berlin-mitte-berlin,Wintermarkt Schlossplatz Berlin Mitte,municipal_open_data
+Kaiser Wilhelm Memorial Church Christmas Market,24 Nov 2025 – 4 Jan 2026 (last season),52.50472,13.33523,Berlin,Berlin,True,≤300 m,116,weihnachtsmarkt-an-der-kaiser-wilhelm-gedachtniskirche-2026-,Weihnachtsmarkt an der Kaiser-Wilhelm-Gedächtniskirche 2026,municipal_open_data
+Lucia Christmas market at the Kulturbrauerei,24 Nov – 22 Dec 2025 (last season),52.5383,13.41275,Berlin,Berlin,True,≤300 m,1,lucia-weihnachtsmarkt-in-der-kulturbrauerei-berlin,Lucia Weihnachtsmarkt in der Kulturbrauerei,aggregator
+Spandau Christmas Market,24 Nov – 23 Dec 2025 (last season),52.53708,13.20715,Berlin,Berlin,True,≤300 m,244,spandauer-weihnachtsmarkt-berlin,Spandauer Weihnachtsmarkt,aggregator
+Spandauer Weihnachtstraum in front of the Spandau town hall,24 Nov – 23 Dec 2025 (last season),52.5353,13.20108,Berlin,Berlin,True,≤300 m,238,spandauer-weihnachtsmarkt-berlin,Spandauer Weihnachtsmarkt,aggregator
+Swedish Christmas Bazaar,28 Nov – 30 Nov 2025 (last season),52.48739,13.32854,Berlin,Berlin,True,≤300 m,57,weihnachtsbasar-der-schwedischen-gemeinde-lichterkonigin-luc,"Weihnachtsbasar der schwedischen Gemeinde ""Lichterkönigin Lucia""",municipal_open_data
+Adventiamo Children’s Christmas Market at FEZ-Berlin,29 Nov – 21 Dec 2025 (last season),52.46366,13.54893,Berlin,Berlin,False,,,,,
+Artisan Christmas market at Mexikoplatz,29 Nov – 21 Dec 2025 (last season),52.4376,13.23256,Berlin,Berlin,True,≤300 m,159,kunsthandwerklicher-weihnachtsmarkt-am-mexikoplatz-berlin,Kunsthandwerklicher Weihnachtsmarkt am Mexikoplatz,municipal_open_data
+Nordische Märchenweihnacht at Schloss Britz,29 Nov – 21 Dec 2025 (last season),52.44684,13.43777,Berlin,Berlin,True,≤300 m,101,nordische-marchenweihnacht-auf-schloss-britz-berlin,Nordische Märchenweihnacht auf Schloss Britz,aggregator
+Späth’schen Baumschulen,29 Nov – 14 Dec 2025 (last season),52.45381,13.47339,Berlin,Berlin,True,≤300 m,185,weihnachtsmarkt-lichterglanz-im-tannenwald-in-den-spath-sche,"Weihnachtsmarkt ""Lichterglanz im Tannenwald"" in den Späth'schen Baumschulen",municipal_open_data
+Sustainable Christmas Market on Sophienstraße,29 Nov – 21 Dec 2025 (last season),52.52565,13.40086,Berlin,Berlin,True,≤300 m,93,umwelt-und-weihnachtsmarkt-in-der-sophienstrasse-berlin,Umwelt- und Weihnachtsmarkt in der Sophienstraße,municipal_open_data
+Advent Market on Karl-August-Platz,30 Nov 2025 (last season),52.50874,13.31038,Berlin,Berlin,True,≤300 m,86,kunsthandwerklicher-advent-am-karl-august-platz-berlin,Kunsthandwerklicher Advent am Karl-August-Platz,municipal_open_data
+Alt-Rixdorf Christmas Market,5 Dec – 7 Dec 2025 (last season),52.47476,13.44691,Berlin,Berlin,True,≤300 m,0,alt-rixdorfer-weihnachtsmarkt-berlin,Alt-Rixdorfer Weihnachtsmarkt,aggregator
+Kunsthandwerklicher Weihnachtsmarkt Frohnau,6 Dec – 7 Dec 2025 (last season),52.63271,13.29114,Berlin,Berlin,True,≤300 m,266,kunsthandwerklicher-weihnachtsmarkt-frohnau-berlin,Kunsthandwerklicher Weihnachtsmarkt Frohnau,municipal_open_data
+Märchenhafter Weihnachtsmarkt at the Jagdschloss Grunewald,6 Dec – 7 Dec 2025 (last season),52.46734,13.26142,Berlin,Berlin,False,,,,,
+A Very British Christmas - Weihnachtsmarkt an der St. George's Church,7 Dec 2025 (last season),52.58058,13.41103,Berlin,Berlin,False,,,,,
+Weihnachtsrodeo Designweihnachtsmarkt,13 Dec – 14 Dec 2025 (last season),52.49842,13.3818,Berlin,Berlin,False,,,,,
+Wein-Nachtsmarkt at Ludwig-Beck-Platz,13 Dec – 14 Dec 2025 (last season),52.44262,13.31198,Berlin,Berlin,True,≤300 m,42,weinachten-am-ludwig-beck-platz-berlin,WEINachten am Ludwig-Beck-Platz,municipal_open_data
+Christmas in Westend,20 Dec – 21 Dec 2025 (last season),52.51251,13.25943,Berlin,Berlin,True,≤300 m,64,weihnachten-in-westend-berlin,Weihnachten in Westend,municipal_open_data
+Rudow Christmas Mile,20 Dec – 21 Dec 2025 (last season),52.42543,13.49555,Berlin,Berlin,True,name,650,rudower-weihnachtsmeile-berlin,Rudower Weihnachtsmeile,municipal_open_data
+Advent Bazaar at the Kaspar Hauser Foundation Pankow,Dates to be announced,52.51232,13.25863,Berlin,Berlin,True,≤300 m,44,weihnachten-in-westend-berlin,Weihnachten in Westend,municipal_open_data
+Advent Eco Market at Kollwitzplatz,Dates to be announced,52.53631,13.41693,Berlin,Berlin,True,≤300 m,35,adventsokomarkt-am-kollwitzplatz-berlin,Adventsökomarkt am Kollwitzplatz,municipal_open_data
+Advent Lichter Genuss at Natur-Park Schöneberger Südgelände,Dates to be announced,52.45952,13.35604,Berlin,Berlin,False,,,,,
+Advent Market at Domäne Dahlem,Dates to be announced,52.45871,13.28839,Berlin,Berlin,True,≤300 m,89,adventsmarkt-auf-der-domane-dahlem-berlin,Adventsmarkt auf der Domäne Dahlem,municipal_open_data
+Advent Market at Hohenschönhausen Manor,Dates to be announced,52.48364,13.34991,Berlin,Berlin,False,,,,,
+Adventsbasar der Lübars parish,Dates to be announced,52.62063,13.35728,Berlin,Berlin,True,≤300 m,111,okumenischer-adventsbasar-berlin,Ökumenischer Adventsbasar,municipal_open_data
+Alt-Buckow Christmas Market,Dates to be announced,52.42188,13.43078,Berlin,Berlin,True,≤300 m,195,weihnachtsmarkt-alt-buckow-berlin,Weihnachtsmarkt Alt-Buckow,municipal_open_data
+Alt-Marzahn Advent market,Dates to be announced,52.54328,13.56272,Berlin,Berlin,True,name,1359,adventsmarkt-alt-marzahn-berlin,Adventsmarkt Alt-Marzahn,municipal_open_data
+Alternativer Weihnachtsmarkt Friedrichshagen,Dates to be announced,52.45734,13.62501,Berlin,Berlin,False,,,,,
+Altglienicke Advent market,Dates to be announced,52.50725,13.42849,Berlin,Berlin,False,,,,,
+Charlottenburg Palace Christmas Market,Dates to be announced,52.52093,13.29561,Berlin,Berlin,True,≤300 m,205,weihnachtsmarkt-am-schloss-charlottenburg-berlin,Weihnachtsmarkt am Schloss Charlottenburg,municipal_open_data
+Christmas Garden Berlin,Dates to be announced,52.45883,13.30535,Berlin,Berlin,True,≤300 m,57,christmas-garden-berlin-berlin,Christmas Garden Berlin,aggregator
+Christmas Lights at Spandau Citadel,Dates to be announced,52.54021,13.21239,Berlin,Berlin,True,name,706,spandauer-weihnachtsmarkt-berlin,Spandauer Weihnachtsmarkt,aggregator
+Christmas Market around the Grunewald Church,Dates to be announced,52.48499,13.27375,Berlin,Berlin,False,,,,,
+Christmas Market at Köpenick Palace,Dates to be announced,52.44362,13.57333,Berlin,Berlin,False,,,,,
+Christmas Market at the Bröhan Museum,Dates to be announced,52.46466,13.32667,Berlin,Berlin,False,,,,,
+Christmas market at the Evangelischer Johannesstift,Dates to be announced,52.56874,13.19093,Berlin,Berlin,True,≤300 m,162,adventsmarkt-2026-berlin,Adventsmarkt 2026,municipal_open_data
+Christmas Market at Villa Donnersmarck,Dates to be announced,52.42717,13.25836,Berlin,Berlin,False,,,,,
+Christmas Market in Alt-Kaulsdorf,Dates to be announced,52.50602,13.58164,Berlin,Berlin,False,,,,,
+Christmas market in Kreuzberg Monastery,Dates to be announced,52.49839,13.40584,Berlin,Berlin,False,,,,,
+Christmas market on Lehmann's Farm,Dates to be announced,52.4123,13.36833,Berlin,Berlin,False,,,,,
+Christmas market on Wilmersdorfer Straße,Dates to be announced,52.5094,13.30585,Berlin,Berlin,True,≤300 m,46,weihnachtsmarkt-wintershopping-berlin,Weihnachtsmarkt Wintershopping,municipal_open_data
+Danish Christmas Market,Dates to be announced,52.48803,13.3125,Berlin,Berlin,False,,,,,
+Fabelhafte Weihnachtswelt at Sony Center,Dates to be announced,52.50857,13.37376,Berlin,Berlin,True,≤300 m,185,winterwelt-am-potsdamer-platz-berlin,Winterwelt am Potsdamer Platz,aggregator
+Friedrichstraße Station Christmas Market,Dates to be announced,52.51997,13.38574,Berlin,Berlin,False,,,,,
+Heissa Holzmarkt,Dates to be announced,52.51191,13.42539,Berlin,Berlin,True,≤300 m,149,heissa-holzmarkt-winterfestival-berlin,HEISSA HOLZMARKT WINTERFESTIVAL,municipal_open_data
+Holy Shit Shopping,Dates to be announced,52.49639,13.45436,Berlin,Berlin,False,,,,,
+Japanese Kōgei Christmas Market,Dates to be announced,52.46694,13.36592,Berlin,Berlin,False,,,,,
+KiezWeihnacht,Dates to be announced,52.5173,13.46555,Berlin,Berlin,False,,,,,
+Kladower Christkindlmarkt,Dates to be announced,52.45239,13.14848,Berlin,Berlin,False,,,,,
+Klunkerkranich Christmas Market,Dates to be announced,52.48203,13.43229,Berlin,Berlin,False,,,,,
+Kranoldplatz Christmas Market,Dates to be announced,52.42804,13.327,Berlin,Berlin,True,≤300 m,4,weihnacht-to-go-im-kranoldkiez-berlin,Weihnacht to go im Kranoldkiez,municipal_open_data
+Lichtenrade Christmas market,Dates to be announced,52.39157,13.41052,Berlin,Berlin,True,name,807,48-lichtenrader-lichtermarkt-berlin,48. Lichtenrader Lichtermarkt,municipal_open_data
+Merry Markthalle,Dates to be announced,52.50202,13.43193,Berlin,Berlin,False,,,,,
+Nikolausmarkt at the Charlottenburg Town Hall,Dates to be announced,52.51741,13.30859,Berlin,Berlin,True,≤300 m,77,adventsmarkt-im-rathaus-charlottenburg-aus-den-werkstatten-d,"Adventsmarkt im Rathaus Charlottenburg, aus den Werkstätten der Beschäftigungsträger",municipal_open_data
+Norwegian Christmas Market,Dates to be announced,52.49575,13.38069,Berlin,Berlin,False,,,,,
+Nostalgic Christmas Market at the Opernpalais,Dates to be announced,52.51663,13.39621,Berlin,Berlin,False,,,,,
+Ökowerk Christmas Market,Dates to be announced,52.4922,13.23568,Berlin,Berlin,False,,,,,
+Sirius Berlin Dog Christmas Market,Dates to be announced,52.46624,13.25517,Berlin,Berlin,False,,,,,
+St. Nicholas Market at the Pinke-Panke Children's Farm,Dates to be announced,52.5691,13.38881,Berlin,Berlin,False,,,,,
+St.-Michaels-Heim Christmas Market,Dates to be announced,52.4885,13.27735,Berlin,Berlin,False,,,,,
+Traditional Christmas Bazaar in the Finland Center,Dates to be announced,52.48965,13.39731,Berlin,Berlin,False,,,,,
+Vegan Christmas Market at Winterfeldtplatz,Dates to be announced,52.49573,13.35448,Berlin,Berlin,False,,,,,
+Weihnachtsmarkt zwischen Hauptbahnhof und Kanzleramt (Christmas Market between Central Station and Chancellery),Dates to be announced,52.52419,13.36909,Berlin,Berlin,False,,,,,
+Weihnachtsrummel on Landsberger Allee,Dates to be announced,52.53362,13.51287,Berlin,Berlin,False,,,,,
+Winter Film Festival and Winter Magic in the Nikolaiviertel,Dates to be announced,52.51665,13.40781,Berlin,Berlin,False,,,,,
+Winterleben in the Düppel Historic Village,Dates to be announced,52.45815,13.28933,Berlin,Berlin,True,≤300 m,28,adventsmarkt-auf-der-domane-dahlem-berlin,Adventsmarkt auf der Domäne Dahlem,municipal_open_data
+Winterzauber on Deck5,Dates to be announced,52.54945,13.41578,Berlin,Berlin,False,,,,,
+Weihnachtsmarkt Bernkastel-Kues,21 Nov – 21 Dec 2025 (last season),49.91544,7.07563,Rheinland-Pfalz,Bernkastel-Wittlich,False,,,,,
+Biberacher Christkindles-Markt,30 Nov – 14 Dec 2025 (last season),48.09824,9.78841,Baden-Württemberg,Biberach,False,,,,,
+Bielefelder Weihnachtsmarkt,24 Nov – 30 Dec 2025 (last season),52.02041,8.53198,Nordrhein-Westfalen,Bielefeld Städte,False,,,,,
+Bochumer Weihnachtsmarkt,20 Nov – 23 Dec 2025 (last season),51.4799,7.21805,Nordrhein-Westfalen,Bochum Städte,False,,,,,
+Bonner Weihnachtsmarkt in der Innenstadt (Bonn Christmas Market in the City Center),21 Nov – 23 Dec 2025 (last season),50.73531,7.10182,Nordrhein-Westfalen,Bonn Städte,False,,,,,
+Weihnachtsmarkt Marbeck,29 Nov – 21 Dec 2025 (last season),51.79695,6.91096,Nordrhein-Westfalen,Borken,False,,,,,
+Braunfelser Christnikelsmarkt,6 Dec – 7 Dec 2025 (last season),50.51526,8.39642,Hessen,Lahn-Dill-Kreis,False,,,,,
+Braunschweiger Weihnachtsmarkt,26 Nov – 29 Dec 2025 (last season),52.26486,10.52355,Niedersachsen,Braunschweig Städte,True,≤300 m,77,braunschweiger-weihnachtsmarkt-braunschweig,Braunschweiger Weihnachtsmarkt,wikidata
+Bremer Weihnachtsmarkt,25 Nov – 23 Dec 2025 (last season),53.07582,8.80716,Bremen,Bremen Städte,True,≤300 m,4,bremer-weihnachtsmarkt-bremen,Bremer Weihnachtsmarkt,wikidata
+Bremerhavener Weihnachtsmarkt,24 Nov – 30 Dec 2025 (last season),53.54089,8.58175,Niedersachsen,Cuxhaven,False,,,,,
+Bruchsaler Weihnachtsmarkt - Kübelmarkt,24 Nov – 30 Dec 2025 (last season),49.12285,8.59944,Baden-Württemberg,Karlsruhe,False,,,,,
+Bruchsaler Weihnachtsmarkt - Otto-Oppenheimer-Platz,24 Nov – 30 Dec 2025 (last season),49.12301,8.60012,Baden-Württemberg,Karlsruhe,False,,,,,
+Schlossweihnacht Bruchsal,Dates to be announced,49.12871,8.59884,Baden-Württemberg,Karlsruhe,False,,,,,
+Büdinger Weihnachtszauber,3 Dec – 7 Dec 2025 (last season),50.29165,9.11543,Hessen,Wetteraukreis,False,,,,,
+Nikolausmarkt Buren,28 Nov – 30 Nov 2025 (last season),51.5525,8.55939,Nordrhein-Westfalen,Paderborn,False,,,,,
+Königlicher Winterzauber Burg Hohenzollern,Dates to be announced,48.32356,8.9674,Baden-Württemberg,Zollernalbkreis,False,,,,,
+Weihnachtsmarkt Butzbach,Dates to be announced,50.43313,8.67398,Hessen,Wetteraukreis,False,,,,,
+Celler Weihnachtsmarkt,24 Nov – 28 Dec 2025 (last season),52.62474,10.08149,Niedersachsen,Celle,False,,,,,
+Chemnitzer Weihnachtsmarkt,28 Nov – 23 Dec 2025 (last season),50.83261,12.92014,Sachsen,Chemnitz Städte,True,≤300 m,54,chemnitzer-weihnachtsmarkt-zentrum,Chemnitzer Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Coburg,28 Nov – 23 Dec 2025 (last season),50.25831,10.96463,Bayern,Coburg Städte,True,≤300 m,6,coburger-weihnachtsmarkt-coburg,Coburger Weihnachtsmarkt,wikidata
+SternZauber in Cochem - Cochemer Weihnachtsmarkt,28 Nov – 21 Dec 2025 (last season),50.14815,7.1667,Rheinland-Pfalz,Cochem-Zell,False,,,,,
+Cologne Harbour Christmas Market,14 Nov – 23 Dec 2025 (last season),50.92527,6.96561,Nordrhein-Westfalen,Cologne Städte,False,,,,,
+Hafen-Weihnachtsmarkt,14 Nov – 28 Dec 2025 (last season),50.9316,6.96398,Nordrhein-Westfalen,Cologne Städte,False,,,,,
+Weihnachtsmarkt am Kölner Dom (Cologne Cathedral),16 Nov – 23 Dec 2026 (confirmed),50.94062,6.95813,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,42,weihnachtsmarkt-am-kolner-dom-koln,Weihnachtsmarkt am Kölner Dom,municipal_web
+Markt der Engel (Angels' Market),17 Nov 2025 (last season),50.93597,6.94733,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,24,markt-der-engel-koln,Markt der Engel,municipal_web
+Adventsmarkt auf dem Chlodwigplatz,20 Nov – 23 Dec 2025 (last season),50.92143,6.95964,Nordrhein-Westfalen,Cologne Städte,False,,,,,
+Heinzels Heumarkt,23 Nov 2026 – 10 Jan 2027 (confirmed),50.93674,6.96065,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,271,heinzels-wintermarchen-koln,Heinzels Wintermärchen,municipal_web
+Heinzels Old Market,23 Nov – 23 Dec 2026 (confirmed),50.9385,6.96,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,240,weihnachtsmarkt-am-kolner-dom-koln,Weihnachtsmarkt am Kölner Dom,municipal_web
+Heavenue,Dates to be announced,50.93488,6.94132,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,173,markt-der-herzen-koln,Markt der Herzen,municipal_web
+Media Park Köln mbH,Dates to be announced,50.94792,6.9443,Nordrhein-Westfalen,Cologne Städte,False,,,,,
+Nikolausdorf,Dates to be announced,50.93642,6.94001,Nordrhein-Westfalen,Cologne Städte,True,≤300 m,32,markt-der-herzen-koln,Markt der Herzen,municipal_web
+Weihnachtsmarkt im Stadtgarten,Dates to be announced,50.94287,6.93517,Nordrhein-Westfalen,Cologne Städte,False,,,,,
+Weihnachtsmarkt der tausend Sterne (Christmas Market of a Thousand Stars),26 Nov – 23 Dec 2025 (last season),51.76069,14.33434,Brandenburg,Cottbus Städte,False,,,,,
+Weihnachtsmarkt Dagobertshausen,Dates to be announced,50.81984,8.69978,Hessen,Marburg-Biedenkopf,False,,,,,
+Darmstadt Christmas Market - Friedensplatz,24 Nov – 23 Dec 2025 (last season),49.87406,8.65363,Hessen,Darmstadt Städte,True,≤300 m,212,darmstadter-weihnachtsmarkt-darmstadt-stadte,Darmstädter Weihnachtsmarkt,osm
+Darmstadt Christmas Market - Ludwigsplatz,24 Nov – 23 Dec 2025 (last season),49.87066,8.6538,Hessen,Darmstadt Städte,True,≤300 m,246,darmstadter-weihnachtsmarkt-darmstadt-stadte,Darmstädter Weihnachtsmarkt,osm
+Darmstadt Christmas Market - Luisenplatz,24 Nov – 23 Dec 2025 (last season),49.87288,8.6511,Hessen,Darmstadt Städte,True,name,318,darmstadter-weihnachtsmarkt-darmstadt-stadte,Darmstädter Weihnachtsmarkt,osm
+Darmstadt Christmas Market - Marktplatz,24 Nov – 23 Dec 2025 (last season),49.87263,8.65529,Hessen,Darmstadt Städte,True,≤300 m,17,darmstadter-weihnachtsmarkt-darmstadt-stadte,Darmstädter Weihnachtsmarkt,osm
+Deidesheimer Weihnachtsmarkt,28 Nov – 21 Dec 2025 (last season),49.40803,8.18749,Rheinland-Pfalz,Bad Dürkheim,False,,,,,
+Weihnachtsmarkt Dinkelsbühl,24 Nov – 22 Dec 2025 (last season),49.07121,10.31929,Bayern,Ansbach,False,,,,,
+Fürstenberg Weihnachtswelt Donaueschingen,27 Nov – 30 Nov 2025 (last season),47.95224,8.50309,Baden-Württemberg,Schwarzwald-Baar-Kreis,False,,,,,
+Dortmunder Weihnachtsstadt,20 Nov – 30 Dec 2025 (last season),51.51296,7.46528,Nordrhein-Westfalen,Dortmund Städte,True,≤300 m,49,dortmunder-weihnachtsstadt-dortmund,Dortmunder Weihnachtsstadt,municipal_web
+Fantastic Lights Christmas Market,20 Nov – 30 Dec 2025 (last season),51.53777,7.44972,Nordrhein-Westfalen,Dortmund Städte,False,,,,,
+Dresdner Striezelmarkt,25 Nov – 24 Dec 2026 (confirmed),51.04915,13.7378,Sachsen,Dresden Städte,True,≤300 m,55,dresdner-striezelmarkt-dresden,Dresdner Striezelmarkt,wikidata
+Dresden Medieval Market,26 Nov – 23 Dec 2025 (last season),51.0536,13.7384,Sachsen,Dresden Städte,True,≤300 m,109,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Dresden Winter Lights - The Christmas market on Prager Straße,26 Nov – 23 Dec 2025 (last season),51.04431,13.73576,Sachsen,Dresden Städte,False,,,,,
+Dresdner Augustusmarkt,26 Nov 2025 – 4 Jan 2026 (last season),51.0584,13.74157,Sachsen,Dresden Städte,True,name,1007,dresdner-striezelmarkt-dresden,Dresdner Striezelmarkt,wikidata
+Frauenkirche Christmas Market,26 Nov – 24 Dec 2025 (last season),51.05151,13.74057,Sachsen,Dresden Städte,True,≤300 m,177,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Weihnachtsmarkt an der Frauenkirche Dresden,26 Nov – 24 Dec 2025 (last season),51.053,13.7413,Sachsen,Dresden Städte,True,≤300 m,178,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Dresden Romantic Market at the Royal Palace,28 Nov – 24 Dec 2025 (last season),51.05241,13.73624,Sachsen,Dresden Städte,True,≤300 m,182,mittelalter-weihnachtsmarkt-im-stallhof-dresden,Mittelalter-Weihnachtsmarkt im Stallhof,wikidata
+Dudeldorfer Weihnachtsmarkt,29 Nov – 30 Nov 2025 (last season),49.97568,6.64024,Rheinland-Pfalz,Bitburg-Prüm,False,,,,,
+Duisburger Weihnachtsmarkt,13 Nov – 30 Dec 2025 (last season),51.43306,6.76813,Nordrhein-Westfalen,Duisburg Städte,False,,,,,
+Visbecker Lichter,13 Dec 2025 (last season),50.61991,6.70682,Nordrhein-Westfalen,Euskirchen,False,,,,,
+Altstadt-Markt (Old Town Market),20 Nov – 30 Dec 2025 (last season),51.22535,6.77483,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,6,altstadt-markt-dusseldorf,Altstadt-Markt,municipal_web
+Engelchen-Markt (Angel Market),20 Nov – 30 Dec 2025 (last season),51.22504,6.77596,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,40,engelchen-markt-dusseldorf,Engelchen-Markt,municipal_open_data
+Handwerker-Markt (Craftsmen Market),20 Nov – 30 Dec 2025 (last season),51.22585,6.77212,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,7,roncalli-weihnachtsmarkt-dusseldorf,Roncalli-Weihnachtsmarkt,municipal_web
+Kaiserswerth Christmas Market,20 Nov – 30 Dec 2025 (last season),51.30112,6.73885,Nordrhein-Westfalen,Düsseldorf Städte,False,,,,,
+Kö-Bogen-Markt 1,20 Nov – 30 Dec 2025 (last season),51.227,6.78009,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,68,ko-bogen-markt-dusseldorf,Kö-Bogen-Markt,municipal_web
+Kö-Bogen-Markt 2,20 Nov – 30 Dec 2025 (last season),51.22755,6.78335,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,169,ko-bogen-markt-dusseldorf,Kö-Bogen-Markt,municipal_web
+Kö-Lichter Market,20 Nov – 30 Dec 2025 (last season),51.22521,6.77946,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,140,schadow-markt-dusseldorf,Schadow-Markt,municipal_web
+Märchen-Markt (Fairytale Market),20 Nov – 30 Dec 2025 (last season),51.22639,6.78015,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,27,marchen-markt-dusseldorf,Märchen-Markt,municipal_open_data
+Schadow-Markt,20 Nov – 30 Dec 2025 (last season),51.2272,6.78539,Nordrhein-Westfalen,Düsseldorf Städte,True,name,330,schadow-markt-dusseldorf,Schadow-Markt,municipal_web
+Sternchen-Markt (Little Star Market),20 Nov – 30 Dec 2025 (last season),51.22459,6.77632,Nordrhein-Westfalen,Düsseldorf Städte,True,≤300 m,9,sternchen-markt-dusseldorf,Sternchen-Markt,municipal_open_data
+Weihnachtsmarkt am Benrather Schloss,20 Nov – 30 Dec 2025 (last season),51.15784,6.86562,Nordrhein-Westfalen,Düsseldorf Städte,False,,,,,
+Weihnachtsmarkt an der Nordstraße,20 Nov – 30 Dec 2025 (last season),51.23851,6.77976,Nordrhein-Westfalen,Düsseldorf Städte,False,,,,,
+Weihnachtsmarkt Derendorf,20 Nov – 30 Dec 2025 (last season),51.24397,6.78767,Nordrhein-Westfalen,Düsseldorf Städte,False,,,,,
+Eckernförde Christmas market,24 Nov – 30 Dec 2025 (last season),54.47137,9.83636,Schleswig-Holstein,Rendsburg-Eckernförde,False,,,,,
+Deutsch-Amerikanischen Weihnachtsmarktes,14 Nov – 21 Dec 2025 (last season),48.69651,13.26362,Bayern,Passau,False,,,,,
+Historischer Weihnachtsmarkt am Wartburg,28 Nov – 14 Dec 2025 (last season),50.96757,10.3046,Thüringen,Wartburgkreis,False,,,,,
+Weihnachtsmarkt Eisenach,Dates to be announced,50.97493,10.32033,Thüringen,Wartburgkreis,False,,,,,
+Eltviller Weihnachtsmarkt,Dates to be announced,50.02537,8.12133,Hessen,Rheingau-Taunus-Kreis,False,,,,,
+Eppsteiner Weihnachtsmarkt,13 Dec – 14 Dec 2025 (last season),50.14022,8.39202,Hessen,Main-Taunus-Kreis Städte,False,,,,,
+Erfurter Weihnachtsmarkt,25 Nov – 22 Dec 2025 (last season),50.97674,11.02325,Thüringen,Erfurt Städte,True,≤300 m,49,erfurter-weihnachtsmarkt-erfurt,Erfurter Weihnachtsmarkt,wikidata
+Altstädter Weihnachtsmarkt Erlangen,24 Nov – 24 Dec 2025 (last season),49.60137,11.00403,Bayern,Erlangen Städte,False,,,,,
+Erlanger Waldweihnacht,24 Nov – 24 Dec 2025 (last season),49.5978,11.00412,Bayern,Erlangen Städte,False,,,,,
+Historischer Weihnachtsmarkt Erlangen,24 Nov – 23 Dec 2025 (last season),49.59578,11.00513,Bayern,Erlangen Städte,False,,,,,
+Internationaler Weihnachtsmarkt Essen,14 Nov – 23 Dec 2025 (last season),51.45643,7.01109,Nordrhein-Westfalen,Essen Städte,True,≤300 m,11,54-internationaler-weihnachtsmarkt-essen-essen,54. Internationaler Weihnachtsmarkt Essen,municipal_open_data
+Steeler Weihnachtsmarkt,2 Nov – 23 Dec 2025 (last season),51.44818,7.07561,Nordrhein-Westfalen,Essen Städte,True,≤300 m,14,steeler-weihnachtsmarkt-essen,Steeler Weihnachtsmarkt,municipal_open_data
+Esslingen Medieval Market-Hafenmarkt,25 Nov – 22 Dec 2025 (last season),48.74197,9.30882,Baden-Württemberg,Esslingen,True,≤300 m,184,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Esslingen Medieval Market-Kleiner Markt,25 Nov – 22 Dec 2025 (last season),48.74334,9.30716,Baden-Württemberg,Esslingen,True,≤300 m,87,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Esslingen Medieval Market-Rathausplatz,25 Nov – 22 Dec 2025 (last season),48.74261,9.30758,Baden-Württemberg,Esslingen,True,≤300 m,76,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Esslingen Weihnachtinsel (Christmas Island),25 Nov – 22 Dec 2025 (last season),48.74161,9.30765,Baden-Württemberg,Esslingen,True,≤300 m,143,esslinger-mittelaltermarkt-weihnachtsmarkt-esslingen-am-neck,Esslinger Mittelaltermarkt & Weihnachtsmarkt,wikidata
+Christmas on Fehmarn,27 Nov – 30 Dec 2025 (last season),54.43892,11.19689,Schleswig-Holstein,Ostholstein,False,,,,,
+Flensburger Weihnachtsmarkt,24 Nov – 30 Dec 2025 (last season),54.78256,9.43599,Schleswig-Holstein,Flensburg Städte,False,,,,,
+Frankfurter Weihnachtsmarkt - Hauptwache,23 Nov – 22 Dec 2026 (confirmed),50.11373,8.67903,Hessen,Frankfurt am Main Städte,True,≤300 m,124,rosa-weihnachtsmarkt-frankfurt-am-main,Rosa Weihnachtsmarkt,municipal_web
+Frankfurter Weihnachtsmarkt - Mainquay,23 Nov – 22 Dec 2026 (confirmed),50.10918,8.68281,Hessen,Frankfurt am Main Städte,True,≤300 m,66,kinder-weihnachtsmarkt-mainkai-frankfurt-am-main,Kinder-Weihnachtsmarkt Mainkai,municipal_web
+Frankfurter Weihnachtsmarkt - Paulsplatz,23 Nov – 22 Dec 2026 (confirmed),50.11126,8.68143,Hessen,Frankfurt am Main Städte,True,≤300 m,128,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Frankfurter Weihnachtsmarkt - Römerberg,23 Nov – 22 Dec 2026 (confirmed),50.11029,8.68215,Hessen,Frankfurt am Main Städte,True,≤300 m,9,frankfurter-weihnachtsmarkt-romerberg-paulsplatz-frankfurt-a,Frankfurter Weihnachtsmarkt (Römerberg/Paulsplatz),municipal_web
+Frankfurter Weihnachtsmarkt - Roßmarkt,23 Nov – 22 Dec 2026 (confirmed),50.1123,8.67645,Hessen,Frankfurt am Main Städte,True,≤300 m,17,weihnachtsrossmarkt-frankfurt-am-main,WeihnachtsRoßmarkt,municipal_web
+Frankfurter Pink Christmas - Friedrich-Stolze-Platz,24 Nov – 22 Dec 2025 (last season),50.11276,8.67999,Hessen,Frankfurt am Main Städte,True,≤300 m,18,rosa-weihnachtsmarkt-frankfurt-am-main,Rosa Weihnachtsmarkt,municipal_web
+City Xmas in Frankfurt,Dates to be announced,50.11535,8.67157,Hessen,Frankfurt am Main Städte,False,,,,,
+Frankfurt City Beach Rooftop Market,Dates to be announced,50.11392,8.6843,Hessen,Frankfurt am Main Städte,False,,,,,
+Christmas Market Frankfurt (Oder),Dates to be announced,52.34356,14.5531,Brandenburg,Frankfurt am Oder Städte,False,,,,,
+Freiberger Christmarkt,25 Nov – 22 Dec 2025 (last season),50.91703,13.34237,Sachsen,Freiberg,True,≤300 m,11,freiberger-christmarkt-freiberg,Freiberger Christmarkt,wikidata
+Weihnachtsmarkt Freiburg - Colombi Park,20 Nov – 23 Dec 2025 (last season),47.99744,7.84652,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Franziskanerstraße,20 Nov – 23 Dec 2025 (last season),47.99638,7.85034,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Kartoffelmarkt,20 Nov – 23 Dec 2025 (last season),47.99695,7.85097,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Rathausplatz,20 Nov – 23 Dec 2025 (last season),47.99612,7.84954,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Turmstrasse,20 Nov – 23 Dec 2025 (last season),47.99648,7.84843,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Unterlinden,20 Nov – 23 Dec 2025 (last season),47.99748,7.84948,Baden-Württemberg,Freiburg,False,,,,,
+Weihnachtsmarkt Freiburg - Rotteckring,Dates to be announced,47.99722,7.84709,Baden-Württemberg,Freiburg,False,,,,,
+NikolausFreuden,4 Dec – 14 Dec 2025 (last season),48.46528,8.41213,Baden-Württemberg,Freudenstadt,False,,,,,
+Bodensee-Weihnacht,28 Nov – 21 Dec 2025 (last season),47.6509,9.48193,?,?,False,,,,,
+Weihnachtsmarkt Schloss Friedrichshafen,4 Dec – 7 Dec 2025 (last season),47.65021,9.4654,?,?,False,,,,,
+Fulda Christmas Market,22 Nov – 23 Dec 2025 (last season),50.55176,9.67627,Hessen,Fulda,False,,,,,
+Mittelaltermarkt Fürth,27 Nov – 23 Dec 2025 (last season),49.47283,10.99109,Bayern,Fürth Städte,True,≤300 m,144,further-weihnachtsmarkt-furth,Fürther Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Fürth,27 Nov – 23 Dec 2025 (last season),49.47283,10.99109,Bayern,Fürth Städte,True,≤300 m,144,further-weihnachtsmarkt-furth,Fürther Weihnachtsmarkt,wikidata
+Adventsmarkt Füssen,5 Dec – 14 Dec 2025 (last season),47.56614,10.69927,Bayern,Ostallgäu,False,,,,,
+Christkindlmarkt in Garmisch-Partenkirchen,Dates to be announced,47.494,11.11077,Bayern,Garmisch-Partenkirchen,False,,,,,
+Weihnachtsmarkt auf Schloss Johannisberg,Dates to be announced,49.9999,7.98363,Hessen,Rheingau-Taunus-Kreis,False,,,,,
+Weihnachtsstadt Gelnhausen am Obermarkt,12 Dec – 15 Dec 2025 (last season),50.20298,9.18969,Hessen,Main-Kinzig-Kreis,False,,,,,
+Weihnachten in Gelsenkirchen - Heinrich-König-Platz,22 Nov – 23 Dec 2025 (last season),51.50989,7.09456,Nordrhein-Westfalen,Gelsenkirchen Städte,False,,,,,
+Weihnachten in Gelsenkirchen - Neumarkt,22 Nov – 23 Dec 2025 (last season),51.50958,7.09623,Nordrhein-Westfalen,Gelsenkirchen Städte,False,,,,,
+Ückendorfer Weihnachtsmarkt,Dates to be announced,51.49918,7.12008,Nordrhein-Westfalen,Gelsenkirchen Städte,False,,,,,
+Gengenbach Adventskalender und Adventsmarkt,28 Nov – 23 Dec 2025 (last season),48.40419,8.01548,Baden-Württemberg,Ortenaukreis,False,,,,,
+Gera Märchen Weihnachtsmarkt,27 Nov – 23 Dec 2025 (last season),50.87651,12.08326,Thüringen,Gera Städte,False,,,,,
+Sondernheimer Christkindlmarkt,13 Dec – 14 Dec 2025 (last season),49.19555,8.3565,Rheinland-Pfalz,Germersheim,False,,,,,
+Weihnachtsmarkt Germersheim,Dates to be announced,49.21402,8.36681,Rheinland-Pfalz,Germersheim,False,,,,,
+Göppinger Waldweihnacht,Dates to be announced,48.70313,9.65407,Baden-Württemberg,Göppingen,False,,,,,
+Weihnachtsmarkt und Weihnachtswald Goslar,26 Nov – 30 Dec 2025 (last season),51.90576,10.42851,Niedersachsen,Goslar,False,,,,,
+Weihnachtsmarkt Göttingen,24 Nov – 29 Dec 2025 (last season),51.53283,9.93672,Niedersachsen,Göttingen,True,≤300 m,141,gottinger-weihnachtsmarkt-gottingen,Göttinger Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Bahnhofsvorplatz Göttingen,Dates to be announced,51.53634,9.92724,Niedersachsen,Göttingen,False,,,,,
+Advent at Grünwald Castle,Dates to be announced,48.04285,11.51941,Bayern,München,False,,,,,
+Gustavsburger Weihnachtsmarkt,28 Nov – 30 Nov 2025 (last season),49.99643,8.32767,Hessen,Groß-Gerau,False,,,,,
+Weihnachtsmarkt Hachenburg,11 Dec – 14 Dec 2025 (last season),50.65792,7.8139,Rheinland-Pfalz,Westerwaldkreis,False,,,,,
+Hamburg Rathaus Christmas Market,23 Nov – 23 Dec 2026 (confirmed),53.55096,9.99308,Hamburg,Hamburg Städte,True,≤300 m,16,historischer-weihnachtsmarkt-rathausmarkt-hamburg,Historischer Weihnachtsmarkt Rathausmarkt,municipal_web
+Hamburg City Christmas Market - Spitalerstraße,25 Nov – 23 Dec 2025 (last season),53.55197,10.00261,Hamburg,Hamburg Städte,True,≤300 m,14,weihnachtsmarkt-spitalerstrasse-hamburg,Weihnachtsmarkt Spitalerstraße,municipal_web
+Hamburg City Christmas Market - St. Petri Church,25 Nov – 23 Dec 2025 (last season),53.54997,9.99668,Hamburg,Hamburg Städte,True,≤300 m,101,weihnachtsmarkt-an-der-hauptkirche-st-petri-hamburg,Weihnachtsmarkt an der Hauptkirche St. Petri,municipal_web
+Hamburg City Christmas Market -Gerhart-Hauptmann-Platz,25 Nov – 23 Dec 2025 (last season),53.55144,9.99922,Hamburg,Hamburg Städte,True,≤300 m,8,weihnachtsmarkt-gerhart-hauptmann-platz-hamburg,Weihnachtsmarkt Gerhart-Hauptmann-Platz,municipal_web
+Adventsmesse at Koppel 66,28 Nov – 21 Dec 2025 (last season),53.55843,10.01124,Hamburg,Hamburg Städte,True,≤300 m,121,winter-pride-hamburg,Winter Pride,municipal_web
+Arts & Crafts Market at the Kiekeberg Museum 11,28 Nov – 30 Nov 2025 (last season),53.43993,9.90479,Niedersachsen,Harburg,False,,,,,
+Marktplatz der Manufakturen,29 Nov – 30 Nov 2025 (last season),53.53965,10.01326,Hamburg,Hamburg Städte,False,,,,,
+Sustainable Christmas Market at the Museum der Arbeit,29 Nov – 1 Dec 2025 (last season),53.5859,10.04567,Hamburg,Hamburg Städte,False,,,,,
+Bergedorf Christmas Market,Dates to be announced,53.48959,10.21241,Hamburg,Hamburg Städte,True,≤300 m,16,bergedorfer-weihnachtsmarkt-hamburg,Bergedorfer Weihnachtsmarkt,municipal_web
+Blankenese Christmas Market,Dates to be announced,53.56331,9.8138,Hamburg,Hamburg Städte,False,,,,,
+Christmas Market at St. Michael's Church,Dates to be announced,53.54841,9.97879,Hamburg,Hamburg Städte,False,,,,,
+Christmas Market on Cap San Diego,Dates to be announced,53.543,9.97675,Hamburg,Hamburg Städte,False,,,,,
+Fleetweihnachtsmarkt,Dates to be announced,53.54936,9.98454,Hamburg,Hamburg Städte,True,≤300 m,106,weihnachtsmarkt-auf-der-fleetinsel-hamburg,Weihnachtsmarkt auf der Fleetinsel,municipal_web
+Goldbekhaus Christmas Market,Dates to be announced,53.58473,10.00882,Hamburg,Hamburg Städte,False,,,,,
+HafenCity Christmas market,Dates to be announced,53.54074,9.99897,Hamburg,Hamburg Städte,True,≤300 m,290,weihnachtsmarkt-hafencity-hamburg,Weihnachtsmarkt HafenCity,municipal_web
+Hamburg Dog Christmas Market,Dates to be announced,53.62629,10.02251,Hamburg,Hamburg Städte,False,,,,,
+Harburg Christmas Market,Dates to be announced,53.45964,9.97963,Hamburg,Hamburg Städte,True,≤300 m,59,harburger-weihnachtsmarkt-hamburg,Harburger Weihnachtsmarkt,municipal_web
+Museumsdorf Volksdorf Advent in the village,Dates to be announced,53.64984,10.16893,Hamburg,Hamburg Städte,False,,,,,
+Ottensen Christmas Market,Dates to be announced,53.55213,9.93031,Hamburg,Hamburg Städte,True,≤300 m,186,weihnachtsmarkt-altona-ottensen-hamburg,Weihnachtsmarkt Altona-Ottensen,municipal_web
+Santa Pauli,Dates to be announced,53.54952,9.96434,Hamburg,Hamburg Städte,True,≤300 m,87,santa-pauli-hamburg,Santa Pauli,municipal_web
+Scandinavian Christmas Markets,Dates to be announced,53.54593,9.97512,Hamburg,Hamburg Städte,False,,,,,
+Sierich's Winter Wonderland,Dates to be announced,53.59196,10.02825,Hamburg,Hamburg Städte,False,,,,,
+Weihnachtlicher Gänsemarkt (Christmas Goose Market),Dates to be announced,53.55516,9.98852,Hamburg,Hamburg Städte,True,≤300 m,173,weihnachtlicher-gansemarkt-hamburg,Weihnachtlicher Gänsemarkt,municipal_web
+Weihnachtsmarkt Osterstraße,Dates to be announced,53.57628,9.95196,Hamburg,Hamburg Städte,True,≤300 m,16,weihnachtsmarkt-osterstrasse-hamburg,Weihnachtsmarkt Osterstraße,municipal_web
+Weisserzauber - Jungfernstieg (White Magic on the Jungfernsteig),Dates to be announced,53.55289,9.9933,Hamburg,Hamburg Städte,True,≤300 m,89,weisser-zauber-jungfernstieg-hamburg,Weißer Zauber Jungfernstieg,municipal_web
+Winter Bazaar at Hanseatische Materialverwaltung,Dates to be announced,53.54372,10.00789,Hamburg,Hamburg Städte,True,name,1614,winter-pride-hamburg,Winter Pride,municipal_web
+Hamelner Weihnachtsmarkt,24 Nov – 30 Dec 2025 (last season),52.10467,9.35702,Niedersachsen,Hamelin-Pyrmont,False,,,,,
+Märchenhafter Weihnachtsmarkt Hanau,25 Nov – 22 Dec 2025 (last season),50.13613,8.91614,Hessen,Main-Kinzig-Kreis,False,,,,,
+Steinheimer Altstadtweihnachtsmarkt,Dates to be announced,50.10649,8.91376,Hessen,Main-Kinzig-Kreis,False,,,,,
+Weihnachtsmarkt an der Marktkirche,24 Nov 2025 (last season),52.37155,9.73585,Niedersachsen,Hanover,True,≤300 m,35,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Finnish village and medieval market,Dates to be announced,52.3725,9.73266,Niedersachsen,Hanover,True,≤300 m,207,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Hanover Medieval Market,Dates to be announced,52.37271,9.73183,Niedersachsen,Hanover,True,≤300 m,268,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Weihnachtsmarkt Lister Meile,Dates to be announced,52.38245,9.74523,Niedersachsen,Hanover,False,,,,,
+Weihnachtsmarkt Hannover in der historischen Altstadt,24 Nov – 22 Dec 2025 (last season),52.37498,9.73882,Niedersachsen,Hanover,True,name,442,weihnachtsmarkt-in-hannover-mitte,Weihnachtsmarkt in Hannover,wikidata
+Weihnachtsmarkt Hattersheim,Dates to be announced,50.05358,8.48485,Hessen,Main-Taunus-Kreis Städte,False,,,,,
+Nostalgischer Weihnachtsmarkt Hattingen,24 Nov – 22 Dec 2025 (last season),51.39747,7.1849,Nordrhein-Westfalen,Ennepe-Ruhr,False,,,,,
+Heidelberger Weihnachtsmarkt am Karlsplatz,24 Nov – 22 Dec 2025 (last season),49.41207,8.71261,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt am Universitätsplatz,24 Nov – 22 Dec 2025 (last season),49.41077,8.70641,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt Anatomiegarten,24 Nov – 22 Dec 2025 (last season),49.41069,8.69804,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Heidelberger Weihnachtsmarkt on Marktplatz,24 Nov – 22 Dec 2025 (last season),49.4123,8.71022,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Weihnachtsmarkt Bismarckplatz,24 Nov 2025 – 1 Jan 2026 (last season),49.41077,8.69258,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Winterwäldchen auf dem Kornmarkt,24 Nov 2025 – 1 Jan 2026 (last season),49.4119,8.71159,Baden-Württemberg,Heidelberg Städte,False,,,,,
+Käthchen-Weihnachtsmarkt - Fleiner Straße,25 Nov – 21 Dec 2025 (last season),49.14051,9.2188,Baden-Württemberg,Heilbronn city Städte,False,,,,,
+Käthchen-Weihnachtsmarkt - Kiliansplatz,25 Nov – 21 Dec 2025 (last season),49.14136,9.21971,Baden-Württemberg,Heilbronn city Städte,False,,,,,
+Käthchen-Weihnachtsmarkt - Marktplatz,25 Nov – 21 Dec 2025 (last season),49.1423,9.21884,Baden-Württemberg,Heilbronn city Städte,False,,,,,
+Käthchen-Weihnachtsmarkt - Sülmerstraße,25 Nov – 21 Dec 2025 (last season),49.14383,9.22076,Baden-Württemberg,Heilbronn city Städte,False,,,,,
+Weihnachtsmarkt Hildesheim,24 Nov – 28 Dec 2025 (last season),52.15296,9.95197,Niedersachsen,Hildesheim,False,,,,,
+Hochheimer Weihnachtsmarkt,Dates to be announced,50.011,8.35063,Hessen,Main-Taunus-Kreis Städte,False,,,,,
+Das Homburger Weihnachtsdorf,Dates to be announced,49.31911,7.33866,Saarland,Saarpfalz,False,,,,,
+Romantischer Weihnachtsmarkt Schloss Oberstein,Cancelled,49.70672,7.32733,Rheinland-Pfalz,Birkenfeld,False,,,,,
+Idsteiner Weihnachtsmarkt,5 Dec – 7 Dec 2025 (last season),50.22127,8.26954,Hessen,Rheingau-Taunus-Kreis,False,,,,,
+Ingelheimer Weihnachtsmarkt an der Burgkirche,5 Dec – 20 Dec 2025 (last season),49.96371,8.06255,Rheinland-Pfalz,Mainz-Bingen,False,,,,,
+Advent magic Ingolstadt - Paradeplatz,Dates to be announced,48.76502,11.4295,Bayern,Ingolstadt Städte,False,,,,,
+Advent magic Ingolstadt - Theaterplatz,Dates to be announced,48.76298,11.42782,Bayern,Ingolstadt Städte,False,,,,,
+Christmas Garden Insel Mainau,18 Nov 2025 – 5 Jan 2026 (last season),47.70549,9.19557,?,?,False,,,,,
+Iserlohner Weihnachtsmarkt,Dates to be announced,51.37456,7.69717,Nordrhein-Westfalen,Märkischer Kreis,False,,,,,
+Kulturmarkt Kaiserslautern in der Fruchthalle,27 Nov – 21 Dec 2025 (last season),49.44572,7.76997,Rheinland-Pfalz,Kaiserslautern Städte,True,≤300 m,126,lautrer-advent-kaiserslautern,Lautrer Advent,wikidata
+Lautrer Advent,Dates to be announced,49.44413,7.7703,Rheinland-Pfalz,Kaiserslautern Städte,True,≤300 m,94,lautrer-advent-kaiserslautern,Lautrer Advent,wikidata
+Karlsruher Christkindlesmarkt - Friedrichsplatz,24 Nov – 23 Dec 2025 (last season),49.00845,8.40112,Baden-Württemberg,Karlsruhe Städte,False,,,,,
+Karlsruher Christkindlesmarkt - Marktplatz,24 Nov 2025 (last season),49.00893,8.40386,Baden-Württemberg,Karlsruhe Städte,False,,,,,
+Mittelalterlicher Weihnachtsmarkt Durlach,Dates to be announced,48.99835,8.47438,Baden-Württemberg,Karlsruhe Städte,False,,,,,
+Märchen­weihnachtsmarkt Kassel,24 Nov – 30 Dec 2025 (last season),51.31581,9.49802,Hessen,Kassel Städte,False,,,,,
+Weihnachtsmarkt in der Burgstadt,5 Dec – 6 Dec 2025 (last season),50.07219,7.43867,Rheinland-Pfalz,Rhein-Hunsrück,False,,,,,
+Weihnachtsmarkt Kempten,26 Nov – 21 Dec 2025 (last season),47.72633,10.31741,Bayern,Kempten Städte,False,,,,,
+Adventsmarkt Kesselstadt Hanau,29 Nov – 30 Nov 2025 (last season),50.13273,8.896,Hessen,Main-Kinzig-Kreis,False,,,,,
+Kieler Weihnachtsmarkt (Kiel Christmas Market),20 Nov – 23 Dec 2025 (last season),54.32327,10.13944,Schleswig-Holstein,Kiel Städte,True,name,597,kieler-weihnachtsmarkt-kiel,Kieler Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Kirchberg,Dates to be announced,50.62113,12.52704,Sachsen,Zwickauer Land,False,,,,,
+Klever Weihnachtsmarkt Pastor-Leinung-Platz,28 Nov – 7 Dec 2025 (last season),51.79061,6.13745,Nordrhein-Westfalen,Cleves,False,,,,,
+Koblenzer Weihnachtsmarkt,Dates to be announced,50.36054,7.5984,Rheinland-Pfalz,Koblenz Coblenz Städte,False,,,,,
+Historisch-Romantischer Weihnachtsmarkt Königstein,29 Nov – 21 Dec 2025 (last season),50.919,14.05475,Sachsen,Sächsische Schweiz,False,,,,,
+Weihnachtsmarkt am See Konstanz,27 Nov – 23 Dec 2025 (last season),47.66075,9.17923,Baden-Württemberg,Konstanz,False,,,,,
+Landsberger Christkindlmarkt,28 Nov – 21 Dec 2025 (last season),48.04844,10.86483,Bayern,Landsberg,False,,,,,
+Cultural Christmas market in the Landstuhl town hall,29 Nov – 30 Nov 2025 (last season),49.41278,7.56972,Rheinland-Pfalz,Kaiserslautern,False,,,,,
+Winterzauber Laubach,16 Oct – 26 Oct 2025 (last season),50.54274,8.9916,Hessen,Gießen,False,,,,,
+Leipziger Weihnachtsmarkt - Augustusplatz,25 Nov – 23 Dec 2025 (last season),51.3385,12.38075,Sachsen,Leipzig Städte,True,name,479,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Grimmaische Straße,25 Nov – 23 Dec 2025 (last season),51.33975,12.37741,Sachsen,Leipzig Städte,True,≤300 m,209,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Markt,25 Nov – 23 Dec 2025 (last season),51.34033,12.37471,Sachsen,Leipzig Städte,True,≤300 m,25,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - Naschmarkt,25 Nov – 23 Dec 2025 (last season),51.34037,12.37582,Sachsen,Leipzig Städte,True,≤300 m,82,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Leipziger Weihnachtsmarkt - St. Nicholas Church,25 Nov – 23 Dec 2025 (last season),51.34032,12.37849,Sachsen,Leipzig Städte,True,≤300 m,266,leipziger-weihnachtsmarkt-leipzig,Leipziger Weihnachtsmarkt,municipal_web
+Advent im Schloss auf Schloss Trebsen,29 Nov – 21 Dec 2025 (last season),51.29105,12.75711,Sachsen,Muldentalkreis,True,≤300 m,24,schlossadvent-in-trebsen-trebsen,Schlossadvent in Trebsen,municipal_open_data
+Weihnachtsmarkt auf der Feinkost,29 Nov – 21 Dec 2025 (last season),51.32644,12.37289,Sachsen,Leipzig Städte,True,≤300 m,23,weihnachtsmarkt-auf-der-feinkost-leipzig,Weihnachtsmarkt auf der Feinkost,municipal_web
+Brot & Kees Adventsmarkt,30 Nov 2025 (last season),51.27981,12.35614,Sachsen,Leipzig Städte,True,≤300 m,166,adventsmarkt-bei-brot-kees-markkleeberg,Adventsmarkt bei Brot & Kees,municipal_open_data
+Christmas market at Schönefeld Castle,30 Nov 2025 (last season),51.35935,12.40594,Sachsen,Leipzig Städte,True,≤300 m,68,weihnachtsmarkt-schonefeld-leipzig,Weihnachtsmarkt Schönefeld,municipal_open_data
+Dölitzer Adventsmarkt,30 Nov 2025 (last season),51.28889,12.38776,Sachsen,Leipzig Städte,True,≤300 m,13,dolitzer-adventsmarkt-leipzig,Dölitzer Adventsmarkt,municipal_open_data
+Delitzscher Adventsmarkt,5 Dec – 7 Dec 2025 (last season),51.5224,12.33251,Sachsen,Delitzsch,False,,,,,
+Vegan Christmas Market Leipzig,6 Dec – 7 Dec 2025 (last season),51.33194,12.32937,Sachsen,Leipzig Städte,True,name,1342,1-leipziger-hunde-weihnachtsmarkt-leipzig,1. Leipziger Hunde-Weihnachtsmarkt,municipal_open_data
+Weihnachtsmarkt am Kreuz,10 Dec – 21 Dec 2025 (last season),51.31011,12.37134,Sachsen,Leipzig Städte,True,≤300 m,7,weihnachten-am-kreuz-2022-werk-2-weihnachtsmarkt-leipzig,Weihnachten Am Kreuz 2022 - Werk 2 Weihnachtsmarkt,municipal_open_data
+Felsenkeller Christmas market,Dates to be announced,51.33275,12.33852,Sachsen,Leipzig Städte,True,≤300 m,8,felsenkeller-weihnachtsmarkt-leipzig,Felsenkeller Weihnachtsmarkt,municipal_web
+Lametta for Heinz,Dates to be announced,51.33241,12.33355,Sachsen,Leipzig Städte,False,,,,,
+Christkindlmarkt Limburg,28 Nov – 23 Dec 2025 (last season),50.38797,8.06483,Hessen,Limburg-Weilburg,False,,,,,
+Lindauer Hafenweihnacht,27 Nov – 21 Dec 2025 (last season),47.54447,9.68332,?,?,False,,,,,
+Weihnachtsmarkt Lippstadt,26 Nov – 23 Dec 2025 (last season),51.67583,8.34631,Nordrhein-Westfalen,Soest,False,,,,,
+Weihnachtszeit in Lörrach,4 Dec – 14 Dec 2025 (last season),47.61176,7.66041,Baden-Württemberg,Lörrach,False,,,,,
+Elbhangfest Christmas Market,30 Nov – 15 Dec 2025 (last season),51.05393,13.81557,Sachsen,Dresden Städte,False,,,,,
+Lubeck Christmas craft market,22 Nov – 30 Nov 2025 (last season),53.87279,10.68397,Schleswig-Holstein,Lübeck Städte,True,name,692,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Harbor Glow at the Swing Bridge Square (Drehbrückenplatz),24 Nov – 23 Dec 2025 (last season),53.87229,10.68269,Schleswig-Holstein,Lübeck Städte,False,,,,,
+Historischer Weihnachtsmarkt Lübeck,24 Nov – 23 Dec 2025 (last season),53.86749,10.68499,Schleswig-Holstein,Lübeck Städte,True,≤300 m,100,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Lübecker Weihnachtsmarkt - Rathaus,24 Nov – 30 Dec 2025 (last season),53.8667,10.68488,Schleswig-Holstein,Lübeck Städte,True,≤300 m,12,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Marchen­wald an der Marien­kirche (Fairie Tale Forest),24 Nov – 30 Dec 2025 (last season),53.86818,10.68472,Schleswig-Holstein,Lübeck Städte,True,≤300 m,177,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Niederegger Christmas Bazaar,24 Nov – 24 Dec 2025 (last season),53.86654,10.68578,Schleswig-Holstein,Lübeck Städte,True,≤300 m,57,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Secret Santa Wonderland,24 Nov – 30 Dec 2025 (last season),53.87059,10.68875,Schleswig-Holstein,Lübeck Städte,False,,,,,
+St. Petri Craft Market,24 Nov – 14 Dec 2025 (last season),53.86576,10.68256,Schleswig-Holstein,Lübeck Städte,True,≤300 m,179,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Sternenwald auf dem Schrangen (Star forest),24 Nov – 30 Dec 2025 (last season),53.86755,10.68692,Schleswig-Holstein,Lübeck Städte,True,≤300 m,170,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Lübeck Maritime Christmas Market,27 Nov – 29 Dec 2025 (last season),53.87157,10.68895,Schleswig-Holstein,Lübeck Städte,True,name,614,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Arts & Crafts Market at the Heiligen-Geist Hospital (Inside),28 Nov – 7 Dec 2025 (last season),53.87153,10.68915,Schleswig-Holstein,Lübeck Städte,False,,,,,
+Lübecker Weihnachtsmarkt - Breite Straße,Dates to be announced,53.86861,10.68673,Schleswig-Holstein,Lübeck Städte,True,≤300 m,255,lubecker-weihnachtsmarkt-lubeck,Lübecker Weihnachtsmarkt,wikidata
+Ludwigsburger Barock-Weihnachtsmarkt,25 Nov – 22 Dec 2025 (last season),48.8974,9.19125,Baden-Württemberg,Ludwigsburg,True,≤300 m,26,ludwigsburger-barock-weihnachtsmarkt-ludwigsburg,Ludwigsburger Barock-Weihnachtsmarkt,wikidata
+Ludwigshafener Weihnachtsmarkt,12 Nov – 23 Dec 2025 (last season),49.47999,8.45117,Rheinland-Pfalz,Ludwigshafen Städte,False,,,,,
+Luneburg Weihnachts Stadt (Christmas Town),26 Nov – 30 Dec 2025 (last season),53.2502,10.40831,Niedersachsen,Lüneburg,False,,,,,
+Luneburger Historische Christmarkt,6 Dec – 7 Dec 2025 (last season),53.25017,10.40041,Niedersachsen,Lüneburg,False,,,,,
+Magdeburger Weihnachtsmarkt (Magdeburg Christmas Market),Dates to be announced,52.13161,11.63902,Sachsen-Anhalt,Magdeburg Städte,True,≤300 m,11,magdeburger-weihnachtsmarkt-magdeburg,Magdeburger Weihnachtsmarkt,wikidata
+Mainzer Weihnachtsmarkt,27 Nov – 23 Dec 2025 (last season),49.9989,8.27395,Rheinland-Pfalz,Mainz Städte,True,≤300 m,71,mainzer-weihnachtsmarkt-mainz,Mainzer Weihnachtsmarkt,wikidata
+Burgenweihnacht Manderscheid,29 Nov – 30 Nov 2025 (last season),50.09102,6.81749,Rheinland-Pfalz,Bernkastel-Wittlich,False,,,,,
+Mannheimer Märchenwald,24 Nov – 28 Dec 2025 (last season),49.48716,8.46616,Baden-Württemberg,Mannheim Städte,True,name,1902,weihnachtsmarkt-am-stromwerk-mannheim-mannheim,Weihnachtsmarkt am Stromwerk Mannheim,osm
+Mannheimer Weihnachtsmarkt am Wasserturm,24 Nov – 23 Dec 2025 (last season),49.48402,8.47563,Baden-Württemberg,Mannheim Städte,False,,,,,
+Christmas market on the Kapuzinerplanken,27 Nov – 23 Dec 2025 (last season),49.48544,8.46979,Baden-Württemberg,Mannheim Städte,False,,,,,
+Mannheimer Winterdorf,30 Nov – 24 Dec 2025 (last season),49.48716,8.46615,Baden-Württemberg,Mannheim Städte,True,name,1902,weihnachtsmarkt-am-stromwerk-mannheim-mannheim,Weihnachtsmarkt am Stromwerk Mannheim,osm
+Castle Courtyard Christmas Market (Schloss Mannheim),1 Dec – 23 Dec 2025 (last season),49.4834,8.46173,Baden-Württemberg,Mannheim Städte,False,,,,,
+Advents und Weihnachtsmarkt Marburg,28 Nov – 23 Dec 2025 (last season),50.80922,8.77075,Hessen,Marburg-Biedenkopf,False,,,,,
+Marienberger Weihnachtsmarkt,26 Nov – 21 Dec 2025 (last season),50.65088,13.16216,Sachsen,Mittlerer Erzgebirgskreis,False,,,,,
+Mayen im Lichterglanz - Mayener Weihnachtsmarkt,Returning 2026,50.32766,7.22116,Rheinland-Pfalz,Mayen-Koblenz,False,,,,,
+Historischer Weihnachtsmarkt am Castle,29 Nov – 21 Dec 2025 (last season),50.62111,6.70669,Nordrhein-Westfalen,Euskirchen,False,,,,,
+Meersburger Weihnachtsmarkt,28 Nov – 29 Nov 2025 (last season),47.69459,9.27247,?,?,False,,,,,
+Meißner Weihnacht,24 Nov – 24 Dec 2025 (last season),51.16313,13.47047,Sachsen,Meißen,False,,,,,
+Blotschenmarkt in Mettmann,28 Nov – 21 Dec 2025 (last season),51.2514,6.97672,Nordrhein-Westfalen,Mettmann,False,,,,,
+Weihnachtsmarkt auf der Burg Miltenberg,5 Dec – 14 Dec 2025 (last season),49.70129,9.25785,Bayern,Miltenberg,False,,,,,
+Weihnachtsmarkt Minden,25 Nov – 30 Nov 2025 (last season),52.28795,8.91678,Nordrhein-Westfalen,Minden-Lübbecke,False,,,,,
+Mittenwalder Christkindlmarkt,11 Dec – 14 Dec 2025 (last season),47.44205,11.26027,Bayern,Garmisch-Partenkirchen,False,,,,,
+Mölln Christmas Market,25 Nov – 21 Dec 2025 (last season),53.63015,10.69152,Schleswig-Holstein,Lauenburg,False,,,,,
+Monschau Weihnachtsmarkt - Gerberplatz,29 Nov – 22 Dec 2025 (tentative) (last season),50.55303,6.24197,Nordrhein-Westfalen,Aachen,False,,,,,
+Monschau Weihnachtsmarkt - Markthalle,29 Nov – 22 Dec 2025 (tentative) (last season),50.5542,6.24186,Nordrhein-Westfalen,Aachen,False,,,,,
+Monschau Weihnachtsmarkt - Marktplatz,29 Nov – 22 Dec 2025 (tentative) (last season),50.55521,6.24224,Nordrhein-Westfalen,Aachen,False,,,,,
+Monschau Weihnachtsmarkt - Rurstraße,29 Nov – 22 Dec 2025 (tentative) (last season),50.55467,6.24154,Nordrhein-Westfalen,Aachen,False,,,,,
+Weihnachtsmarkt Hannover Münden,28 Nov – 28 Dec 2025 (last season),51.41766,9.65132,Niedersachsen,Göttingen,False,,,,,
+Munich Airport Christmas Market,13 Nov – 28 Dec 2025 (last season),48.3539,11.78805,Bayern,Erding,True,≤300 m,11,weihnachts-und-wintermarkt-am-flughafen-munchen-munchen,Weihnachts- und Wintermarkt am Flughafen München,municipal_open_data
+Weihnachtsdorf im Kaiserhof der Residenz,17 Nov – 22 Dec 2025 (last season),48.14139,11.57956,Bayern,Munich Städte,True,≤300 m,88,weihnachtsdorf-im-kaiserhof-der-residenz-munchen,Weihnachtsdorf im Kaiserhof der Residenz,municipal_open_data
+Münchner Christkindlmarkt at Marienplatz,20 Nov – 24 Dec 2026 (confirmed),48.13739,11.57545,Bayern,Munich Städte,True,≤300 m,16,munchner-christkindlmarkt-am-marienplatz-munchen,Münchner Christkindlmarkt am Marienplatz,municipal_open_data
+Christkindlmarkt at Sendlinger Tor,24 Nov – 22 Dec 2025 (last season),48.13404,11.56764,Bayern,Munich Städte,True,≤300 m,28,christkindlmarkt-am-sendlinger-tor-munchen,Christkindlmarkt am Sendlinger Tor,municipal_open_data
+Munich Advent Spectacle and Medieval Christmas Market,24 Nov – 23 Dec 2025 (last season),48.14328,11.57605,Bayern,Munich Städte,True,≤300 m,7,munchner-adventsspektakel-und-mittelalterlicher-weihnachtsma,Münchner Adventsspektakel und Mittelalterlicher Weihnachtsmarkt,municipal_open_data
+Munich Feuerzangenbowle (traditional fire-tongs punch),24 Nov 2025 – 6 Jan 2026 (last season),48.13506,11.58186,Bayern,Munich Städte,True,name,621,munchner-feuerzangenbowle-munchen,Münchner Feuerzangenbowle,municipal_open_data
+Neuhauser Christmas at Rotkreuzplatz,24 Nov – 23 Dec 2025 (last season),48.1527,11.53302,Bayern,Munich Städte,True,≤300 m,16,neuhauser-weihnachtsmarkt-munchen,Neuhauser Weihnachtsmarkt,municipal_open_data
+Pink Christmas,24 Nov – 22 Dec 2025 (last season),48.13099,11.5666,Bayern,Munich Städte,True,≤300 m,5,pink-christmas-munchen,Pink Christmas,municipal_open_data
+Haidhausen Christmas Market on Weißenburger Platz,25 Nov – 24 Dec 2025 (last season),48.12881,11.59592,Bayern,Munich Städte,True,≤300 m,32,haidhauser-weihnachtsmarkt-munchen,Haidhauser Weihnachtsmarkt,municipal_open_data
+Märchenbazar (Fairie Christmas Market),27 Nov – 28 Dec 2025 (last season),48.16718,11.54872,Bayern,Munich Städte,True,≤300 m,53,marchenbazar-im-olympiapark-munchen,Märchenbazar im Olympiapark,municipal_open_data
+Schwabinger Weihnachtsmarkt at Münchner Freiheit,28 Nov – 24 Dec 2025 (last season),48.16322,11.58693,Bayern,Munich Städte,True,≤300 m,64,schwabinger-weihnachtsmarkt-munchen,Schwabinger Weihnachtsmarkt,municipal_open_data
+Pasinger Christkindlmarkt,29 Nov – 21 Dec 2025 (last season),48.14431,11.46134,Bayern,Munich Städte,True,≤300 m,20,pasinger-christkindlmarkt-munchen,Pasinger Christkindlmarkt,municipal_open_data
+Christmas market in Blutenburg Castle,4 Dec – 7 Dec 2025 (last season),48.16308,11.45721,Bayern,Munich Städte,True,≤300 m,31,blutenburger-weihnacht-munchen,Blutenburger Weihnacht,municipal_open_data
+Alte Utting (Christmas market on a decommissioned pleasure boat),Dates to be announced,48.11992,11.55632,Bayern,Munich Städte,True,≤300 m,46,sternenflotte-auf-der-alten-utting-munchen,Sternenflotte auf der Alten Utting,municipal_open_data
+Chinesischer Turm Weihnachtsmarkt,Dates to be announced,48.15256,11.59211,Bayern,Munich Städte,True,≤300 m,17,weihnachtsmarkt-am-chinesischen-turm-munchen,Weihnachtsmarkt am Chinesischen Turm,municipal_open_data
+Mulled wine festival in the magical Christmas forest of Bogenhausen,Dates to be announced,48.15487,11.62859,Bayern,Munich Städte,True,≤300 m,102,gluhwein-festival-im-bogenhausener-weihnachtszauberwald-munc,Glühwein-Festival im Bogenhausener Weihnachtszauberwald,municipal_open_data
+Münchner Eiszauber (Munich Ice Magic),Dates to be announced,48.13925,11.56602,Bayern,Munich Städte,True,≤300 m,23,eiszauber-am-karlsplatz-stachus-munchen,Eiszauber am Karlsplatz-Stachus,municipal_open_data
+Sternenplatzl at Rindermarkt (Lion's Tower),Dates to be announced,48.13616,11.57388,Bayern,Munich Städte,True,≤300 m,172,munchner-christkindlmarkt-am-marienplatz-munchen,Münchner Christkindlmarkt am Marienplatz,municipal_open_data
+The Moonlight Express at the Bahnwärter Thiel,Dates to be announced,48.12205,11.55478,Bayern,Munich Städte,True,≤300 m,21,der-mondscheinexpress-munchen,Der Mondscheinexpress,municipal_open_data
+The Weihnachtsmacherei in Berg am Laim,Dates to be announced,48.13069,11.62423,Bayern,Munich Städte,True,≤300 m,55,die-weihnachtsmacherei-in-berg-am-laim-munchen,Die Weihnachtsmacherei in Berg am Laim,municipal_open_data
+Tollwood Winter Festival,Dates to be announced,48.13296,11.55077,Bayern,Munich Städte,True,≤300 m,188,tollwood-das-winterfestival-munchen,Tollwood – das Winterfestival,municipal_open_data
+Winter magic Gans am Wasser,Dates to be announced,48.12499,11.53063,Bayern,Munich Städte,True,name,1763,tollwood-das-winterfestival-munchen,Tollwood – das Winterfestival,municipal_open_data
+Winterrausch im Hexenhaus (Witch's House Market),Dates to be announced,48.11822,11.57476,Bayern,Munich Städte,True,≤300 m,8,winterrausch-im-hexenhaus-munchen,Winterrausch im Hexenhaus,municipal_open_data
+Winterzauber auf dem Viktualienmarkt,Dates to be announced,48.13539,11.57608,Bayern,Munich Städte,True,≤300 m,31,winterzauber-auf-dem-viktualienmarkt-munchen,Winterzauber auf dem Viktualienmarkt,municipal_open_data
+Zauberhafter Weihnachtsmarkt at the Werksviertel-Mitte,Dates to be announced,48.12561,11.60568,Bayern,Munich Städte,True,≤300 m,143,zauberhafter-weihnachtsmarkt-im-werksviertel-munchen,Zauberhafter Weihnachtsmarkt im Werksviertel,municipal_open_data
+Aegidii-Weihnachtsmarkt in Münster,24 Nov – 23 Dec 2025 (last season),51.96047,7.62372,Nordrhein-Westfalen,Münster Städte,True,≤300 m,47,aegidii-weihnachtsmarkt-munster,Aegidii-Weihnachtsmarkt,municipal_open_data
+Giebelhüüskesmarkt in Münster,24 Nov – 22 Dec 2025 (last season),51.96413,7.62291,Nordrhein-Westfalen,Münster Städte,True,≤300 m,22,giebelhuuskesmarkt-munster,Giebelhüüskesmarkt,municipal_open_data
+Lichtermarkt St. Lamberti in Münster,24 Nov – 22 Dec 2025 (last season),51.96263,7.62898,Nordrhein-Westfalen,Münster Städte,True,≤300 m,11,lichtermarkt-st-lamberti-munster,Lichtermarkt St. Lamberti,municipal_open_data
+Weihnachtsdorf am Kiepenkerl in Münster,24 Nov – 23 Dec 2025 (last season),51.96415,7.62619,Nordrhein-Westfalen,Münster Städte,True,≤300 m,9,weihnachtsdorf-am-kiepenkerl-munster,Weihnachtsdorf am Kiepenkerl,municipal_open_data
+Weihnachtsmarkt Rund um das Rathaus Münster,24 Nov – 23 Dec 2025 (last season),51.96196,7.62813,Nordrhein-Westfalen,Münster Städte,True,≤300 m,96,lichtermarkt-st-lamberti-munster,Lichtermarkt St. Lamberti,municipal_open_data
+X-MS Christmas Market,24 Nov 2025 (last season),51.95892,7.62873,Nordrhein-Westfalen,Münster Städte,True,≤300 m,15,x-ms-weihnachtsmarkt-munster,X-MS Weihnachtsmarkt,municipal_open_data
+Westfälischer Weihnachtsmarkt auf dem Mühlenhof in Münster,29 Nov – 30 Nov 2025 (last season),51.94981,7.5982,Nordrhein-Westfalen,Münster Städte,False,,,,,
+Adventsmarkt im Hessenpark,7 Dec 2025 (last season),50.27603,8.53056,Hessen,Hochtaunuskreis,False,,,,,
+Neuenburger Weihnachtsmarkt,Dates to be announced,47.81402,7.56117,Baden-Württemberg,Breisgau-Hochschwarzwald,False,,,,,
+Neumarkter Weihnachtsmarkt,27 Nov – 23 Dec 2025 (last season),49.27997,11.45795,Bayern,Neumarkt,False,,,,,
+Der Weihnachtsmarkt der Kunigunde,28 Nov – 21 Dec 2025 (last season),49.35368,8.13612,Rheinland-Pfalz,Neustadt Städte,False,,,,,
+Norderstedt Christmas Market,12 Dec – 14 Dec 2025 (last season),53.70693,9.99189,Schleswig-Holstein,Segeberg,False,,,,,
+Romantischer Weihnachtsmarkt Nördlingen,28 Nov – 23 Dec 2025 (last season),48.85194,10.49122,Bayern,Donau-Ries,False,,,,,
+Northeimer MünsterWeihnacht,25 Nov – 23 Dec 2025 (last season),51.70534,9.99734,Niedersachsen,Northeim,False,,,,,
+Nürnberger Christkindlesmarkt,27 Nov – 24 Dec 2026 (confirmed),49.45397,11.07725,Bayern,Nuremberg Städte,True,≤300 m,4,nurnberger-christkindlesmarkt-nurnberg,Nürnberger Christkindlesmarkt,wikidata
+Oberammergauer Christkindlmarkt,30 Nov 2025 (last season),47.59568,11.06651,Bayern,Garmisch-Partenkirchen,False,,,,,
+Centro Weihnachtsmarkt Oberhausen,14 Nov – 23 Dec 2025 (last season),51.48938,6.87857,Nordrhein-Westfalen,Oberhausen Städte,False,,,,,
+Oberweseler Weihnachtsmarkt,29 Nov – 30 Nov 2025 (last season),50.10843,7.72634,Rheinland-Pfalz,Rhein-Hunsrück,False,,,,,
+Offenbacher Weihnachtsmarkt,17 Nov – 29 Dec 2025 (last season),50.10435,8.76101,Hessen,Offenbach am Main Städte,False,,,,,
+Weihnachtsmarkt Offenburg,20 Nov – 23 Dec 2025 (last season),48.46896,7.94277,Baden-Württemberg,Ortenaukreis,False,,,,,
+Historical Christmas Market Osnabrück,24 Nov – 22 Dec 2025 (last season),52.27757,8.04172,Niedersachsen,Osnabrück Städte,True,≤300 m,8,osnabrucker-weihnachtsmarkt-osnabruck,Osnabrücker Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Paderborn,21 Nov – 23 Dec 2025 (last season),51.71814,8.75543,Nordrhein-Westfalen,Paderborn,False,,,,,
+Passauer Christkindlmarkt am Dom,25 Nov – 22 Dec 2025 (last season),48.57457,13.46384,Bayern,Passau Städte,False,,,,,
+Goldener Weihnachtsmarkt Pforzheim,24 Nov – 22 Dec 2025 (last season),48.8911,8.70237,Baden-Württemberg,Pforzheim Städte,False,,,,,
+Weihnachtsmarkt Pfrondorf,Dates to be announced,48.54882,9.111,Baden-Württemberg,Tübingen,False,,,,,
+Plauener Weihnachtsmarkt - Altmarkt,25 Nov – 22 Dec 2025 (last season),50.49364,12.13598,Sachsen,Plauen Städte,False,,,,,
+Plauener Weihnachtsmarkt - Herrenstraße,25 Nov – 22 Dec 2025 (last season),50.49504,12.13534,Sachsen,Plauen Städte,False,,,,,
+Plauener Weihnachtsmarkt - Rathausstrasse,25 Nov – 22 Dec 2025 (last season),50.49579,12.13508,Sachsen,Plauen Städte,False,,,,,
+Blauer Lichterglanz - Historischer Weihnachtsmarkt (Christmas market Blue Lights in Potsdam),24 Nov 2025 (last season),52.39928,13.04659,Brandenburg,Potsdam Städte,True,≤300 m,76,potsdamer-weihnachtszauber-luisenplatz-potsdam,"Potsdamer Weihnachtszauber, Luisenplatz",municipal_open_data
+Christkindlmarkt auf der Fraueninsel,27 Nov – 7 Dec 2025 (last season),47.86777,12.38351,Bayern,Traunstein,False,,,,,
+Christkindlmarkt Prien,28 Nov – 21 Dec 2025 (last season),47.85595,12.34406,Bayern,Rosenheim,False,,,,,
+The Pronstorf Christmas Market,14 Nov – 14 Dec 2025 (last season),53.95624,10.46812,Schleswig-Holstein,Segeberg,False,,,,,
+Adventsstadt Quedlinburg,26 Nov – 22 Dec 2025 (last season),51.789,11.14147,Sachsen-Anhalt,Quedlinburg,True,≤300 m,7,advent-in-den-hofen-quedlinburg,Advent in den Höfen,wikidata
+Radolfzeller Christkindlemarkt,4 Dec – 7 Dec 2025 (last season),47.73733,8.97013,?,?,False,,,,,
+Ravenna Gorge Christmas Market,21 Nov – 14 Dec 2025 (tentative) (last season),47.93939,8.07704,Baden-Württemberg,Breisgau-Hochschwarzwald,False,,,,,
+Recklinghäuser Weihnachtsmarkt,Dates to be announced,51.6144,7.19799,Nordrhein-Westfalen,Recklinghausen,False,,,,,
+Der Zauberhafte Grafliche Christkindlmarkt,20 Nov – 21 Dec 2025 (last season),49.01527,12.08379,Bayern,Regensburg Städte,False,,,,,
+Romantischen Weihnachtsmarkt auf Schloss Thurn und Taxis,21 Nov – 23 Dec 2025 (last season),49.01469,12.09355,Bayern,Regensburg Städte,True,≤300 m,56,weihnachtsmarkt-auf-schloss-thurn-und-taxis-regensburg,Weihnachtsmarkt auf Schloss Thurn und Taxis,wikidata
+Adventsmarkt im St. Katharinenspital,25 Nov – 23 Dec 2025 (last season),49.02386,12.09631,Bayern,Regensburg Städte,False,,,,,
+Christkindlmarkt auf dem Neupfarrplatz,25 Nov – 23 Dec 2025 (last season),49.01853,12.09608,Bayern,Regensburg Städte,True,≤300 m,223,regensburger-christkindlmarkt-regensburg,Regensburger Christkindlmarkt,wikidata
+Lucrezia Markt,28 Nov – 23 Dec 2025 (last season),49.01975,12.09327,Bayern,Regensburg Städte,True,≤300 m,134,regensburger-christkindlmarkt-regensburg,Regensburger Christkindlmarkt,wikidata
+Rochlitz Castle Christmas,13 Dec 2025 (last season),51.04497,12.79142,Sachsen,Mittweida,False,,,,,
+Historischer Weihnachtsmarkt Ronneburg,29 Nov – 14 Dec 2025 (last season),50.21693,9.04379,Hessen,Main-Kinzig-Kreis,False,,,,,
+Weihnachtsmarkt Rostock - Kröpeliner Tor,24 Nov – 22 Dec 2025 (last season),54.08848,12.12919,Mecklenburg-Vorpommern,Rostock Städte,True,name,379,rostocker-weihnachtsmarkt-rostock-stadte,Rostocker Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Rostock - Neuer Markt,24 Nov – 22 Dec 2025 (last season),54.0886,12.14001,Mecklenburg-Vorpommern,Rostock Städte,True,name,328,rostocker-weihnachtsmarkt-rostock-stadte,Rostocker Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Rostock - Parkplatz Fischerbastion,24 Nov – 22 Dec 2025 (last season),54.09094,12.1298,Mecklenburg-Vorpommern,Rostock Städte,True,name,446,rostocker-weihnachtsmarkt-rostock-stadte,Rostocker Weihnachtsmarkt,wikidata
+Weihnachtsmarkt Warnemünde,28 Nov – 22 Dec 2025 (last season),54.17677,12.08428,Mecklenburg-Vorpommern,Rostock Städte,False,,,,,
+Rothenbuch Christmas Market,30 Nov 2025 (last season),49.96851,9.39828,Bayern,Aschaffenburg,False,,,,,
+Alt-Rothenburger Reiterlesmarkt (Rothenburg ob der Tauber Christmas Market),21 Nov – 23 Dec 2025 (last season),49.37707,10.17901,Bayern,Ansbach,True,≤300 m,16,rothenburger-reiterlesmarkt-rothenburg-ob-der-tauber,Rothenburger Reiterlesmarkt,wikidata
+Rottach Advent,29 Nov – 21 Dec 2025 (last season),47.69484,11.76815,Bayern,Miesbach,False,,,,,
+Rüdesheimer Weihnachtsmarkt der Nationen,20 Nov – 23 Dec 2025 (last season),49.9789,7.92321,Hessen,Rheingau-Taunus-Kreis,False,,,,,
+Europapark Winter Magic,29 Nov 2025 – 18 Jan 2026 (last season),48.26602,7.72201,Baden-Württemberg,Ortenaukreis,False,,,,,
+Christkindl-Markt Saarbrücken - St. Johanner Markt,17 Nov – 23 Dec 2025 (last season),49.23264,6.99622,Saarland,Saarbrücken Städte,False,,,,,
+Alt-Saarbrücker Weihnachtsmarkt,Dates to be announced,49.22538,6.96417,Saarland,Saarbrücken Städte,False,,,,,
+Advent market in Schleifrashof in Salmünster,6 Dec 2025 (last season),50.27508,9.36752,Hessen,Main-Kinzig-Kreis,False,,,,,
+Weihnachtsmarkt Bad Soden-Salmünster,Dates to be announced,50.28752,9.35676,Hessen,Main-Kinzig-Kreis,False,,,,,
+Schiltach Christmas Market,Dates to be announced,48.29016,8.3437,Baden-Württemberg,Rottweil,False,,,,,
+Schloß Holter Weihnachtsmarkt,Dates to be announced,51.90179,8.615,Nordrhein-Westfalen,Gütersloh,False,,,,,
+Schwäbisch Hall Weihnachtszauber,27 Nov – 22 Dec 2025 (last season),49.11247,9.73723,Baden-Württemberg,Schwäbisch Hall,False,,,,,
+Adventsmarkt auf dem Muslenplatz,20 Nov – 30 Dec 2025 (last season),48.06383,8.53648,Baden-Württemberg,Schwarzwald-Baar-Kreis,False,,,,,
+Schwenningen Weihnachtsmarkt,20 Nov – 30 Dec 2025 (last season),48.06288,8.53499,Baden-Württemberg,Schwarzwald-Baar-Kreis,False,,,,,
+Weihnachtsmarkt am Münster Villingen,5 Dec – 14 Dec 2025 (last season),48.06031,8.45903,Baden-Württemberg,Schwarzwald-Baar-Kreis,False,,,,,
+Weihnachtlicher Kunsthandwerkermarkt,6 Dec 2025 (last season),48.05893,8.45669,Baden-Württemberg,Schwarzwald-Baar-Kreis,False,,,,,
+Schwerin Christmas Market (Schweriner Weihnachtsmarkt),24 Nov – 30 Dec 2025 (last season),53.62944,11.41253,Mecklenburg-Vorpommern,Schwerin Städte,False,,,,,
+Kurfürstlicher Weihnachtsmarkt,27 Nov – 7 Dec 2025 (last season),49.38414,8.57126,Baden-Württemberg,Rhein-Neckar-Kreis,False,,,,,
+Seiffener Weihnacht,28 Nov – 21 Dec 2025 (last season),50.64831,13.45126,Sachsen,Mittlerer Erzgebirgskreis,False,,,,,
+Seligenstädter Adventsmarkt,27 Nov – 15 Dec 2025 (last season),50.04406,8.97517,Hessen,Offenbach,False,,,,,
+Senftenberg Fairytale Christmas Market,Dates to be announced,51.51644,14.00671,Brandenburg,Oberspreewald-Lausitz,False,,,,,
+Senftenberger Weihnacht,Dates to be announced,51.51918,14.00462,Brandenburg,Oberspreewald-Lausitz,False,,,,,
+Siegburger Mittelalterlicher Markt (Siegburg Medieval Market),22 Nov – 22 Dec 2025 (last season),50.79688,7.20724,Nordrhein-Westfalen,Rhein-Sieg,False,,,,,
+Weihnachtsmarkt Siegen am Unteren Schloss,21 Nov – 23 Dec 2025 (last season),50.87372,8.02102,Nordrhein-Westfalen,Siegen-Wittgenstein,True,≤300 m,42,siegener-weihnachtsmarkt-siegen-wittgenstein,Siegener Weihnachtsmarkt,osm
+Soester Weihnachtsmarkt,24 Nov – 22 Dec 2025 (last season),51.57169,8.10761,Nordrhein-Westfalen,Soest,False,,,,,
+Speyerer Weihnachtsmarkt,24 Nov 2025 – 6 Jan 2026 (last season),49.31738,8.43783,Rheinland-Pfalz,Speyer Spires Städte,False,,,,,
+Spremberger Lichterfest (Spremberg Festival of Lights),Dates to be announced,51.57123,14.3793,Brandenburg,Spree-Neiße,False,,,,,
+Romantischer Weihnachtsmarkt St. Englmar,Dates to be announced,49.01111,12.78254,Bayern,Straubing-Bogen,False,,,,,
+Stade Christmas Market,24 Nov – 23 Dec 2025 (last season),53.59997,9.47476,Niedersachsen,Stade,False,,,,,
+Stralsunder Weihnachtsmarkt,25 Nov – 31 Dec 2025 (last season),54.31577,13.09063,Mecklenburg-Vorpommern,Stralsund Städte,False,,,,,
+Stuttgarter Weihnachtsmarkt,26 Nov – 23 Dec 2025 (last season),48.77636,9.181,Baden-Württemberg,Stuttgart Städte,True,≤300 m,205,stuttgarter-weihnachtsmarkt-stuttgart,Stuttgarter Weihnachtsmarkt,municipal_web
+Weihnachtsmarkt Tauberbischofsheim,5 Dec – 14 Dec 2025 (last season),49.62151,9.66156,Baden-Württemberg,Main-Tauber,True,≤300 m,28,tauberbischofsheimer-weihnachtsmarkt-tauberbischofsheim,Tauberbischofsheimer Weihnachtsmarkt,wikidata
+Tegernsee Christmas Castle Market,29 Nov – 21 Dec 2025 (last season),47.71315,11.75802,Bayern,Miesbach,False,,,,,
+Medieval Weihnachtsmarkt Burg Lichtenberg,Dates to be announced,49.55612,7.35219,Rheinland-Pfalz,Kusel,False,,,,,
+Seemer Christmas Market,29 Nov – 30 Nov 2025 (last season),47.9025,8.1531,Baden-Württemberg,Breisgau-Hochschwarzwald,False,,,,,
+Todtnauer Weihnachtsmarkt,29 Nov 2025 (last season),47.82897,7.94404,Baden-Württemberg,Lörrach,False,,,,,
+Mosel-Wein-Nachts-Markt #2,21 Nov 2025 – 3 Jan 2026 (last season),49.9511,7.11543,Rheinland-Pfalz,Bernkastel-Wittlich,False,,,,,
+Mosel-Wein-Nachts-Markt Traben-Trarbach,21 Nov 2025 – 3 Jan 2026 (last season),49.95137,7.11685,Rheinland-Pfalz,Bernkastel-Wittlich,False,,,,,
+Triberger Weihnachtszauber,Dates to be announced,48.12608,8.2273,Baden-Württemberg,Schwarzwald-Baar-Kreis,False,,,,,
+Trierer Weihnachtsmarkt,Dates to be announced,49.7566,6.64169,Rheinland-Pfalz,Trier Städte,True,≤300 m,42,trierer-weihnachtsmarkt-trier,Trierer Weihnachtsmarkt,wikidata
+Tübinger Weihnachtsmarkt,12 Dec – 14 Dec 2025 (last season),48.52028,9.05353,Baden-Württemberg,Tübingen,False,,,,,
+Weihnachtsmarkt Überlingen,11 Dec – 21 Dec 2025 (last season),47.76623,9.1605,?,?,False,,,,,
+Ulmer Weihnachtsmarkt,24 Nov – 22 Dec 2025 (last season),48.39764,9.99155,Baden-Württemberg,Ulm Städte,True,≤300 m,94,ulmer-weihnachtsmarkt-ulm,Ulmer Weihnachtsmarkt,wikidata
+Waldweihnachtsmarkt auf dem Landgut Krumme,28 Nov – 21 Dec 2025 (last season),51.93336,6.96176,Nordrhein-Westfalen,Borken,False,,,,,
+Adventsmarkt Schwenningen,20 Nov – 30 Dec 2025 (last season),48.06574,8.53596,Baden-Württemberg,Schwarzwald-Baar-Kreis,False,,,,,
+Waldbreitbacher Christkindchenmarkt,6 Dec – 14 Dec 2025 (last season),50.55027,7.41746,Rheinland-Pfalz,Neuwied,False,,,,,
+Weihnachtsmarkt Waldshut,22 Nov – 22 Dec 2025 (last season),47.62264,8.21351,?,?,False,,,,,
+Weimarer Weihnachtsmarkt,25 Nov 2025 – 4 Jan 2026 (last season),50.97932,11.32975,Thüringen,Weimar Städte,False,,,,,
+Wernigeröder Weihnachtsmarkt,21 Nov – 22 Dec 2025 (last season),51.83346,10.78447,Sachsen-Anhalt,Wernigerode,False,,,,,
+Wetzlarer Weihnachtsflair,27 Nov – 28 Dec 2025 (last season),50.5556,8.50194,Hessen,Lahn-Dill-Kreis,False,,,,,
+Wiesbaden Sternschnuppenmarkt (Shooting Star Market),25 Nov – 23 Dec 2025 (last season),50.08266,8.2426,Hessen,Wiesbaden Städte,True,≤300 m,117,wiesbadener-sternschnuppenmarkt-wiesbaden,Wiesbadener Sternschnuppenmarkt,wikidata
+Kinder - Sternschnuppenmarkt,Dates to be announced,50.07836,8.23976,Hessen,Wiesbaden Städte,True,name,415,wiesbadener-sternschnuppenmarkt-wiesbaden,Wiesbadener Sternschnuppenmarkt,wikidata
+Wismarer Weihnachtsmarkt,24 Nov – 22 Dec 2025 (last season),53.89136,11.46615,Mecklenburg-Vorpommern,Wismar Städte,False,,,,,
+Wittenberger Weihnachtsmarkt,24 Nov – 29 Dec 2025 (last season),51.86638,12.64361,Sachsen-Anhalt,Wittenberg,False,,,,,
+Wolfsburger Weihnachtsmarkt,24 Nov – 29 Dec 2025 (last season),52.42222,10.78719,Niedersachsen,Wolfsburg Städte,False,,,,,
+Weihnachtsmarkt Worms,20 Nov – 23 Dec 2025 (last season),49.62903,8.37031,Rheinland-Pfalz,Worms Städte,False,,,,,
+Würzburger Weihnachtsmarkt - Eichhornstraße,28 Nov – 23 Dec 2025 (last season),49.79547,9.93343,Bayern,Würzburg Städte,False,,,,,
+Würzburger Weihnachtsmarkt - Oberer Markt,28 Nov – 23 Dec 2025 (last season),49.79478,9.93028,Bayern,Würzburg Städte,False,,,,,
+Würzburger Weihnachtsmarkt - Unterer Markt,28 Nov – 23 Dec 2025 (last season),49.79463,9.92931,Bayern,Würzburg Städte,False,,,,,
+Romantischer Weihnachtsmarkt Gut Wolfgangshof,28 Nov – 23 Dec 2025 (last season),49.40724,10.92467,Bayern,Fürth,False,,,,,
+Weihnachtsmarkt Zweibrücken,5 Dec – 14 Dec 2025 (last season),49.24505,7.3634,Rheinland-Pfalz,Zweibrücken Städte,False,,,,,
+Weihnachtsmarkt Zwickau,24 Nov – 22 Dec 2025 (last season),50.71773,12.49713,Sachsen,Zwickau Städte,False,,,,,
+Zwickauer Weihnachtsmarkt Domgarten,Dates to be announced,50.71753,12.49512,Sachsen,Zwickau Städte,False,,,,,

@@ -1,0 +1,18 @@
+# DHIS2 Kreise (level 3) with their boundaries, fetched from the local de-xmas DHIS2 through the
+# `local-dhis2` connection in geoservice.yaml. Feature id = org unit UID, so aggregated values go
+# straight back to DHIS2 as orgUnit. Fetch: POST /features/dhis2_kreise/refresh
+- id: dhis2_kreise
+  name: Kreise (DHIS2 level 3)
+  description: >-
+    The 434 Kreise of the de-xmas DHIS2 hierarchy (Deutschland → Bundesland → Kreis → Weihnachtsmarkt),
+    fetched with their boundaries. Each feature's id is the organisation unit UID.
+  providers:
+    - name: de-xmas DHIS2 (local)
+      url: https://dhis2-127-0-0-1.nip.io
+      roles: [producer, host]
+  source_url: https://dhis2-127-0-0-1.nip.io/api/organisationUnits?level=3
+  id_property: id
+  provider: dhis2
+  params:
+    connection: local-dhis2
+    level: 3
