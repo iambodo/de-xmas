@@ -333,3 +333,16 @@ Dedupe now prefers current-season sources: 2026 open data > city website > stale
   (renamed by name, legend set saved whole; ranges/colours unchanged). Verified for 13, 14 and 20 Dec: analytics
   categories equal the raw-data calculation for all 391 markets (0 mismatches); e.g. 13 Dec: 23 snowy & walkable,
   93 walkable without snow, 275 walkability < 85.
+
+## GitHub repo (2026-12-10)
+
+- User: make a GitHub repo with procedures for a reproducible example — **public**, commit outputs but not raw downloads.
+- Added for reproducibility: `README.md` (procedure + versions + licences), `scripts/fetch_sources.sh` (all downloads
+  that were done ad hoc), `scripts/parse_aggregators.py` (bcme/becm parsing; verified identical to the JSON in use),
+  `scripts/dhis2_metadata.py` + `dhis2/metadata.json` (data sets, elements, indicator, legend, map; validate-only
+  re-import OK, no user/sharing refs), `deploy/ogs/` (geoservice.yaml, compose.local.yml with `DEXMAS_DIR`, env.example,
+  pipeline spec), `scripts/setup_ogs.sh`, `scripts/create_dhis2_token.py`, `.env.example`, pinned `requirements.txt`,
+  MIT `LICENSE` for code. Not committed: `.env`, `.venv`, `data/raw/*` except curated `cityweb.json` and
+  `aggregator/*.json`, `data/geojson/` (DIVA-GIS/GADM-derived), per-run `forecast_datavalues.json`.
+- Local commit `a87f900` (44 files, secret scan clean). `gh` 2.106.1 installed to `~/.local/bin` (checksum verified);
+  waiting for the user to run `gh auth login` before `gh repo create de-xmas --public --source . --push`.
