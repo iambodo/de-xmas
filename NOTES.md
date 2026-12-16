@@ -346,3 +346,22 @@ Dedupe now prefers current-season sources: 2026 open data > city website > stale
   `aggregator/*.json`, `data/geojson/` (DIVA-GIS/GADM-derived), per-run `forecast_datavalues.json`.
 - Local commit `a87f900` (44 files, secret scan clean). `gh` 2.106.1 installed to `~/.local/bin` (checksum verified);
   waiting for the user to run `gh auth login` before `gh repo create de-xmas --public --source . --push`.
+
+## Public static map on GitHub Pages (2026-12-16)
+
+- User: share publicly for free, as easy as shinyapps.io, "as close to the DHIS2 map as possible".
+- `site/index.html`: MapLibre GL page mimicking DHIS2 Maps (header, app bar, layer cards with legend/visibility/
+  opacity/"Show data table"/"Zoom to layer", basemap card, map-name box, period timeline with play, DHIS2-style popups:
+  Parent unit / Level / Period / value). Layers and styling from `dhis2/metadata.json`: Kreis colour scale
+  #636363→#f0f0f0 (3 classes, equal counts, opacity 0.9), market bubbles with legend set "Xmas market" (radius 3–7,
+  opacity 0.73). Deviation: Kreis classes are equal counts over snowy Kreis-days only, with 0 cm left uncoloured —
+  over all values the breaks collapse to one class because most Kreis-days are 0. Date is kept in the URL hash.
+- `scripts/build_site.py` → `site/data/forecast.json` (~220 KB): Open-Meteo snowfall on the OGS plugin's 0.25° grid
+  (858 cells over Germany, 6 requests), market = its cell, Kreis = area-weighted mean (shapely), class = DHIS2
+  indicator. Consistency like DHIS2: 0 Kreis-days where a market has snow and its Kreis none.
+- Basemap: CARTO light tiles now answer "API KEY REQUIRED" → OpenFreeMap Positron (free, no key). Kreis boundaries are
+  loaded by the browser from deutschlandGeoJSON (3_mittel; same ID_3 as 2_hoch, checked) — not redistributed.
+- `.github/workflows/pages.yml`: daily 05:30 UTC + on push; builds and deploys `site/` with actions/deploy-pages.
+- Checked with headless Chromium (Playwright, cached build 1228 + libasound extracted to the scratchpad): loads without
+  errors; layers, legends, timeline, Kreis popup, sorted data table and phone width OK. Run 2026-12-16: forecast
+  16–29 Dec, no snowy walkable market until 26 Dec, 71 on 27 Dec.

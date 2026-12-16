@@ -41,6 +41,12 @@ flowchart LR
 | Walkability | 0–100 score of the 55 m street cell at each market | [Walkably](https://doi.org/10.5281/zenodo.24889047) (ODbL), read from a 16.6 GB PMTiles file by HTTP range requests |
 | Map | "Germany Xmas Markets": Kreis snowfall + "Snowy walkable market" indicator per market, daily timeline | `dhis2/metadata.json` |
 
+**Live map (no login):** https://iambodo.github.io/de-xmas/ — a static rendering of the DHIS2 Maps view
+(layer cards, legends, daily timeline, popups, data table), rebuilt every morning by GitHub Actions
+(`.github/workflows/pages.yml` → `scripts/build_site.py`). It recomputes the forecast with the same method as the
+DHIS2 / Open Geo Service setup (Open-Meteo 0.25° grid, market = its grid cell, Kreis = area-weighted mean), so it
+needs no server. Preview locally: `.venv/bin/python -I scripts/build_site.py && python3 -m http.server -d site`.
+
 `NOTES.md` is the full run log (every decision, count, gap and bug found along the way). `CLAUDE.md` holds the
 original step-by-step instructions as they evolved.
 
@@ -157,6 +163,8 @@ Green = walkability ≥ 85 and ≥ 1 cm snowfall that day; blue = walkable, less
 ```
 scripts/            all steps (see above); queries/ holds the Overpass and Wikidata queries
 ogs-plugins/        Open Geo Service plugins: rasters/openmeteo_forecast.* (forecast), vectors/dhis2_kreise.yaml
+site/               static map for GitHub Pages (index.html; data/ is built, not committed)
+.github/workflows/  pages.yml: daily forecast rebuild + Pages deploy
 deploy/ogs/         geoservice.yaml, compose.local.yml, env.example, pipeline spec
 dhis2/metadata.json data sets, data elements, indicator, legend set, map (exported with scripts/dhis2_metadata.py)
 data/               outputs: markets, sources, walkability, cross-checks; raw/ = downloads (git-ignored) + curated JSON

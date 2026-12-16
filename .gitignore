@@ -15,3 +15,5 @@ data/raw/cityweb/*
 # boundaries (DIVA-GIS/GADM-derived, not redistributed) and per-run outputs
 data/geojson/
 data/forecast_datavalues.json
+# static map data: built by scripts/build_site.py (locally or by .github/workflows/pages.yml)
+site/data/

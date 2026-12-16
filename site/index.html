@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germany Xmas Markets · walkability & snow</title>
+<meta name="description" content="Which German Christmas markets are highly walkable and will get snow in the next 14 days? A static rendering of a DHIS2 Maps view, refreshed daily.">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+  :root { --hdr:#2c6693; --line:#d5dde5; --panel:#f3f5f7; --txt:#212934; --muted:#4a5768; --sel:#147cd7; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; font-family: Roboto, "Helvetica Neue", Arial, sans-serif; color:var(--txt); font-size:14px; }
+  #hdr { height:48px; background:var(--hdr); color:#fff; display:flex; align-items:center; padding:0 12px; gap:12px; }
+  #hdr .app { font-weight:500; font-size:15px; }
+  #hdr .sub { opacity:.85; font-size:13px; }
+  #hdr .sp { flex:1; }
+  #hdr a { color:#fff; font-size:13px; }
+  #bar { height:40px; border-bottom:1px solid var(--line); display:flex; align-items:center; padding:0 6px; gap:2px; background:#fff; }
+  .btn { background:none; border:0; padding:7px 12px; font:inherit; color:var(--txt); border-radius:3px; cursor:pointer; display:flex; align-items:center; gap:6px; }
+  .btn:hover { background:#eef1f5; }
+  .btn[disabled] { color:#a0adba; cursor:default; background:none; }
+  #main { position:absolute; top:88px; bottom:0; left:0; right:0; display:flex; }
+  #panel { width:300px; background:var(--panel); border-right:1px solid var(--line); overflow-y:auto; padding:8px; flex:none; }
+  #mapwrap { position:relative; flex:1; display:flex; flex-direction:column; }
+  #map { flex:1; }
+  .card { background:#fff; border-radius:4px; box-shadow:0 1px 2px rgba(0,0,0,.18); margin-bottom:8px; }
+  .card .head { display:flex; align-items:flex-start; padding:10px 8px 8px 12px; cursor:pointer; }
+  .card .head .t { font-weight:500; font-size:14px; line-height:18px; }
+  .card .head .s { color:var(--muted); font-size:12px; margin-top:2px; }
+  .card .head .chev { margin-left:auto; color:var(--muted); transition:transform .15s; }
+  .card.closed .chev { transform:rotate(-90deg); }
+  .card.closed .body, .card.closed .foot { display:none; }
+  .body { padding:0 12px 8px; font-size:12px; }
+  .lg-title { font-weight:500; margin:4px 0 2px; }
+  .lg-period { color:var(--muted); margin-bottom:6px; }
+  .lg-row { display:flex; align-items:center; gap:8px; margin:3px 0; }
+  .sw { width:22px; height:14px; border:1px solid rgba(0,0,0,.15); flex:none; }
+  .sw.dot { width:14px; height:14px; border-radius:50%; margin:0 4px; }
+  .lg-src { color:var(--muted); margin-top:8px; }
+  .foot { display:flex; align-items:center; gap:8px; border-top:1px solid #eceff3; padding:4px 6px 4px 4px; }
+  .ico { background:none; border:0; padding:5px; border-radius:50%; cursor:pointer; color:var(--muted); display:flex; }
+  .ico:hover { background:#eef1f5; }
+  .foot input[type=range] { flex:1; accent-color:var(--sel); }
+  .menu { position:relative; }
+  .menu .pop { display:none; position:absolute; right:0; top:30px; background:#fff; box-shadow:0 2px 8px rgba(0,0,0,.25); border-radius:3px; z-index:5; min-width:170px; }
+  .menu.open .pop { display:block; }
+  .menu .pop button { display:block; width:100%; text-align:left; background:none; border:0; padding:9px 14px; font:inherit; cursor:pointer; }
+  .menu .pop button:hover { background:#eef1f5; }
+  .basemap .body { display:flex; gap:8px; align-items:center; padding-bottom:10px; }
+  .basemap .thumb { width:56px; height:42px; border:2px solid var(--sel); border-radius:3px; background:linear-gradient(135deg,#f2f3f0 0 45%,#dfe5ea 45% 55%,#f2f3f0 55%); }
+  #title { position:absolute; top:10px; left:50%; transform:translateX(-50%); background:#fff; padding:6px 14px; border-radius:3px; box-shadow:0 1px 3px rgba(0,0,0,.25); font-size:15px; z-index:2; white-space:nowrap; }
+  #timeline { position:absolute; left:10px; right:60px; bottom:28px; background:#fff; border-radius:3px; box-shadow:0 1px 3px rgba(0,0,0,.25); display:flex; align-items:stretch; height:44px; z-index:2; }
+  #play { width:44px; border:0; background:none; cursor:pointer; color:var(--muted); border-right:1px solid #eceff3; }
+  #periods { flex:1; display:flex; }
+  .pe { flex:1; border:0; border-right:1px solid #eceff3; background:#fff; cursor:pointer; font:inherit; font-size:11px; color:var(--muted); line-height:13px; padding:4px 0; }
+  .pe:hover { background:#f2f6fa; }
+  .pe.on { background:var(--sel); color:#fff; }
+  .pe b { display:block; font-size:13px; font-weight:500; }
+  #table { height:0; overflow:hidden; background:#fff; border-top:1px solid var(--line); transition:height .2s; }
+  #table.open { height:260px; overflow:auto; }
+  #mapwrap.tbl #timeline { bottom:288px; }
+  #table table { border-collapse:collapse; width:100%; font-size:12px; }
+  #table th { position:sticky; top:0; background:#f3f5f7; text-align:left; padding:6px 8px; cursor:pointer; white-space:nowrap; border-bottom:1px solid var(--line); }
+  #table td { padding:4px 8px; border-bottom:1px solid #f0f2f5; }
+  #table tr:hover td { background:#f2f6fa; cursor:pointer; }
+  #table .tbar { display:flex; align-items:center; padding:4px 8px; position:sticky; top:0; background:#fff; z-index:1; }
+  .maplibregl-popup-content { padding:10px 14px; font-size:12px; line-height:18px; border-radius:3px; }
+  .maplibregl-popup-content .pn { font-weight:500; font-size:14px; margin-bottom:4px; }
+  .maplibregl-popup-content td { padding:0 10px 0 0; vertical-align:top; }
+  .maplibregl-popup-content td:first-child { color:var(--muted); }
+  #about { position:fixed; inset:0; background:rgba(33,41,52,.5); display:none; align-items:center; justify-content:center; z-index:10; }
+  #about.open { display:flex; }
+  #about .box { background:#fff; max-width:620px; max-height:85vh; overflow:auto; padding:20px 24px; border-radius:4px; line-height:1.5; }
+  #about h2 { margin:0 0 10px; font-size:18px; font-weight:500; }
+  #about h3 { font-size:14px; margin:14px 0 4px; }
+  #about p, #about li { font-size:13px; }
+  @media (max-width: 760px) { .btn { white-space:nowrap; padding:7px 8px; } .btn[disabled] { display:none; } #title { font-size:13px; } #panel { position:absolute; z-index:3; height:100%; transform:translateX(-100%); transition:transform .2s; } #panel.show { transform:none; } #hdr .sub { display:none; } #timeline { left:6px; right:6px; } .pe { font-size:9px; } }
+</style>
+</head>
+<body>
+<div id="hdr">
+  <span class="app">Maps</span><span class="sub">German Christmas markets × snow forecast × walkability</span>
+  <span class="sp"></span>
+  <a href="https://github.com/iambodo/de-xmas" target="_blank" rel="noopener">GitHub</a>
+</div>
+<div id="bar">
+  <button class="btn" id="togglePanel" title="Layers"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 8l10 5 10-5zm-7.6 8.3L2 12.5l10 5 10-5-2.4-1.2L12 15.1zm0 4.5L2 17l10 5 10-5-2.4-1.2-7.6 3.8z"/></svg> Layers</button>
+  <button class="btn" disabled title="Static snapshot: layers are fixed"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg> Add layer</button>
+  <button class="btn" id="dl"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M11 4h2v9l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM5 18h14v2H5z"/></svg> Download data</button>
+  <button class="btn" id="aboutBtn"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2zm0-8h-2V7h2z"/></svg> About</button>
+</div>
+<div id="main">
+  <div id="panel">
+    <div class="card" id="card-mk">
+      <div class="head"><div><div class="t">Snowy walkable market</div><div class="s pe-label"></div></div><span class="chev">▾</span></div>
+      <div class="body" id="lg-mk"></div>
+      <div class="foot">
+        <button class="ico vis" title="Toggle visibility"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5C6.5 5 2.7 9.4 1.5 12c1.2 2.6 5 7 10.5 7s9.3-4.4 10.5-7C21.3 9.4 17.5 5 12 5zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg></button>
+        <input type="range" min="0" max="1" step="0.01" value="0.73" class="op" title="Opacity">
+        <div class="menu"><button class="ico more" title="More"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></button><div class="pop"><button data-act="table">Show data table</button><button data-act="fit">Zoom to layer</button></div></div>
+      </div>
+    </div>
+    <div class="card" id="card-kr">
+      <div class="head"><div><div class="t">XM Schneefall Kreis (cm)</div><div class="s pe-label"></div></div><span class="chev">▾</span></div>
+      <div class="body" id="lg-kr"></div>
+      <div class="foot">
+        <button class="ico vis" title="Toggle visibility"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5C6.5 5 2.7 9.4 1.5 12c1.2 2.6 5 7 10.5 7s9.3-4.4 10.5-7C21.3 9.4 17.5 5 12 5zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg></button>
+        <input type="range" min="0" max="1" step="0.01" value="0.9" class="op" title="Opacity">
+        <div class="menu"><button class="ico more" title="More"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></button><div class="pop"><button data-act="table">Show data table</button><button data-act="fit">Zoom to layer</button></div></div>
+      </div>
+    </div>
+    <div class="card basemap">
+      <div class="head"><div><div class="t">OSM Light</div><div class="s">Basemap</div></div></div>
+      <div class="body"><div class="thumb"></div><span>OpenFreeMap Positron · © OpenMapTiles · © OpenStreetMap contributors</span></div>
+    </div>
+  </div>
+  <div id="mapwrap">
+    <div id="map"></div>
+    <div id="title">Germany Xmas Markets</div>
+    <div id="timeline"><button id="play" title="Play">▶</button><div id="periods"></div></div>
+    <div id="table"></div>
+  </div>
+</div>
+<div id="about"><div class="box">
+  <h2>Germany Xmas Markets</h2>
+  <p><b>Which German Christmas markets are highly walkable and will get snow in the next 14 days?</b>
+  This page renders a <a href="https://dhis2.org" target="_blank" rel="noopener">DHIS2</a> Maps view as a static site.
+  The analysis runs in DHIS2 and <a href="https://github.com/dhis2/open-climate-service" target="_blank" rel="noopener">Open Geo Service</a>;
+  this copy recomputes the forecast with the same method every day, so it needs no server.</p>
+  <h3>Layers</h3>
+  <ul>
+    <li><b>Snowy walkable market</b> (bubbles): green = walkability ≥ 85 and ≥ 1 cm snowfall that day; blue = walkability ≥ 85, less snow; red = walkability &lt; 85.</li>
+    <li><b>XM Schneefall Kreis (cm)</b>: daily snowfall per Kreis, area-weighted mean of the forecast grid; 3 classes of equal counts over all snowy Kreis-days of the 14 days, plus “no snow” (DHIS2 would class the many 0 cm days into the same bins).</li>
+  </ul>
+  <h3>Data</h3>
+  <ul>
+    <li><span id="runinfo"></span></li>
+    <li>Forecast: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0), daily snowfall on a 0.25° (~25 km) grid; a market takes the value of its grid cell.</li>
+    <li>Walkability: <a href="https://doi.org/10.5281/zenodo.24889047" target="_blank" rel="noopener">Walkably</a> 2026.12 (ODbL, © Walkably, © OpenStreetMap contributors): score 0–100 of the 55 m street cell at the market.</li>
+    <li>Markets (391): municipal open data, official city websites, Wikidata, OpenStreetMap and two aggregator sites; see <a href="https://github.com/iambodo/de-xmas/blob/main/data/sources.csv" target="_blank" rel="noopener">sources.csv</a>. Coverage is partial: Germany has ~2,500+ markets.</li>
+    <li>Kreis boundaries: <a href="https://github.com/isellsoap/deutschlandGeoJSON" target="_blank" rel="noopener">deutschlandGeoJSON</a> (DIVA-GIS/GADM, pre-2008 Kreise), loaded from that repository.</li>
+    <li>Basemap: <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> Positron, © OpenMapTiles, © OpenStreetMap contributors.</li>
+  </ul>
+  <p>Not an official DHIS2 product. Forecasts change daily: check the run date above. Code and procedure:
+  <a href="https://github.com/iambodo/de-xmas" target="_blank" rel="noopener">github.com/iambodo/de-xmas</a>.</p>
+  <p><button class="btn" id="aboutClose" style="border:1px solid var(--line)">Close</button></p>
+</div></div>
+
+<script>
+const KREISE_URL = "https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/3_mittel.geo.json";
+const KR_COLORS = ["#636363", "#bdbdbd", "#f0f0f0"];          // DHIS2 map view colorScale, low → high
+const MK_LEGEND = [                                            // DHIS2 legend set "Xmas market"
+  { v: 2, name: "Snow, High walkability", start: 1.9, end: 2.0, color: "#4daf4a" },
+  { v: 1, name: "No snow, High walkability", start: 0.9, end: 1.9, color: "#377eb8" },
+  { v: 0, name: "Walkability < 85", start: 0.0, end: 0.9, color: "#e41a1c" },
+];
+const fmtDay = d => new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+let D, T = 0, breaks = [], kreisGeo, tableLayer = null, playing = null, sortKey = null, sortDir = 1;
+
+const map = new maplibregl.Map({
+  container: "map",
+  style: "https://tiles.openfreemap.org/styles/positron",
+  bounds: [[5.6, 47.2], [15.3, 55.1]], fitBoundsOptions: { padding: 30 },
+  attributionControl: { customAttribution: "Forecast: Open-Meteo (CC BY 4.0) · Walkability: Walkably (ODbL) · Kreise: deutschlandGeoJSON" },
+});
+map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+map.addControl(new maplibregl.FullscreenControl(), "top-right");
+map.addControl(new maplibregl.ScaleControl(), "bottom-right");
+
+function equalCounts(values, n) {                    // DHIS2 "equal counts" classification
+  const v = values.filter(x => x != null).sort((a, b) => a - b);
+  const b = [];
+  for (let i = 0; i < n; i++) b.push(v[Math.floor(i * v.length / n)]);
+  b.push(v[v.length - 1]);
+  return b.filter((x, i) => i === 0 || x > b[i - 1] || i === b.length - 1 && x >= b[i - 1]);
+}
+function krClass(v) {                                // -1 no data · -2 no snow (0 cm) · 0.. equal-count classes
+  if (v == null) return -1;
+  if (v <= 0) return -2;
+  for (let i = 0; i < breaks.length - 1; i++) if (v < breaks[i + 1] || i === breaks.length - 2) return i;
+  return breaks.length - 2;
+}
+const NO_SNOW = "rgba(0,0,0,0)";   // transparent: in the DHIS2 colour scale white is the MOST snow
+function krColor(i) { return i === -1 ? "#cccccc" : i === -2 ? NO_SNOW : KR_COLORS[Math.round(i * (KR_COLORS.length - 1) / Math.max(1, breaks.length - 2))]; }
+
+function marketFC() {
+  return { type: "FeatureCollection", features: D.markets.map((m, i) => ({ type: "Feature", id: i,
+    geometry: { type: "Point", coordinates: [m.lon, m.lat] },
+    properties: { i, cls: m.cls[T] ?? -1, color: (MK_LEGEND.find(l => l.v === m.cls[T]) || { color: "#ccc" }).color } })) };
+}
+function render() {
+  const day = D.dates[T];
+  history.replaceState(null, "", "#" + day);
+  document.querySelectorAll(".pe-label").forEach(e => e.textContent = fmtDay(day));
+  document.querySelectorAll(".pe").forEach((e, i) => e.classList.toggle("on", i === T));
+  map.getSource("markets").setData(marketFC());
+  if (map.getLayer("kreise")) {
+    const expr = ["match", ["get", "code"]];
+    for (const [code, k] of Object.entries(D.kreise)) expr.push(code, krColor(krClass(k.v[T])));
+    expr.push("#cccccc");
+    map.setPaintProperty("kreise", "fill-color", expr);
+  }
+  legends();
+  if (tableLayer) table();
+}
+function legends() {
+  const counts = [0, 0, 0];
+  D.markets.forEach(m => { if (m.cls[T] != null) counts[m.cls[T]]++; });
+  document.getElementById("lg-mk").innerHTML =
+    `<div class="lg-title">Snowy walkable market</div><div class="lg-period">${fmtDay(D.dates[T])}</div>` +
+    MK_LEGEND.map(l => `<div class="lg-row"><span class="sw dot" style="background:${l.color}"></span>${esc(l.name)} ${l.start} - ${l.end} (${counts[l.v]})</div>`).join("") +
+    `<div class="lg-src">Walkability (Walkably) ≥ 85 and snowfall ≥ 1 cm</div>`;
+  const kc = new Array(Math.max(0, breaks.length - 1)).fill(0); let k0 = 0;
+  Object.values(D.kreise).forEach(k => { const c = krClass(k.v[T]); if (c >= 0) kc[c]++; else if (c === -2) k0++; });
+  document.getElementById("lg-kr").innerHTML =
+    `<div class="lg-title">XM Schneefall Kreis (cm)</div><div class="lg-period">${fmtDay(D.dates[T])}</div>` +
+    kc.map((n, i) => `<div class="lg-row"><span class="sw" style="background:${krColor(i)}"></span>${breaks[i].toFixed(2)} - ${breaks[i + 1].toFixed(2)} (${n})</div>`).join("") +
+    `<div class="lg-row"><span class="sw" style="background:repeating-linear-gradient(45deg,#fff 0 3px,#e3e7eb 3px 6px)"></span>No snow (0, not coloured) (${k0})</div>` +
+    `<div class="lg-src">Open-Meteo, area-weighted mean per Kreis · classes: equal counts of the snowy Kreis-days over all 14 days</div>`;
+}
+
+function marketPopup(m) {
+  const cls = MK_LEGEND.find(l => l.v === m.cls[T]);
+  const dates = m.sd ? `${fmtDay(m.sd)}${m.ed ? " – " + fmtDay(m.ed) : ""}` : "not published";
+  return `<div class="pn">${esc(m.n)}</div><table>
+    <tr><td>Parent unit</td><td>${esc(m.k)}</td></tr>
+    <tr><td>Level</td><td>Weihnachtsmarkt</td></tr>
+    <tr><td>Period</td><td>${fmtDay(D.dates[T])}</td></tr>
+    <tr><td>Snowy walkable market</td><td><b>${m.cls[T] ?? "–"}</b>${cls ? " · " + esc(cls.name) : ""}</td></tr>
+    <tr><td>Walkability</td><td>${m.w ?? "–"}</td></tr>
+    <tr><td>Snowfall</td><td>${m.snow[T] ?? "–"} cm</td></tr>
+    <tr><td>14-day snowfall</td><td>${m.snow.reduce((a, b) => a + (b || 0), 0).toFixed(1)} cm, ${m.snow.filter(x => x >= 0.1).length} snow days</td></tr>
+    <tr><td>Market dates</td><td>${esc(dates)}</td></tr>
+    <tr><td>Source</td><td>${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.src)}</a>` : esc(m.src)}</td></tr></table>`;
+}
+function kreisPopup(code) {
+  const k = D.kreise[code];
+  return `<div class="pn">${esc(k.n)}</div><table>
+    <tr><td>Parent unit</td><td>${esc(k.bl)}</td></tr><tr><td>Level</td><td>Kreis</td></tr>
+    <tr><td>Period</td><td>${fmtDay(D.dates[T])}</td></tr>
+    <tr><td>XM Schneefall Kreis (cm)</td><td><b>${k.v[T] ?? "–"}</b></td></tr>
+    <tr><td>14-day total</td><td>${k.v.reduce((a, b) => a + (b || 0), 0).toFixed(1)} cm</td></tr></table>`;
+}
+
+function table() {
+  const el = document.getElementById("table");
+  let rows, cols;
+  if (tableLayer === "mk") {
+    cols = [["n", "Name"], ["k", "Parent unit"], ["v", "Value"], ["lg", "Legend"], ["w", "Walkability"], ["s", "Snowfall (cm)"], ["s14", "14-day snowfall (cm)"]];
+    rows = D.markets.map((m, i) => ({ i, n: m.n, k: m.k, v: m.cls[T], lg: (MK_LEGEND.find(l => l.v === m.cls[T]) || {}).name || "", w: m.w, s: m.snow[T], s14: +m.snow.reduce((a, b) => a + (b || 0), 0).toFixed(1) }));
+  } else {
+    cols = [["n", "Name"], ["bl", "Parent unit"], ["v", "Value"], ["s14", "14-day total (cm)"]];
+    rows = Object.entries(D.kreise).map(([code, k]) => ({ code, n: k.n, bl: k.bl, v: k.v[T], s14: +k.v.reduce((a, b) => a + (b || 0), 0).toFixed(1) }));
+  }
+  if (sortKey) rows.sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : a[sortKey] < b[sortKey] ? -1 : 0) * sortDir);
+  el.innerHTML = `<div class="tbar"><b>${tableLayer === "mk" ? "Snowy walkable market" : "XM Schneefall Kreis (cm)"}</b>&nbsp;· ${fmtDay(D.dates[T])} · ${rows.length} rows<span style="flex:1"></span><button class="ico" id="tclose" title="Close">✕</button></div>
+    <table><tr>${cols.map(([k, l]) => `<th data-k="${k}">${l}${sortKey === k ? (sortDir > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr>
+    ${rows.map(r => `<tr data-i="${r.i ?? ""}" data-code="${r.code ?? ""}">${cols.map(([k]) => `<td>${esc(r[k] ?? "–")}</td>`).join("")}</tr>`).join("")}</table>`;
+  el.querySelectorAll("th").forEach(th => th.onclick = () => { sortDir = sortKey === th.dataset.k ? -sortDir : 1; sortKey = th.dataset.k; table(); });
+  el.querySelector("#tclose").onclick = () => { tableLayer = null; el.classList.remove("open"); document.getElementById("mapwrap").classList.remove("tbl"); setTimeout(() => map.resize(), 250); };
+  el.querySelectorAll("tr[data-i]").forEach(tr => tr.onclick = () => {
+    if (tr.dataset.i) { const m = D.markets[+tr.dataset.i]; map.flyTo({ center: [m.lon, m.lat], zoom: 12 });
+      new maplibregl.Popup().setLngLat([m.lon, m.lat]).setHTML(marketPopup(m)).addTo(map); }
+    else if (tr.dataset.code && kreisGeo) { const f = kreisGeo.features.find(f => f.properties.code === tr.dataset.code);
+      if (f) { const bb = bbox(f.geometry); map.fitBounds(bb, { padding: 60 }); new maplibregl.Popup().setLngLat([(bb[0][0] + bb[1][0]) / 2, (bb[0][1] + bb[1][1]) / 2]).setHTML(kreisPopup(tr.dataset.code)).addTo(map); } }
+  });
+}
+function bbox(g) {
+  let x0 = 180, y0 = 90, x1 = -180, y1 = -90;
+  JSON.stringify(g.coordinates).replace(/\[(-?[\d.]+),(-?[\d.]+)\]/g, (_, x, y) => { x = +x; y = +y; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
+  return [[x0, y0], [x1, y1]];
+}
+
+function wireCard(id, layers, kind) {
+  const card = document.getElementById(id);
+  card.querySelector(".head").onclick = () => card.classList.toggle("closed");
+  const vis = card.querySelector(".vis");
+  vis.onclick = () => { const on = vis.style.opacity !== "0.4"; vis.style.opacity = on ? "0.4" : "1";
+    layers.forEach(l => map.getLayer(l) && map.setLayoutProperty(l, "visibility", on ? "none" : "visible")); };
+  card.querySelector(".op").oninput = e => {
+    const o = +e.target.value;
+    if (kind === "mk") { map.setPaintProperty("markets", "circle-opacity", o); map.setPaintProperty("markets", "circle-stroke-opacity", o); }
+    else { map.setPaintProperty("kreise", "fill-opacity", o); map.setPaintProperty("kreise-line", "line-opacity", o * 0.5); }
+  };
+  const menu = card.querySelector(".menu");
+  menu.querySelector(".more").onclick = e => { e.stopPropagation(); menu.classList.toggle("open"); };
+  menu.querySelectorAll(".pop button").forEach(b => b.onclick = () => {
+    menu.classList.remove("open");
+    if (b.dataset.act === "table") { tableLayer = kind; sortKey = null; document.getElementById("table").classList.add("open"); document.getElementById("mapwrap").classList.add("tbl"); table(); setTimeout(() => map.resize(), 250); }
+    else map.fitBounds(kind === "mk" ? [[5.8, 47.3], [15.1, 55.0]] : [[5.6, 47.2], [15.3, 55.1]], { padding: 30 });
+  });
+}
+document.addEventListener("click", () => document.querySelectorAll(".menu.open").forEach(m => m.classList.remove("open")));
+
+function download() {
+  const head = ["date", "market", "city", "kreis", "bundesland", "walkability", "snowfall_cm", "snowy_walkable_market", "lat", "lon"];
+  const lines = [head.join(",")];
+  D.markets.forEach(m => D.dates.forEach((d, t) => lines.push([d, m.n, m.c, m.k, m.bl, m.w, m.snow[t], m.cls[t], m.lat, m.lon]
+    .map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(","))));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
+  a.download = `xmas-markets-forecast-${D.dates[0]}.csv`; a.click();
+}
+
+async function init() {
+  D = await (await fetch("data/forecast.json", { cache: "no-cache" })).json();
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Berlin" });
+  T = Math.max(0, D.dates.indexOf(today));
+  const h = decodeURIComponent(location.hash.slice(1)); if (D.dates.includes(h)) T = D.dates.indexOf(h);   // e.g. #2026-12-20
+  breaks = equalCounts(Object.values(D.kreise).flatMap(k => k.v).filter(v => v > 0), 3);
+  document.getElementById("runinfo").textContent =
+    `Forecast run ${new Date(D.run).toLocaleString("en-GB", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" })} (Berlin), covering ${fmtDay(D.dates[0])} – ${fmtDay(D.dates[D.dates.length - 1])}.`;
+  document.getElementById("periods").innerHTML = D.dates.map((d, i) => {
+    const dt = new Date(d + "T12:00:00");
+    return `<button class="pe" data-i="${i}" title="${fmtDay(d)}"><b>${dt.getDate()}</b>${dt.toLocaleDateString("en-GB", { weekday: "short" })}</button>`;
+  }).join("");
+  document.querySelectorAll(".pe").forEach(b => b.onclick = () => { stop(); T = +b.dataset.i; render(); });
+
+  const ready = () => new Promise(r => map.loaded() ? r() : map.once("load", r));
+  await ready();
+  map.addSource("markets", { type: "geojson", data: marketFC() });
+  map.addLayer({ id: "markets", type: "circle", source: "markets", paint: {
+    "circle-color": ["get", "color"], "circle-opacity": 0.73, "circle-stroke-color": "#ffffff", "circle-stroke-width": 0.75, "circle-stroke-opacity": 0.73,
+    "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, ["interpolate", ["linear"], ["get", "cls"], 0, 3, 2, 7],
+                                                         11, ["interpolate", ["linear"], ["get", "cls"], 0, 6, 2, 12]] },
+    filter: [">=", ["get", "cls"], 0] });
+  wireCard("card-mk", ["markets"], "mk");
+  wireCard("card-kr", ["kreise", "kreise-line"], "kr");
+  render();
+
+  map.on("click", "markets", e => { const m = D.markets[e.features[0].properties.i];
+    new maplibregl.Popup({ maxWidth: "340px" }).setLngLat([m.lon, m.lat]).setHTML(marketPopup(m)).addTo(map); });
+  map.on("mouseenter", "markets", () => map.getCanvas().style.cursor = "pointer");
+  map.on("mouseleave", "markets", () => map.getCanvas().style.cursor = "");
+
+  kreisGeo = await (await fetch(KREISE_URL)).json();
+  kreisGeo.features.forEach(f => f.properties = { code: "DE-K" + f.properties.ID_3 });
+  map.addSource("kreise", { type: "geojson", data: kreisGeo });
+  map.addLayer({ id: "kreise", type: "fill", source: "kreise", paint: { "fill-color": "#ccc", "fill-opacity": 0.9 } }, "markets");
+  map.addLayer({ id: "kreise-line", type: "line", source: "kreise", paint: { "line-color": "#333", "line-width": 0.4, "line-opacity": 0.45 } }, "markets");
+  map.on("click", "kreise", e => {
+    if (map.queryRenderedFeatures(e.point, { layers: ["markets"] }).length) return;
+    new maplibregl.Popup().setLngLat(e.lngLat).setHTML(kreisPopup(e.features[0].properties.code)).addTo(map);
+  });
+  render();
+}
+function stop() { if (playing) { clearInterval(playing); playing = null; document.getElementById("play").textContent = "▶"; } }
+document.getElementById("play").onclick = () => {
+  if (playing) return stop();
+  document.getElementById("play").textContent = "❚❚";
+  playing = setInterval(() => { T = (T + 1) % D.dates.length; render(); }, 1200);
+};
+document.getElementById("togglePanel").onclick = () => { const p = document.getElementById("panel");
+  if (window.innerWidth <= 760) p.classList.toggle("show"); else { p.style.display = p.style.display === "none" ? "" : "none"; map.resize(); } };
+document.getElementById("dl").onclick = download;
+document.getElementById("aboutBtn").onclick = () => document.getElementById("about").classList.add("open");
+document.getElementById("aboutClose").onclick = () => document.getElementById("about").classList.remove("open");
+document.getElementById("about").onclick = e => { if (e.target.id === "about") e.target.classList.remove("open"); };
+window.addEventListener("error", e => console.log("PAGE ERROR", e.message));
+init().then(() => { window.__done = true; console.log("INIT OK", map.getLayer("kreise") ? "kreise layer" : "no kreise layer"); }).catch(err => { document.getElementById("title").textContent = "Could not load data: " + err.message; console.error(err); });
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+# Static map on GitHub Pages: rebuild the 14-day forecast every morning and deploy site/.
+# One-time setup: Settings → Pages → Source: "GitHub Actions".
+# Note: GitHub pauses scheduled workflows after 60 days without commits; re-enable in the Actions tab.
+name: Build and deploy map
+
+on:
+  schedule:
+    - cron: "30 5 * * *"          # 06:30 Berlin (winter), after the 00 UTC forecast runs are published
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/build_site.py", "data/markets.geojson", "data/walkability.csv", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Kreis boundaries (deutschlandGeoJSON; used for the area weights, not published)
+        run: |
+          mkdir -p data/geojson
+          curl -sSfL -o data/geojson/kreise.geo.json \
+            https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/2_hoch.geo.json
+      - name: Forecast from Open-Meteo
+        run: python -I scripts/build_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
