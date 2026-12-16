@@ -23,7 +23,7 @@
   #main { position:absolute; top:88px; bottom:0; left:0; right:0; display:flex; }
   #panel { width:300px; background:var(--panel); border-right:1px solid var(--line); overflow-y:auto; padding:8px; flex:none; }
   #mapwrap { position:relative; flex:1; display:flex; flex-direction:column; }
-  #map { flex:1; }
+  #map { flex:1; background:#20262e; }
   .card { background:#fff; border-radius:4px; box-shadow:0 1px 2px rgba(0,0,0,.18); margin-bottom:8px; }
   .card .head { display:flex; align-items:flex-start; padding:10px 8px 8px 12px; cursor:pointer; }
   .card .head .t { font-weight:500; font-size:14px; line-height:18px; }
@@ -113,6 +113,10 @@
     <div class="card basemap">
       <div class="head"><div><div class="t">OSM Light</div><div class="s">Basemap</div></div></div>
       <div class="body"><div class="thumb"></div><span>OpenFreeMap Positron · © OpenMapTiles · © OpenStreetMap contributors</span></div>
+      <div class="foot">
+        <button class="ico" id="baseVis" title="Toggle visibility"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5C6.5 5 2.7 9.4 1.5 12c1.2 2.6 5 7 10.5 7s9.3-4.4 10.5-7C21.3 9.4 17.5 5 12 5zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg></button>
+        <input type="range" min="0" max="1" step="0.01" value="0.6" id="baseOp" title="Opacity">
+      </div>
     </div>
   </div>
   <div id="mapwrap">
@@ -321,6 +325,18 @@ async function init() {
 
   const ready = () => new Promise(r => map.loaded() ? r() : map.once("load", r));
   await ready();
+  // Basemap opacity, as in DHIS2's basemap card: a dark veil between the basemap and its labels,
+  // so lower opacity = darker map while place names stay readable.
+  const firstLabel = (map.getStyle().layers.find(l => l.type === "symbol") || {}).id;
+  map.addSource("veil", { type: "geojson", data: { type: "Feature", geometry: { type: "Polygon",
+    coordinates: [[[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]]] } } });
+  map.addLayer({ id: "veil", type: "fill", source: "veil", paint: { "fill-color": "#20262e", "fill-opacity": 0.4 } }, firstLabel);
+  const baseOp = document.getElementById("baseOp");
+  baseOp.oninput = () => map.setPaintProperty("veil", "fill-opacity", 1 - +baseOp.value);
+  document.getElementById("baseVis").onclick = e => { const b = e.currentTarget, off = b.style.opacity !== "0.4";
+    b.style.opacity = off ? "0.4" : "1";
+    map.getStyle().layers.forEach(l => { if (!["veil", "kreise", "kreise-line", "markets"].includes(l.id)) map.setLayoutProperty(l.id, "visibility", off ? "none" : "visible"); });
+    map.setPaintProperty("veil", "fill-opacity", off ? 1 : 1 - +baseOp.value); };
   map.addSource("markets", { type: "geojson", data: marketFC() });
   map.addLayer({ id: "markets", type: "circle", source: "markets", paint: {
     "circle-color": ["get", "color"], "circle-opacity": 0.73, "circle-stroke-color": "#ffffff", "circle-stroke-width": 0.75, "circle-stroke-opacity": 0.73,
