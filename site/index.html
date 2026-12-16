@@ -115,7 +115,7 @@
       <div class="body"><div class="thumb"></div><span>OpenFreeMap Positron · © OpenMapTiles · © OpenStreetMap contributors</span></div>
       <div class="foot">
         <button class="ico" id="baseVis" title="Toggle visibility"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5C6.5 5 2.7 9.4 1.5 12c1.2 2.6 5 7 10.5 7s9.3-4.4 10.5-7C21.3 9.4 17.5 5 12 5zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg></button>
-        <input type="range" min="0" max="1" step="0.01" value="0.6" id="baseOp" title="Opacity">
+        <input type="range" min="0" max="1" step="0.01" value="0.2" id="baseOp" title="Opacity">
       </div>
     </div>
   </div>
@@ -330,7 +330,7 @@ async function init() {
   const firstLabel = (map.getStyle().layers.find(l => l.type === "symbol") || {}).id;
   map.addSource("veil", { type: "geojson", data: { type: "Feature", geometry: { type: "Polygon",
     coordinates: [[[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]]] } } });
-  map.addLayer({ id: "veil", type: "fill", source: "veil", paint: { "fill-color": "#20262e", "fill-opacity": 0.4 } }, firstLabel);
+  map.addLayer({ id: "veil", type: "fill", source: "veil", paint: { "fill-color": "#20262e", "fill-opacity": 0.8 } }, firstLabel);
   const baseOp = document.getElementById("baseOp");
   baseOp.oninput = () => map.setPaintProperty("veil", "fill-opacity", 1 - +baseOp.value);
   document.getElementById("baseVis").onclick = e => { const b = e.currentTarget, off = b.style.opacity !== "0.4";
